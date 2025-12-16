@@ -1,38 +1,3212 @@
 .App {
-  text-align: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+  padding: 16px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
+.container {
+  max-width: 400px;
+  margin: 0 auto;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+}
+
+/* Шапка */
+.header {
+  text-align: center;
+  margin-bottom: 24px;
+  padding-top: 10px;
+}
+
+.clinic-logo {
+  display: flex;
   align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.logo-icon {
+  font-size: 32px;
+  background: rgba(52, 152, 219, 0.2);
+  padding: 12px;
+  border-radius: 50%;
+  backdrop-filter: blur(10px);
+  border: 2px solid rgba(52, 152, 219, 0.4);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.clinic-logo h1 {
   color: white;
+  font-size: 24px;
+  font-weight: 700;
+  margin: 0;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
 }
 
-.App-link {
-  color: #61dafb;
+.user-greeting {
+  background: rgba(41, 128, 185, 0.2);
+  backdrop-filter: blur(15px);
+  border-radius: 16px;
+  padding: 12px 20px;
+  border: 1px solid rgba(52, 152, 219, 0.3);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
 }
 
-@keyframes App-logo-spin {
+.user-greeting p {
+  margin: 0;
+  color: white;
+  font-size: 16px;
+  font-weight: 500;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+/* Основной контент */
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.welcome-section {
+  text-align: center;
+  margin-bottom: 32px;
+  background: rgba(41, 128, 185, 0.15);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+  padding: 24px 20px;
+  border: 1px solid rgba(52, 152, 219, 0.3);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.welcome-section h2 {
+  color: white;
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0 0 8px 0;
+  line-height: 1.4;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.subtitle {
+  color: rgba(255, 255, 255, 0.95);
+  font-size: 16px;
+  margin: 0;
+  font-weight: 500;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+/* Сетка кнопок */
+.buttons-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.service-btn {
+  background: rgba(41, 128, 185, 0.25);
+  backdrop-filter: blur(20px);
+  border: 2px solid rgba(52, 152, 219, 0.4);
+  border-radius: 18px;
+  padding: 22px 20px;
+  color: white;
+  cursor: pointer;
+  transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  text-align: left;
+  font-size: 16px;
+  font-weight: 600;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 
+    0 8px 25px rgba(0, 0, 0, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.1);
+}
+
+/* Градиентный эффект при наведении */
+.service-btn::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.1),
+    transparent
+  );
+  transition: left 0.6s ease;
+}
+
+.service-btn:hover::before {
+  left: 100%;
+}
+
+.service-btn:hover {
+  transform: translateY(-3px) scale(1.02);
+  background: rgba(52, 152, 219, 0.35);
+  border-color: rgba(86, 204, 242, 0.6);
+  box-shadow: 
+    0 15px 35px rgba(0, 0, 0, 0.25),
+    0 5px 15px rgba(0, 0, 0, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.15),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.1);
+}
+
+.service-btn:active {
+  transform: translateY(-1px) scale(1.01);
+  transition: all 0.1s ease;
+}
+
+/* Иконки кнопок */
+.btn-icon {
+  font-size: 26px;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(52, 152, 219, 0.3);
+  border-radius: 14px;
+  flex-shrink: 0;
+  backdrop-filter: blur(10px);
+  border: 2px solid rgba(86, 204, 242, 0.5);
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+  box-shadow: 
+    0 4px 12px rgba(0, 0, 0, 0.15),
+    inset 0 1px 0 rgba(255, 255, 255, 0.2);
+  transition: all 0.3s ease;
+}
+
+.service-btn:hover .btn-icon {
+  background: rgba(86, 204, 242, 0.4);
+  border-color: rgba(133, 193, 233, 0.7);
+  transform: scale(1.1);
+  box-shadow: 
+    0 6px 18px rgba(0, 0, 0, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.3);
+}
+
+.btn-text {
+  flex: 1;
+  line-height: 1.5;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+/* Футер */
+.footer {
+  text-align: center;
+  padding: 22px 0;
+  background: rgba(41, 128, 185, 0.2);
+  backdrop-filter: blur(15px);
+  border-radius: 18px;
+  border: 1px solid rgba(52, 152, 219, 0.3);
+  margin-top: auto;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.footer p {
+  margin: 0;
+  color: white;
+  font-size: 14px;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+.footer-info {
+  font-size: 12px !important;
+  opacity: 0.9;
+  margin-top: 8px !important;
+  font-weight: 500;
+}
+
+/* Адаптивность */
+@media (max-width: 480px) {
+  .App {
+    padding: 12px;
+  }
+  
+  .clinic-logo {
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .clinic-logo h1 {
+    font-size: 22px;
+  }
+  
+  .welcome-section h2 {
+    font-size: 18px;
+  }
+  
+  .service-btn {
+    padding: 20px 18px;
+    font-size: 15px;
+    gap: 16px;
+  }
+  
+  .btn-icon {
+    font-size: 24px;
+    width: 46px;
+    height: 46px;
+  }
+}
+
+/* Улучшения для текста */
+.welcome-section h2 {
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+/* Эффект глубины */
+.service-btn {
+  position: relative;
+  z-index: 1;
+}
+
+/* Акцентные элементы */
+.service-btn::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, rgba(255,255,255,0.05) 0%, transparent 50%);
+  border-radius: 18px;
+  z-index: -1;
+}
+
+/* Плавное появление */
+.main-content > * {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+@keyframes fadeInUp {
   from {
-    transform: rotate(0deg);
+    opacity: 0;
+    transform: translateY(20px);
   }
   to {
-    transform: rotate(360deg);
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Последовательная анимация для кнопок */
+.buttons-grid .service-btn:nth-child(1) { animation-delay: 0.1s; }
+.buttons-grid .service-btn:nth-child(2) { animation-delay: 0.2s; }
+.buttons-grid .service-btn:nth-child(3) { animation-delay: 0.3s; }
+.buttons-grid .service-btn:nth-child(4) { animation-delay: 0.4s; }
+.buttons-grid .service-btn:nth-child(5) { animation-delay: 0.5s; }
+.buttons-grid .service-btn:nth-child(6) { animation-delay: 0.6s; }
+
+
+
+/* Стиль для кнопки Назад в разделе прайса */
+.service-btn.back-btn {
+  background: rgba(231, 76, 60, 0.25);
+  border-color: rgba(231, 76, 60, 0.4);
+}
+
+.service-btn.back-btn:hover {
+  background: rgba(231, 76, 60, 0.35);
+  border-color: rgba(231, 76, 60, 0.6);
+}
+
+/* Анимация перехода между страницами */
+.main-content {
+  animation: fadeIn 0.4s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* Стили для кнопок с ценами КТ */
+.ct-service-btn {
+  padding: 18px 16px;
+  height: auto;
+  min-height: 80px;
+}
+
+.service-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  flex: 1;
+}
+
+.service-name {
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.3;
+  text-align: left;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.service-price {
+  font-size: 14px;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.95);
+  background: rgba(39, 174, 96, 0.3);
+  padding: 4px 8px;
+  border-radius: 8px;
+  border: 1px solid rgba(39, 174, 96, 0.5);
+  backdrop-filter: blur(10px);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+/* Адаптивность для КТ кнопок */
+@media (max-width: 480px) {
+  .ct-service-btn {
+    padding: 16px 14px;
+    min-height: 75px;
+  }
+  
+  .service-name {
+    font-size: 14px;
+  }
+  
+  .service-price {
+    font-size: 13px;
+    padding: 3px 6px;
+  }
+}
+
+
+/* Стили для кнопок с ценами Рентгена */
+.xray-service-btn {
+  padding: 16px 14px;
+  height: auto;
+  min-height: 75px;
+}
+
+.xray-service-btn .service-name {
+  font-size: 14px;
+  line-height: 1.3;
+}
+
+.xray-service-btn .service-price {
+  font-size: 13px;
+  padding: 3px 6px;
+  background: rgba(52, 152, 219, 0.3);
+  border: 1px solid rgba(52, 152, 219, 0.5);
+}
+
+/* Компактное отображение для большого количества кнопок */
+.buttons-grid {
+  gap: 12px;
+}
+
+/* Адаптивность для рентген кнопок */
+@media (max-width: 480px) {
+  .xray-service-btn {
+    padding: 14px 12px;
+    min-height: 70px;
+  }
+  
+  .xray-service-btn .service-name {
+    font-size: 13px;
+  }
+  
+  .xray-service-btn .service-price {
+    font-size: 12px;
+    padding: 2px 5px;
+  }
+  
+  .buttons-grid {
+    gap: 10px;
+  }
+}
+
+/* Улучшенная читаемость для длинных названий */
+.service-name {
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
+
+
+/* Стили для разделителей секций */
+.section-divider {
+  margin: 25px 0 15px 0;
+  text-align: center;
+}
+
+.section-divider h3 {
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+  background: rgba(255, 255, 255, 0.1);
+  padding: 8px 16px;
+  border-radius: 12px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Стили для чекап страниц */
+.service-info-full {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  flex: 1;
+  text-align: left;
+}
+
+.service-name-full {
+  font-size: 14px;
+  line-height: 1.3;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+  word-break: break-word;
+}
+
+.total-btn {
+  background: rgba(39, 174, 96, 0.3) !important;
+  border-color: rgba(39, 174, 96, 0.5) !important;
+  cursor: default !important;
+}
+
+.total-btn:hover {
+  transform: none !important;
+  background: rgba(39, 174, 96, 0.3) !important;
+}
+
+.total-price {
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  background: rgba(39, 174, 96, 0.5) !important;
+  border-color: rgba(39, 174, 96, 0.7) !important;
+  padding: 6px 12px !important;
+}
+
+/* Адаптивность для чекап страниц */
+@media (max-width: 480px) {
+  .service-name-full {
+    font-size: 13px;
+  }
+  
+  .total-price {
+    font-size: 14px !important;
+    padding: 5px 10px !important;
+  }
+}
+
+
+/* Стили для описания процедур */
+.description {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 14px;
+  line-height: 1.4;
+  margin: 10px 0 0 0;
+  text-align: center;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+@media (max-width: 480px) {
+  .description {
+    font-size: 13px;
+    line-height: 1.3;
+  }
+}
+
+
+/* Стили для FAQ */
+.faq-section {
+  margin-top: 25px;
+  animation: fadeIn 0.5s ease-out;
+}
+
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.faq-item {
+  background: rgba(41, 128, 185, 0.15);
+  backdrop-filter: blur(15px);
+  border-radius: 16px;
+  border: 1px solid rgba(52, 152, 219, 0.3);
+  padding: 18px;
+  transition: all 0.3s ease;
+}
+
+.faq-item:hover {
+  background: rgba(41, 128, 185, 0.25);
+  border-color: rgba(52, 152, 219, 0.5);
+  transform: translateY(-2px);
+}
+
+.faq-question {
+  color: white;
+  font-weight: 600;
+  font-size: 15px;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.question-text {
+  flex: 1;
+  line-height: 1.4;
+}
+
+.faq-answer {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 14px;
+  line-height: 1.5;
+  padding-left: 20px;
+  border-left: 3px solid rgba(52, 152, 219, 0.5);
+}
+
+.faq-footer {
+  text-align: center;
+  padding: 12px;
+  background: rgba(41, 128, 185, 0.1);
+  border-radius: 12px;
+  border: 1px solid rgba(52, 152, 219, 0.2);
+}
+
+.faq-footer p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 14px;
+}
+
+/* Активированная кнопка FAQ */
+.service-btn.active {
+  background: rgba(52, 152, 219, 0.35);
+  border-color: rgba(86, 204, 242, 0.6);
+}
+
+/* Анимация появления FAQ */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Адаптивность для FAQ */
+@media (max-width: 480px) {
+  .faq-item {
+    padding: 14px;
+  }
+  
+  .faq-question {
+    font-size: 14px;
+  }
+  
+  .faq-answer {
+    font-size: 13px;
+    padding-left: 15px;
+  }
+  
+  .faq-footer {
+    padding: 10px;
+  }
+  
+  .faq-footer p {
+    font-size: 13px;
+  }
+}
+
+
+/* Стили для страницы FAQ */
+.faq-page {
+  animation: fadeIn 0.4s ease-out;
+}
+
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 30px;
+}
+
+.faq-item {
+  background: rgba(41, 128, 185, 0.15);
+  backdrop-filter: blur(15px);
+  border-radius: 16px;
+  border: 1px solid rgba(52, 152, 219, 0.3);
+  padding: 20px;
+  transition: all 0.3s ease;
+}
+
+.faq-item:hover {
+  background: rgba(41, 128, 185, 0.25);
+  border-color: rgba(52, 152, 219, 0.5);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.faq-question {
+  color: white;
+  font-weight: 600;
+  font-size: 16px;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.question-number {
+  color: rgba(52, 152, 219, 0.9);
+  font-weight: 700;
+  min-width: 24px;
+}
+
+.question-text {
+  flex: 1;
+  line-height: 1.4;
+}
+
+.faq-answer {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 15px;
+  line-height: 1.5;
+  padding-left: 24px;
+  border-left: 3px solid rgba(52, 152, 219, 0.5);
+}
+
+.support-contact {
+  background: rgba(41, 128, 185, 0.2);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+  padding: 24px;
+  border: 1px solid rgba(52, 152, 219, 0.4);
+  text-align: center;
+}
+
+.support-contact h3 {
+  color: white;
+  font-size: 18px;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.support-contact p {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 15px;
+  margin-bottom: 20px;
+}
+
+.support-buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.support-buttons .service-btn {
+  flex: 1;
+  max-width: 150px;
+}
+
+/* Адаптивность для FAQ */
+@media (max-width: 480px) {
+  .faq-item {
+    padding: 16px;
+  }
+  
+  .faq-question {
+    font-size: 15px;
+  }
+  
+  .faq-answer {
+    font-size: 14px;
+    padding-left: 20px;
+  }
+  
+  .support-contact {
+    padding: 20px;
+  }
+  
+  .support-contact h3 {
+    font-size: 16px;
+  }
+  
+  .support-buttons {
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .support-buttons .service-btn {
+    max-width: 100%;
+  }
+}
+
+/* Стили для страницы FAQ */
+.faq-page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  animation: fadeIn 0.4s ease-out;
+}
+
+.faq-header {
+  margin-bottom: 25px;
+}
+
+.faq-subtitle {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 14px;
+  margin-top: 5px;
+  text-align: center;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+.faq-list-container {
+  flex: 1;
+  margin-bottom: 25px;
+  overflow-y: auto;
+  max-height: calc(100vh - 350px);
+  padding-right: 5px;
+}
+
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.faq-item {
+  background: rgba(41, 128, 185, 0.15);
+  backdrop-filter: blur(15px);
+  border-radius: 16px;
+  border: 1px solid rgba(52, 152, 219, 0.3);
+  padding: 20px;
+  transition: all 0.3s ease;
+}
+
+.faq-item:hover {
+  background: rgba(41, 128, 185, 0.25);
+  border-color: rgba(52, 152, 219, 0.5);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.faq-question {
+  color: white;
+  font-weight: 600;
+  font-size: 16px;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.question-number {
+  color: rgba(52, 152, 219, 0.9);
+  font-weight: 700;
+  min-width: 24px;
+  flex-shrink: 0;
+}
+
+.question-text {
+  flex: 1;
+  line-height: 1.4;
+}
+
+.faq-answer {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 15px;
+  line-height: 1.5;
+  padding-left: 24px;
+  border-left: 3px solid rgba(52, 152, 219, 0.5);
+}
+
+.support-contact {
+  background: rgba(41, 128, 185, 0.2);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+  padding: 24px;
+  border: 1px solid rgba(52, 152, 219, 0.4);
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.support-icon {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.support-contact h3 {
+  color: white;
+  font-size: 18px;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.support-contact p {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 15px;
+  margin-bottom: 20px;
+}
+
+.support-buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.support-buttons .service-btn {
+  flex: 1;
+  max-width: 150px;
+}
+
+/* Футер FAQ с кнопкой назад */
+.faq-footer {
+  margin-top: auto;
+  padding-bottom: 20px;
+}
+
+.faq-footer .back-btn {
+  width: 100%;
+  background: rgba(231, 76, 60, 0.25);
+  border-color: rgba(231, 76, 60, 0.4);
+}
+
+.faq-footer .back-btn:hover {
+  background: rgba(231, 76, 60, 0.35);
+  border-color: rgba(231, 76, 60, 0.6);
+}
+
+.faq-footer .back-btn .btn-text {
+  flex: 1;
+  text-align: center;
+  font-weight: 600;
+}
+
+/* Стили для скролла */
+.faq-list-container::-webkit-scrollbar {
+  width: 6px;
+}
+
+.faq-list-container::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+}
+
+.faq-list-container::-webkit-scrollbar-thumb {
+  background: rgba(52, 152, 219, 0.5);
+  border-radius: 10px;
+}
+
+.faq-list-container::-webkit-scrollbar-thumb:hover {
+  background: rgba(52, 152, 219, 0.7);
+}
+
+/* Адаптивность для FAQ */
+@media (max-width: 480px) {
+  .faq-list-container {
+    max-height: calc(100vh - 320px);
+  }
+  
+  .faq-item {
+    padding: 16px;
+  }
+  
+  .faq-question {
+    font-size: 15px;
+  }
+  
+  .faq-answer {
+    font-size: 14px;
+    padding-left: 20px;
+  }
+  
+  .support-contact {
+    padding: 20px;
+  }
+  
+  .support-icon {
+    font-size: 35px;
+  }
+  
+  .support-contact h3 {
+    font-size: 16px;
+  }
+  
+  .support-buttons {
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .support-buttons .service-btn {
+    max-width: 100%;
+  }
+  
+  .faq-footer {
+    padding-bottom: 15px;
+  }
+}
+
+
+/* Стили для страницы FAQ - в стилистике приложения */
+.faq-page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  animation: fadeIn 0.4s ease-out;
+}
+
+/* Заголовок FAQ */
+.faq-header {
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.faq-header .section-divider h2 {
+  color: white;
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0 0 8px 0;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  background: rgba(41, 128, 185, 0.2);
+  backdrop-filter: blur(15px);
+  border-radius: 18px;
+  padding: 18px 24px;
+  border: 1px solid rgba(52, 152, 219, 0.3);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.faq-subtitle {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 15px;
+  font-weight: 500;
+  margin-top: 12px;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+  background: rgba(41, 128, 185, 0.15);
+  backdrop-filter: blur(10px);
+  border-radius: 12px;
+  padding: 10px 16px;
+  display: inline-block;
+  border: 1px solid rgba(52, 152, 219, 0.2);
+}
+
+/* Контейнер для списка вопросов */
+.faq-list-container {
+  flex: 1;
+  margin-bottom: 25px;
+  overflow-y: auto;
+  max-height: calc(100vh - 280px);
+  padding-right: 8px;
+  padding-left: 8px;
+}
+
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* Карточка вопроса */
+.faq-item {
+  background: rgba(41, 128, 185, 0.25);
+  backdrop-filter: blur(20px);
+  border: 2px solid rgba(52, 152, 219, 0.4);
+  border-radius: 18px;
+  padding: 24px 22px;
+  transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  position: relative;
+  overflow: hidden;
+  box-shadow: 
+    0 8px 25px rgba(0, 0, 0, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.1);
+}
+
+/* Градиентный эффект при наведении на карточку */
+.faq-item::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.05),
+    transparent
+  );
+  transition: left 0.6s ease;
+}
+
+.faq-item:hover::before {
+  left: 100%;
+}
+
+.faq-item:hover {
+  transform: translateY(-3px) scale(1.02);
+  background: rgba(52, 152, 219, 0.35);
+  border-color: rgba(86, 204, 242, 0.6);
+  box-shadow: 
+    0 15px 35px rgba(0, 0, 0, 0.25),
+    0 5px 15px rgba(0, 0, 0, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.15),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.1);
+}
+
+/* Вопрос */
+.faq-question {
+  color: white;
+  font-weight: 700;
+  font-size: 16px;
+  margin-bottom: 14px;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  line-height: 1.4;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+.question-number {
+  color: rgba(86, 204, 242, 0.9);
+  font-weight: 800;
+  min-width: 28px;
+  height: 28px;
+  background: rgba(86, 204, 242, 0.15);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid rgba(86, 204, 242, 0.4);
+  font-size: 14px;
+  flex-shrink: 0;
+  margin-top: 2px;
+  box-shadow: 
+    0 4px 12px rgba(0, 0, 0, 0.15),
+    inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+.question-text {
+  flex: 1;
+  line-height: 1.5;
+  padding-top: 2px;
+}
+
+/* Ответ */
+.faq-answer {
+  color: rgba(255, 255, 255, 0.95);
+  font-size: 15px;
+  line-height: 1.6;
+  padding: 16px 0 0 28px;
+  border-left: 3px solid rgba(86, 204, 242, 0.6);
+  margin-left: 14px;
+  position: relative;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+.faq-answer::before {
+  content: '💡';
+  position: absolute;
+  left: -30px;
+  top: 16px;
+  font-size: 18px;
+  opacity: 0.7;
+}
+
+/* Футер с кнопкой назад */
+.faq-footer {
+  margin-top: auto;
+  padding-bottom: 20px;
+  padding-top: 10px;
+  background: rgba(41, 128, 185, 0.2);
+  backdrop-filter: blur(15px);
+  border-radius: 20px 20px 0 0;
+  border-top: 1px solid rgba(52, 152, 219, 0.3);
+  padding: 24px 20px 20px;
+  box-shadow: 0 -6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.faq-footer .back-btn {
+  width: 100%;
+  background: rgba(41, 128, 185, 0.3);
+  border: 2px solid rgba(52, 152, 219, 0.5);
+  border-radius: 18px;
+  padding: 20px;
+  color: white;
+  cursor: pointer;
+  transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  text-align: left;
+  font-size: 16px;
+  font-weight: 600;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 
+    0 8px 25px rgba(0, 0, 0, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.1);
+}
+
+.faq-footer .back-btn::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.1),
+    transparent
+  );
+  transition: left 0.6s ease;
+}
+
+.faq-footer .back-btn:hover::before {
+  left: 100%;
+}
+
+.faq-footer .back-btn:hover {
+  transform: translateY(-3px);
+  background: rgba(52, 152, 219, 0.4);
+  border-color: rgba(86, 204, 242, 0.7);
+  box-shadow: 
+    0 15px 35px rgba(0, 0, 0, 0.25),
+    0 5px 15px rgba(0, 0, 0, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.15),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.1);
+}
+
+.faq-footer .back-btn:active {
+  transform: translateY(-1px);
+  transition: all 0.1s ease;
+}
+
+.faq-footer .back-btn .btn-icon {
+  font-size: 24px;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(52, 152, 219, 0.3);
+  border-radius: 14px;
+  flex-shrink: 0;
+  backdrop-filter: blur(10px);
+  border: 2px solid rgba(86, 204, 242, 0.5);
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+  box-shadow: 
+    0 4px 12px rgba(0, 0, 0, 0.15),
+    inset 0 1px 0 rgba(255, 255, 255, 0.2);
+  transition: all 0.3s ease;
+}
+
+.faq-footer .back-btn:hover .btn-icon {
+  background: rgba(86, 204, 242, 0.4);
+  border-color: rgba(133, 193, 233, 0.7);
+  transform: scale(1.1);
+  box-shadow: 
+    0 6px 18px rgba(0, 0, 0, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.3);
+}
+
+.faq-footer .back-btn .btn-text {
+  flex: 1;
+  line-height: 1.5;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  text-align: center;
+}
+
+/* Стили для скроллбара */
+.faq-list-container::-webkit-scrollbar {
+  width: 8px;
+}
+
+.faq-list-container::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+  margin: 10px 0;
+}
+
+.faq-list-container::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, rgba(52, 152, 219, 0.6), rgba(41, 128, 185, 0.8));
+  border-radius: 10px;
+  border: 2px solid rgba(255, 255, 255, 0.1);
+}
+
+.faq-list-container::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, rgba(86, 204, 242, 0.7), rgba(52, 152, 219, 0.9));
+}
+
+/* Анимация появления */
+.faq-item {
+  animation: slideIn 0.5s ease-out;
+  animation-fill-mode: both;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Задержка анимации для элементов */
+.faq-item:nth-child(1) { animation-delay: 0.1s; }
+.faq-item:nth-child(2) { animation-delay: 0.2s; }
+.faq-item:nth-child(3) { animation-delay: 0.3s; }
+.faq-item:nth-child(4) { animation-delay: 0.4s; }
+.faq-item:nth-child(5) { animation-delay: 0.5s; }
+.faq-item:nth-child(6) { animation-delay: 0.6s; }
+.faq-item:nth-child(7) { animation-delay: 0.7s; }
+.faq-item:nth-child(8) { animation-delay: 0.8s; }
+.faq-item:nth-child(9) { animation-delay: 0.9s; }
+.faq-item:nth-child(10) { animation-delay: 1.0s; }
+
+/* Адаптивность для FAQ */
+@media (max-width: 480px) {
+  .faq-header .section-divider h2 {
+    font-size: 20px;
+    padding: 16px 20px;
+  }
+  
+  .faq-subtitle {
+    font-size: 14px;
+    padding: 8px 14px;
+  }
+  
+  .faq-list-container {
+    max-height: calc(100vh - 250px);
+    padding-right: 5px;
+    padding-left: 5px;
+  }
+  
+  .faq-list {
+    gap: 16px;
+  }
+  
+  .faq-item {
+    padding: 20px 18px;
+  }
+  
+  .faq-question {
+    font-size: 15px;
+    gap: 10px;
+  }
+  
+  .question-number {
+    min-width: 26px;
+    height: 26px;
+    font-size: 13px;
+  }
+  
+  .faq-answer {
+    font-size: 14px;
+    padding: 14px 0 0 24px;
+    margin-left: 12px;
+  }
+  
+  .faq-answer::before {
+    left: -26px;
+    font-size: 16px;
+  }
+  
+  .faq-footer {
+    padding: 20px 16px 16px;
+  }
+  
+  .faq-footer .back-btn {
+    padding: 18px;
+    font-size: 15px;
+    gap: 16px;
+  }
+  
+  .faq-footer .back-btn .btn-icon {
+    width: 44px;
+    height: 44px;
+    font-size: 22px;
+  }
+}
+
+
+/* Стили для страницы отзывов */
+.review-page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  animation: fadeIn 0.4s ease-out;
+}
+
+/* Хедер с кнопкой назад */
+.review-header {
+  margin-bottom: 25px;
+}
+
+.review-header .back-btn {
+  width: 100%;
+  background: rgba(41, 128, 185, 0.25);
+  border: 2px solid rgba(52, 152, 219, 0.4);
+  border-radius: 18px;
+  padding: 18px 20px;
+  color: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 16px;
+  font-weight: 600;
+  transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.review-header .back-btn:hover {
+  background: rgba(52, 152, 219, 0.35);
+  transform: translateY(-2px);
+}
+
+/* Плашка "Оцените нашу работу" */
+.rating-header {
+  text-align: center;
+  margin-bottom: 30px;
+  background: linear-gradient(135deg, rgba(155, 89, 182, 0.25), rgba(52, 152, 219, 0.25));
+  backdrop-filter: blur(20px);
+  border-radius: 20px;
+  padding: 24px;
+  border: 2px solid rgba(155, 89, 182, 0.4);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.rating-header h2 {
+  color: white;
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0 0 8px 0;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.rating-header p {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 15px;
+  font-weight: 500;
+  margin: 0;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+/* Переключатель Услуги/Врачи */
+.review-switcher {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+  background: rgba(41, 128, 185, 0.15);
+  backdrop-filter: blur(15px);
+  border-radius: 18px;
+  padding: 16px;
+  border: 1px solid rgba(52, 152, 219, 0.3);
+}
+
+.switcher-btn {
+  flex: 1;
+  background: rgba(41, 128, 185, 0.2);
+  border: 2px solid rgba(52, 152, 219, 0.3);
+  border-radius: 14px;
+  padding: 18px 16px;
+  color: rgba(255, 255, 255, 0.9);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  transition: all 0.3s ease;
+}
+
+.switcher-btn.active {
+  background: rgba(52, 152, 219, 0.35);
+  border-color: rgba(86, 204, 242, 0.6);
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.switcher-btn:hover:not(.active) {
+  background: rgba(52, 152, 219, 0.25);
+  border-color: rgba(52, 152, 219, 0.5);
+}
+
+.switcher-icon {
+  font-size: 32px;
+}
+
+.switcher-text {
+  font-size: 15px;
+  font-weight: 600;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+/* Сетка врачей */
+.doctors-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 30px;
+}
+
+.doctor-card {
+  background: rgba(41, 128, 185, 0.25);
+  backdrop-filter: blur(20px);
+  border: 2px solid rgba(52, 152, 219, 0.4);
+  border-radius: 18px;
+  padding: 20px;
+  cursor: pointer;
+  transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.doctor-card:hover {
+  background: rgba(52, 152, 219, 0.35);
+  border-color: rgba(86, 204, 242, 0.6);
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+}
+
+.doctor-photo {
+  font-size: 48px;
+  margin-bottom: 12px;
+  width: 80px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(52, 152, 219, 0.3);
+  border-radius: 50%;
+  border: 3px solid rgba(86, 204, 242, 0.5);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.doctor-info {
+  width: 100%;
+}
+
+.doctor-specialty {
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  margin: 0 0 6px 0;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+.doctor-name {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 13px;
+  line-height: 1.4;
+  margin: 0 0 12px 0;
+  min-height: 36px;
+}
+
+.rate-button {
+  background: rgba(39, 174, 96, 0.3);
+  color: white;
+  padding: 10px 16px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  border: 2px solid rgba(39, 174, 96, 0.5);
+  transition: all 0.3s ease;
+}
+
+.doctor-card:hover .rate-button {
+  background: rgba(39, 174, 96, 0.4);
+  border-color: rgba(39, 174, 96, 0.7);
+  transform: scale(1.05);
+}
+
+/* Сетка услуг */
+.services-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  margin-bottom: 30px;
+}
+
+.service-card {
+  background: rgba(41, 128, 185, 0.25);
+  backdrop-filter: blur(20px);
+  border: 2px solid rgba(52, 152, 219, 0.4);
+  border-radius: 18px;
+  padding: 22px 20px;
+  cursor: pointer;
+  transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.service-card:hover {
+  background: rgba(52, 152, 219, 0.35);
+  border-color: rgba(86, 204, 242, 0.6);
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+}
+
+.service-icon {
+  font-size: 40px;
+  width: 70px;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(52, 152, 219, 0.3);
+  border-radius: 50%;
+  border: 3px solid rgba(86, 204, 242, 0.5);
+  flex-shrink: 0;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.service-info {
+  flex: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.service-name {
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+.service-card .rate-button {
+  background: rgba(39, 174, 96, 0.3);
+  color: white;
+  padding: 12px 20px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  border: 2px solid rgba(39, 174, 96, 0.5);
+  white-space: nowrap;
+  transition: all 0.3s ease;
+}
+
+.service-card:hover .rate-button {
+  background: rgba(39, 174, 96, 0.4);
+  border-color: rgba(39, 174, 96, 0.7);
+  transform: scale(1.05);
+}
+
+/* Модальное окно оценки */
+.rating-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(10px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  animation: fadeIn 0.3s ease-out;
+}
+
+.rating-modal-content {
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+  border-radius: 24px;
+  padding: 30px;
+  width: 90%;
+  max-width: 400px;
+  border: 2px solid rgba(52, 152, 219, 0.6);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+  animation: slideUp 0.4s ease-out;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.modal-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.modal-header h3 {
+  color: white;
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0 0 10px 0;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.modal-subtitle {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 15px;
+  margin: 0;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+.rating-stars {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.star-btn {
+  background: rgba(52, 152, 219, 0.25);
+  border: 2px solid rgba(86, 204, 242, 0.4);
+  border-radius: 16px;
+  padding: 18px 12px;
+  min-width: 60px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.star-btn:hover {
+  background: rgba(86, 204, 242, 0.35);
+  border-color: rgba(133, 193, 233, 0.7);
+  transform: translateY(-5px) scale(1.1);
+}
+
+.star-icon {
+  font-size: 28px;
+}
+
+.star-number {
+  color: white;
+  font-size: 18px;
+  font-weight: 700;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+.cancel-btn {
+  width: 100%;
+  background: rgba(231, 76, 60, 0.25);
+  border: 2px solid rgba(231, 76, 60, 0.4);
+  border-radius: 14px;
+  padding: 16px;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.cancel-btn:hover {
+  background: rgba(231, 76, 60, 0.35);
+  border-color: rgba(231, 76, 60, 0.6);
+}
+
+/* Футер страницы отзывов */
+.review-footer {
+  margin-top: auto;
+  padding: 20px 0;
+}
+
+.review-note {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 14px;
+  text-align: center;
+  margin-bottom: 20px;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+.write-review-btn {
+  width: 100%;
+  background: rgba(155, 89, 182, 0.25);
+  border: 2px solid rgba(155, 89, 182, 0.4);
+  border-radius: 18px;
+  padding: 20px;
+  color: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.write-review-btn:hover {
+  background: rgba(155, 89, 182, 0.35);
+  border-color: rgba(192, 57, 43, 0.6);
+  transform: translateY(-3px);
+}
+
+/* Адаптивность */
+@media (max-width: 480px) {
+  .doctors-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  
+  .doctor-card {
+    padding: 18px;
+  }
+  
+  .doctor-photo {
+    font-size: 42px;
+    width: 70px;
+    height: 70px;
+  }
+  
+  .service-card {
+    padding: 20px 18px;
+    gap: 16px;
+  }
+  
+  .service-icon {
+    font-size: 36px;
+    width: 60px;
+    height: 60px;
+  }
+  
+  .rating-modal-content {
+    padding: 24px;
+  }
+  
+  .rating-stars {
+    gap: 12px;
+  }
+  
+  .star-btn {
+    min-width: 54px;
+    padding: 16px 10px;
+  }
+  
+  .star-icon {
+    font-size: 24px;
+  }
+}
+
+
+/* Модальное окно детальной оценки - исправленные стили */
+.detailed-rating-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: flex-end;
+  z-index: 1000;
+  animation: fadeIn 0.3s ease-out;
+}
+
+.detailed-modal-content {
+  background: linear-gradient(135deg, #1a2c5b 0%, #2a5298 100%);
+  border-radius: 30px 30px 0 0;
+  padding: 25px 20px;
+  width: 100%;
+  max-height: 70vh;
+  overflow-y: auto;
+  box-shadow: 0 -20px 60px rgba(0, 0, 0, 0.5);
+  animation: slideUp 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  box-sizing: border-box;
+}
+
+/* Заголовок модального окна */
+.detailed-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 25px;
+}
+
+.modal-category {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex: 1;
+}
+
+.modal-icon {
+  font-size: 50px;
+  width: 70px;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 18px;
+  border: 3px solid rgba(255, 255, 255, 0.2);
+  flex-shrink: 0;
+}
+
+.modal-title h3 {
+  color: white;
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0 0 5px 0;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  line-height: 1.3;
+}
+
+.modal-subtitle {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 15px;
+  margin: 0;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+  line-height: 1.4;
+}
+
+.modal-close-btn {
+  background: rgba(255, 255, 255, 0.1);
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  border-radius: 12px;
+  width: 36px;
+  height: 36px;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  flex-shrink: 0;
+  margin-top: 5px;
+}
+
+.modal-close-btn:hover {
+  background: rgba(231, 76, 60, 0.3);
+  border-color: rgba(231, 76, 60, 0.5);
+  transform: rotate(90deg);
+}
+
+/* Секция оценки звездами - ИСПРАВЛЕНА */
+.detailed-rating-section {
+  margin-bottom: 25px;
+  padding: 0 5px;
+}
+
+.detailed-rating-section h4 {
+  color: white;
+  font-size: 17px;
+  font-weight: 600;
+  margin: 0 0 15px 0;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+.detailed-rating-stars {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.detailed-star-btn {
+  flex: 1;
+  background: rgba(41, 128, 185, 0.15);
+  border: 2px solid rgba(52, 152, 219, 0.3);
+  border-radius: 16px;
+  padding: 16px 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  min-height: 90px;
+}
+
+.detailed-star-btn:hover {
+  background: rgba(52, 152, 219, 0.25);
+  border-color: rgba(86, 204, 242, 0.5);
+  transform: translateY(-3px);
+}
+
+.detailed-star-btn.active {
+  background: linear-gradient(135deg, rgba(41, 128, 185, 0.3), rgba(52, 152, 219, 0.3));
+  border-color: #f1c40f;
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.detailed-star-btn.active .star-icon {
+  color: #f1c40f;
+}
+
+.detailed-star-btn .star-icon {
+  font-size: 32px;
+  color: rgba(255, 255, 255, 0.3);
+  transition: all 0.3s ease;
+  font-family: Arial, sans-serif; /* Для обычных звезд */
+}
+
+.detailed-star-btn.active .star-icon {
+  color: #f1c40f;
+  text-shadow: 0 0 15px rgba(241, 196, 15, 0.7);
+}
+
+.detailed-star-btn .star-number {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 18px;
+  font-weight: 700;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+.detailed-star-btn.active .star-number {
+  color: #f1c40f;
+}
+
+/* Секция аспектов оценки - ИСПРАВЛЕНА */
+.aspects-section {
+  margin-bottom: 25px;
+  padding: 0 5px;
+}
+
+.aspects-section h4 {
+  color: white;
+  font-size: 17px;
+  font-weight: 600;
+  margin: 0 0 15px 0;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+.aspects-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.aspect-btn {
+  background: rgba(41, 128, 185, 0.15);
+  border: 2px solid rgba(52, 152, 219, 0.3);
+  border-radius: 14px;
+  padding: 14px 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  min-height: 80px;
+}
+
+.aspect-btn:hover {
+  background: rgba(52, 152, 219, 0.25);
+  border-color: rgba(52, 152, 219, 0.5);
+  transform: translateY(-2px);
+}
+
+.aspect-btn.selected {
+  background: rgba(39, 174, 96, 0.25);
+  border-color: #2ecc71;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(39, 174, 96, 0.2);
+}
+
+.aspect-icon {
+  font-size: 22px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.aspect-name {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 12px;
+  font-weight: 600;
+  text-align: center;
+  line-height: 1.3;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.aspect-btn.selected .aspect-name {
+  color: #2ecc71;
+}
+
+/* Секция комментария - ИСПРАВЛЕНА */
+.comment-section {
+  margin-bottom: 25px;
+  padding: 0 5px;
+}
+
+.comment-section h4 {
+  color: white;
+  font-size: 17px;
+  font-weight: 600;
+  margin: 0 0 12px 0;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+.comment-input {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.08);
+  border: 2px solid rgba(255, 255, 255, 0.15);
+  border-radius: 14px;
+  padding: 15px;
+  color: white;
+  font-size: 15px;
+  font-family: inherit;
+  resize: vertical;
+  min-height: 100px;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+  display: block;
+}
+
+.comment-input:focus {
+  outline: none;
+  border-color: rgba(52, 152, 219, 0.6);
+  background: rgba(255, 255, 255, 0.12);
+  box-shadow: 0 0 0 2px rgba(52, 152, 219, 0.2);
+}
+
+.comment-input::placeholder {
+  color: rgba(255, 255, 255, 0.4);
+  font-size: 14px;
+}
+
+.comment-counter {
+  text-align: right;
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 12px;
+  margin-top: 6px;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+/* Кнопка отправки */
+.modal-actions {
+  display: flex;
+  justify-content: center;
+  padding: 0 5px;
+}
+
+.submit-review-btn {
+  background: linear-gradient(135deg, rgba(39, 174, 96, 0.9), rgba(46, 204, 113, 0.9));
+  border: none;
+  border-radius: 16px;
+  padding: 18px 20px;
+  color: white;
+  font-size: 17px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  box-shadow: 0 6px 20px rgba(39, 174, 96, 0.4);
+  width: 100%;
+  justify-content: center;
+}
+
+.submit-review-btn:hover:not(.disabled) {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(39, 174, 96, 0.6);
+  background: linear-gradient(135deg, rgba(46, 204, 113, 0.95), rgba(39, 174, 96, 0.95));
+}
+
+.submit-review-btn.disabled {
+  background: rgba(127, 140, 141, 0.3);
+  color: rgba(255, 255, 255, 0.5);
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.submit-review-btn.disabled:hover {
+  transform: none;
+  box-shadow: none;
+}
+
+.submit-icon {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.submit-text {
+  flex: 1;
+  text-align: center;
+}
+
+/* Стили для скролла модального окна */
+.detailed-modal-content::-webkit-scrollbar {
+  width: 5px;
+}
+
+.detailed-modal-content::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+}
+
+.detailed-modal-content::-webkit-scrollbar-thumb {
+  background: rgba(52, 152, 219, 0.5);
+  border-radius: 10px;
+}
+
+.detailed-modal-content::-webkit-scrollbar-thumb:hover {
+  background: rgba(52, 152, 219, 0.7);
+}
+
+/* Адаптивность для модального окна */
+@media (max-width: 480px) {
+  .detailed-modal-content {
+    padding: 22px 16px;
+    max-height: 75vh;
+  }
+  
+  .modal-icon {
+    font-size: 44px;
+    width: 60px;
+    height: 60px;
+    border-radius: 16px;
+  }
+  
+  .modal-title h3 {
+    font-size: 18px;
+  }
+  
+  .modal-subtitle {
+    font-size: 14px;
+  }
+  
+  .modal-close-btn {
+    width: 32px;
+    height: 32px;
+    font-size: 16px;
+  }
+  
+  .detailed-rating-section h4,
+  .aspects-section h4,
+  .comment-section h4 {
+    font-size: 16px;
+    margin-bottom: 12px;
+  }
+  
+  .detailed-star-btn {
+    padding: 14px 6px;
+    min-height: 85px;
+    gap: 8px;
+  }
+  
+  .detailed-star-btn .star-icon {
+    font-size: 28px;
+  }
+  
+  .detailed-star-btn .star-number {
+    font-size: 16px;
+  }
+  
+  .aspects-grid {
+    gap: 8px;
+  }
+  
+  .aspect-btn {
+    padding: 12px 6px;
+    min-height: 75px;
+    gap: 6px;
+  }
+  
+  .aspect-icon {
+    font-size: 20px;
+  }
+  
+  .aspect-name {
+    font-size: 11px;
+  }
+  
+  .comment-input {
+    padding: 14px;
+    font-size: 14px;
+    min-height: 90px;
+    border-radius: 12px;
+  }
+  
+  .comment-counter {
+    font-size: 11px;
+  }
+  
+  .submit-review-btn {
+    padding: 16px 18px;
+    font-size: 16px;
+    border-radius: 14px;
+  }
+  
+  .submit-icon {
+    font-size: 20px;
+  }
+}
+
+/* Для очень маленьких экранов */
+@media (max-width: 360px) {
+  .detailed-modal-content {
+    padding: 20px 14px;
+  }
+  
+  .modal-category {
+    gap: 12px;
+  }
+  
+  .modal-icon {
+    font-size: 40px;
+    width: 55px;
+    height: 55px;
+  }
+  
+  .detailed-star-btn {
+    padding: 12px 4px;
+    min-height: 80px;
+  }
+  
+  .aspect-btn {
+    min-height: 70px;
+  }
+}
+
+
+
+/* Стили для страницы врачей */
+.doctors-page {
+  animation: fadeIn 0.4s ease-out;
+}
+
+/* Контейнер для списка врачей */
+.doctors-list-container {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  margin-bottom: 30px;
+}
+
+/* Карточка врача */
+.doctor-card-detailed {
+  background: rgba(41, 128, 185, 0.25);
+  backdrop-filter: blur(20px);
+  border: 2px solid rgba(52, 152, 219, 0.4);
+  border-radius: 24px;
+  padding: 25px;
+  transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  position: relative;
+  overflow: hidden;
+}
+
+.doctor-card-detailed:hover {
+  transform: translateY(-5px);
+  background: rgba(52, 152, 219, 0.35);
+  border-color: rgba(86, 204, 242, 0.6);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+/* Фото врача */
+.doctor-photo-large {
+  font-size: 70px;
+  width: 100px;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  border: 4px solid rgba(86, 204, 242, 0.5);
+  margin: 0 auto 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Основная информация о враче */
+.doctor-main-info {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.doctor-specialty-large {
+  color: white;
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0 0 8px 0;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.doctor-name-large {
+  color: rgba(255, 255, 255, 0.95);
+  font-size: 16px;
+  font-weight: 500;
+  margin: 0 0 20px 0;
+  line-height: 1.4;
+}
+
+/* Кнопка записи */
+.book-doctor-btn {
+  background: linear-gradient(135deg, rgba(39, 174, 96, 0.9), rgba(46, 204, 113, 0.9));
+  border: none;
+  border-radius: 16px;
+  padding: 16px 30px;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 auto;
+  box-shadow: 0 8px 25px rgba(39, 174, 96, 0.4);
+}
+
+.book-doctor-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(39, 174, 96, 0.6);
+  background: linear-gradient(135deg, rgba(46, 204, 113, 0.95), rgba(39, 174, 96, 0.95));
+}
+
+.book-icon {
+  font-size: 20px;
+}
+
+.book-text {
+  font-weight: 700;
+}
+
+/* Расписание врача */
+.doctor-schedule {
+  background: rgba(41, 128, 185, 0.15);
+  border-radius: 18px;
+  padding: 20px;
+  margin-bottom: 20px;
+  border: 1px solid rgba(52, 152, 219, 0.3);
+}
+
+.schedule-title {
+  color: white;
+  font-size: 17px;
+  font-weight: 600;
+  margin: 0 0 15px 0;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.schedule-title::before {
+  content: '⏰';
+  font-size: 20px;
+}
+
+.schedule-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.schedule-item {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 14px;
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.schedule-item:last-child {
+  border-bottom: none;
+}
+
+.schedule-item::before {
+  content: '•';
+  color: rgba(52, 152, 219, 0.8);
+  font-size: 20px;
+}
+
+/* Описание врача */
+.doctor-description {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 18px;
+  padding: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.description-title {
+  color: white;
+  font-size: 17px;
+  font-weight: 600;
+  margin: 0 0 15px 0;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.description-title::before {
+  content: '📋';
+  font-size: 20px;
+}
+
+.description-text {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0;
+  text-align: justify;
+}
+
+/* Футер страницы врачей */
+.doctors-footer {
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.doctors-footer .back-btn {
+  width: 100%;
+  background: rgba(41, 128, 185, 0.25);
+  border: 2px solid rgba(52, 152, 219, 0.4);
+  border-radius: 18px;
+  padding: 18px 20px;
+  color: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.doctors-footer .back-btn:hover {
+  background: rgba(52, 152, 219, 0.35);
+  transform: translateY(-2px);
+}
+
+/* Стили для страницы услуг врача */
+.doctor-services-page {
+  animation: fadeIn 0.4s ease-out;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.services-header {
+  margin-bottom: 25px;
+}
+
+.services-header .back-btn {
+  width: 100%;
+  background: rgba(41, 128, 185, 0.25);
+  border: 2px solid rgba(52, 152, 219, 0.4);
+  border-radius: 18px;
+  padding: 18px 20px;
+  color: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* Заголовок услуг врача */
+.doctor-services-header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 30px;
+  background: rgba(41, 128, 185, 0.2);
+  border-radius: 20px;
+  padding: 20px;
+  border: 1px solid rgba(52, 152, 219, 0.3);
+}
+
+.doctor-services-icon {
+  font-size: 60px;
+  width: 80px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  border: 3px solid rgba(255, 255, 255, 0.2);
+  flex-shrink: 0;
+}
+
+.doctor-services-title h2 {
+  color: white;
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0 0 8px 0;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  line-height: 1.3;
+}
+
+.doctor-full-name {
+  color: rgba(255, 255, 255, 0.95);
+  font-size: 16px;
+  font-weight: 500;
+  margin: 0;
+  line-height: 1.4;
+}
+
+/* Список услуг */
+.services-list-section {
+  flex: 1;
+  margin-bottom: 20px;
+}
+
+.services-scroll-container {
+  max-height: 60vh;
+  overflow-y: auto;
+  padding-right: 5px;
+}
+
+.service-item {
+  background: rgba(41, 128, 185, 0.15);
+  border: 2px solid rgba(52, 152, 219, 0.3);
+  border-radius: 16px;
+  padding: 18px;
+  margin-bottom: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+}
+
+.service-item:hover {
+  background: rgba(52, 152, 219, 0.25);
+  border-color: rgba(52, 152, 219, 0.5);
+  transform: translateY(-2px);
+}
+
+.service-item.selected {
+  background: rgba(39, 174, 96, 0.2);
+  border-color: rgba(39, 174, 96, 0.6);
+  transform: translateY(-2px);
+}
+
+.service-checkbox {
+  width: 24px;
+  height: 24px;
+  border: 2px solid rgba(52, 152, 219, 0.5);
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  font-size: 16px;
+  flex-shrink: 0;
+  margin-top: 2px;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.service-item.selected .service-checkbox {
+  background: #2ecc71;
+  border-color: #2ecc71;
+}
+
+.service-details {
+  flex: 1;
+}
+
+.service-item-name {
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  margin: 0 0 10px 0;
+  line-height: 1.4;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.service-price {
+  color: #2ecc71;
+  font-size: 16px;
+  font-weight: 700;
+  background: rgba(46, 204, 113, 0.15);
+  padding: 6px 12px;
+  border-radius: 10px;
+  display: inline-block;
+  border: 1px solid rgba(46, 204, 113, 0.3);
+}
+
+/* Футер с итогами */
+.services-footer {
+  margin-top: auto;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.services-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(41, 128, 185, 0.2);
+  border-radius: 16px;
+  padding: 15px 20px;
+  margin-bottom: 15px;
+  border: 1px solid rgba(52, 152, 219, 0.3);
+}
+
+.total-label {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.total-count {
+  color: white;
+  font-size: 18px;
+  font-weight: 700;
+  background: rgba(52, 152, 219, 0.3);
+  padding: 4px 12px;
+  border-radius: 20px;
+}
+
+.total-price {
+  color: #2ecc71;
+  font-size: 20px;
+  font-weight: 700;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+.book-btn {
+  width: 100%;
+  background: linear-gradient(135deg, rgba(39, 174, 96, 0.9), rgba(46, 204, 113, 0.9));
+  border: none;
+  border-radius: 18px;
+  padding: 20px;
+  color: white;
+  font-size: 17px;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  box-shadow: 0 8px 25px rgba(39, 174, 96, 0.4);
+}
+
+.book-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(39, 174, 96, 0.6);
+}
+
+/* Адаптивность */
+@media (max-width: 480px) {
+  .doctor-card-detailed {
+    padding: 20px;
+  }
+  
+  .doctor-photo-large {
+    font-size: 60px;
+    width: 85px;
+    height: 85px;
+  }
+  
+  .doctor-specialty-large {
+    font-size: 20px;
+  }
+  
+  .doctor-name-large {
+    font-size: 15px;
+  }
+  
+  .book-doctor-btn {
+    padding: 14px 25px;
+    font-size: 15px;
+  }
+  
+  .doctor-schedule,
+  .doctor-description {
+    padding: 16px;
+  }
+  
+  .schedule-item,
+  .description-text {
+    font-size: 13px;
+  }
+  
+  .doctor-services-header {
+    padding: 16px;
+    gap: 15px;
+  }
+  
+  .doctor-services-icon {
+    font-size: 50px;
+    width: 70px;
+    height: 70px;
+  }
+  
+  .doctor-services-title h2 {
+    font-size: 18px;
+  }
+  
+  .doctor-full-name {
+    font-size: 15px;
+  }
+  
+  .service-item {
+    padding: 16px;
+  }
+  
+  .service-item-name {
+    font-size: 14px;
+  }
+  
+  .service-price {
+    font-size: 15px;
+  }
+  
+  .services-total {
+    padding: 12px 16px;
+  }
+  
+  .total-price {
+    font-size: 18px;
+  }
+}
+
+
+
+/* Стили для фото врачей */
+.doctor-photo-large {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin: 0 auto 20px;
+  border: 4px solid rgba(86, 204, 242, 0.5);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  position: relative;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.doctor-photo-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+/* Fallback для отсутствующих фото */
+.doctor-photo-large:not(:has(img)) {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 60px;
+  background: rgba(52, 152, 219, 0.3);
+}
+
+/* Адаптивность для фото */
+@media (max-width: 480px) {
+  .doctor-photo-large {
+    width: 100px;
+    height: 100px;
+    border-width: 3px;
+  }
+  
+  .doctor-photo-large:not(:has(img)) {
+    font-size: 50px;
+  }
+}
+
+@media (max-width: 360px) {
+  .doctor-photo-large {
+    width: 90px;
+    height: 90px;
+  }
+  
+  .doctor-photo-large:not(:has(img)) {
+    font-size: 45px;
+  }
+}
+
+
+
+/* ========== СТИЛИ ДЛЯ ФОТО ВРАЧЕЙ ========== */
+
+/* Контейнер для фото */
+.doctor-photo-container {
+  position: relative;
+  margin: 0 auto 20px;
+  width: 140px;
+  height: 140px;
+}
+
+/* Рамка для фото */
+.doctor-photo-frame {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 4px solid rgba(86, 204, 242, 0.5);
+  box-shadow: 
+    0 10px 30px rgba(0, 0, 0, 0.25),
+    inset 0 0 20px rgba(255, 255, 255, 0.1);
+  position: relative;
+  background: linear-gradient(135deg, rgba(52, 152, 219, 0.2), rgba(41, 128, 185, 0.3));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Само фото */
+.doctor-photo-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 30%; /* Сдвигаем вверх, чтобы лицо было видно */
+  transform: scale(1.1); /* Немного увеличиваем для лучшего кадрирования */
+  transition: transform 0.3s ease;
+}
+
+.doctor-card-detailed:hover .doctor-photo-img {
+  transform: scale(1.15);
+}
+
+/* Фолбэк если фото не загрузилось */
+.doctor-photo-fallback {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #3498db, #2a5298);
+  color: white;
+  font-size: 32px;
+  font-weight: 700;
+  text-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+/* Эффект свечения при наведении */
+.doctor-photo-frame::before {
+  content: '';
+  position: absolute;
+  top: -8px;
+  left: -8px;
+  right: -8px;
+  bottom: -8px;
+  border-radius: 50%;
+  background: linear-gradient(45deg, 
+    rgba(86, 204, 242, 0.2),
+    rgba(52, 152, 219, 0.1),
+    rgba(41, 128, 185, 0.2));
+  z-index: -1;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.doctor-card-detailed:hover .doctor-photo-frame::before {
+  opacity: 1;
+}
+
+/* Индикатор загрузки */
+.doctor-photo-frame::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  border-radius: 50%;
+  border: 3px solid transparent;
+  border-top-color: #3498db;
+  animation: spin 2s linear infinite;
+  opacity: 0;
+}
+
+.doctor-photo-img.loading + .doctor-photo-frame::after {
+  opacity: 1;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* ========== АДАПТИВНОСТЬ ========== */
+
+/* Планшеты и большие телефоны */
+@media (max-width: 768px) {
+  .doctor-photo-container {
+    width: 130px;
+    height: 130px;
+  }
+  
+  .doctor-photo-frame {
+    border-width: 3px;
+  }
+  
+  .doctor-photo-img {
+    object-position: center 25%;
+  }
+}
+
+/* Мобильные телефоны */
+@media (max-width: 480px) {
+  .doctor-photo-container {
+    width: 120px;
+    height: 120px;
+  }
+  
+  .doctor-photo-frame {
+    border-width: 2.5px;
+  }
+  
+  .doctor-photo-fallback {
+    font-size: 28px;
+  }
+  
+  .doctor-photo-img {
+    object-position: center 20%; /* Еще выше для мобильных */
+  }
+}
+
+/* Очень маленькие экраны */
+@media (max-width: 360px) {
+  .doctor-photo-container {
+    width: 110px;
+    height: 110px;
+  }
+  
+  .doctor-photo-fallback {
+    font-size: 24px;
+  }
+}
+
+/* ========== ДОПОЛНИТЕЛЬНЫЕ СТИЛИ ========== */
+
+/* Для вертикальных фото (портретных) */
+.doctor-photo-img.portrait {
+  object-position: center top;
+  object-fit: contain;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+/* Для горизонтальных фото */
+.doctor-photo-img.landscape {
+  object-position: center center;
+  transform: scale(1.2);
+}
+
+/* Эффект при клике */
+.doctor-photo-frame:active {
+  transform: scale(0.98);
+  transition: transform 0.1s ease;
+}
+
+/* Градиентная обводка */
+.doctor-photo-frame {
+  background: 
+    radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.1) 0%, transparent 70%),
+    linear-gradient(135deg, rgba(52, 152, 219, 0.15), rgba(41, 128, 185, 0.25));
+}
+
+/* Стили для фото врачей на странице отзывов */
+.doctor-card .doctor-photo {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin: 0 auto 12px;
+  border: 3px solid rgba(52, 152, 219, 0.4);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  background: rgba(255, 255, 255, 0.1);
+  position: relative;
+}
+
+.doctor-card .doctor-photo-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top; /* Показываем верхнюю часть фото, где лицо */
+  display: block;
+  transform: scale(1.05); /* Немного увеличиваем чтобы лицо было видно */
+}
+
+/* Для фото врача в модальном окне */
+.modal-icon .doctor-photo-img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center top; /* Показываем верхнюю часть фото */
+  border: 3px solid rgba(86, 204, 242, 0.5);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  transform: scale(1.1); /* Увеличиваем чтобы лицо было видно */
+}
+
+/* Добавляем градиентную маску для плавного обрезания низа */
+.doctor-card .doctor-photo:after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 30px;
+  background: linear-gradient(to top, rgba(41, 128, 185, 0.1), transparent);
+  pointer-events: none;
+}
+
+/* Адаптивность */
+@media (max-width: 480px) {
+  .doctor-card .doctor-photo {
+    width: 70px;
+    height: 70px;
+    border-width: 2px;
+  }
+  
+  .doctor-card .doctor-photo-img {
+    object-position: center 20%; /* Для мобильных еще выше сдвигаем */
+  }
+  
+  .modal-icon .doctor-photo-img {
+    width: 60px;
+    height: 60px;
+    object-position: center 15%;
+  }
+  
+  .doctor-card .doctor-photo:after {
+    height: 20px;
+  }
+}
+
+/* Для вертикальных фото (портретных) */
+.doctor-photo-img.portrait {
+  object-position: center top;
+}
+
+/* Для горизонтальных фото */
+.doctor-photo-img.landscape {
+  object-position: center center;
+  transform: scale(1.2);
+}
+
+
+
+
+/* Стили для фото врача на странице услуг */
+.doctor-services-header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 25px;
+  background: rgba(41, 128, 185, 0.2);
+  border-radius: 20px;
+  padding: 20px;
+  border: 1px solid rgba(52, 152, 219, 0.3);
+}
+
+.doctor-services-photo {
+  flex-shrink: 0;
+}
+
+.doctor-photo-frame-small {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 3px solid rgba(86, 204, 242, 0.5);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.doctor-photo-img-small {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  transform: scale(1.05);
+}
+
+.doctor-photo-fallback-small {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #3498db, #2a5298);
+  color: white;
+  font-size: 32px;
+  border-radius: 50%;
+}
+
+.doctor-services-title {
+  flex: 1;
+}
+
+.doctor-services-title h2 {
+  color: white;
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0 0 8px 0;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  line-height: 1.3;
+}
+
+.doctor-full-name {
+  color: rgba(255, 255, 255, 0.95);
+  font-size: 16px;
+  font-weight: 500;
+  margin: 0;
+  line-height: 1.4;
+}
+
+/* Адаптивность */
+@media (max-width: 480px) {
+  .doctor-services-header {
+    padding: 16px;
+    gap: 15px;
+  }
+  
+  .doctor-photo-frame-small {
+    width: 75px;
+    height: 75px;
+    border-width: 2px;
+  }
+  
+  .doctor-photo-fallback-small {
+    font-size: 26px;
+  }
+  
+  .doctor-services-title h2 {
+    font-size: 18px;
+  }
+  
+  .doctor-full-name {
+    font-size: 15px;
   }
 }
