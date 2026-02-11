@@ -1,29 +1,32 @@
 import React from 'react';
+import { useTranslation } from 'react-i18next';
 
 const FemaleHealthPage = ({ onButtonClick, onBack }) => {
+  const { t } = useTranslation();
+  
   const femaleHealthServices = [
-    { name: '1. Клинический анализ крови с лейкоцитарной формулой и СОЭ (с микроскопией мазка крови при выявлении патологических изменений) (венозная кровь)', price: '530 руб' },
-    { name: '2. Общий анализ мочи скрининг (с микроскопией при выявлении патологических изменений)', price: '280 руб' },
-    { name: '3. Холестерин общий (венозная кровь)', price: '220 руб' },
-    { name: '4. Глюкоза (венозная кровь)', price: '190 руб' },
-    { name: '5. Креатинин (венозная кровь)', price: '230 руб' },
-    { name: '6. Мочевая кислота (венозная кровь)', price: '240 руб' },
-    { name: '7. Аспартатаминотрансфераза (АСТ) (венозная кровь)', price: '220 руб' },
-    { name: '8. Аланинаминотоансфераза (АСТ) (венозная кровь)', price: '250 руб' },
-    { name: '9. Амилаза (венозная кровь)', price: '240 руб' },
-    { name: '10. Фосфатаза щелочная (венозная кровь)', price: '220 руб' },
-    { name: '11. Билирубин общий (венозная кровь)', price: '200 руб' },
-    { name: '12. Альбумин (венозная кровь)', price: '240 руб' },
-    { name: '13. Амилаза (венозная кровь)', price: '240 руб' },
-    { name: '14. Микроскопическое исследование отделяемого мочеполовых органов женщин (микрофлора), 3 локализации', price: '520 руб' },
-    { name: '15. Цитологическое исследование мазков (соскобов) с поверхности шейки матки (по Романовскому)', price: '660 руб' },
-    { name: '16. Определение основных групп крови по системе АВО', price: '650 руб' },
-    { name: 'ИТОГО:', price: '5140 руб', isTotal: true },
-    { name: 'Назад', price: '' }
+    { name: t('femaleHealthPage.services.bloodAnalysis'), price: t('femaleHealthPage.prices.bloodAnalysis') },
+    { name: t('femaleHealthPage.services.urineAnalysis'), price: t('femaleHealthPage.prices.urineAnalysis') },
+    { name: t('femaleHealthPage.services.cholesterol'), price: t('femaleHealthPage.prices.cholesterol') },
+    { name: t('femaleHealthPage.services.glucose'), price: t('femaleHealthPage.prices.glucose') },
+    { name: t('femaleHealthPage.services.creatinine'), price: t('femaleHealthPage.prices.creatinine') },
+    { name: t('femaleHealthPage.services.uricAcid'), price: t('femaleHealthPage.prices.uricAcid') },
+    { name: t('femaleHealthPage.services.ast'), price: t('femaleHealthPage.prices.ast') },
+    { name: t('femaleHealthPage.services.alt'), price: t('femaleHealthPage.prices.alt') },
+    { name: t('femaleHealthPage.services.amylase1'), price: t('femaleHealthPage.prices.amylase1') },
+    { name: t('femaleHealthPage.services.alkalinePhosphatase'), price: t('femaleHealthPage.prices.alkalinePhosphatase') },
+    { name: t('femaleHealthPage.services.bilirubin'), price: t('femaleHealthPage.prices.bilirubin') },
+    { name: t('femaleHealthPage.services.albumin'), price: t('femaleHealthPage.prices.albumin') },
+    { name: t('femaleHealthPage.services.amylase2'), price: t('femaleHealthPage.prices.amylase2') },
+    { name: t('femaleHealthPage.services.microscopy'), price: t('femaleHealthPage.prices.microscopy') },
+    { name: t('femaleHealthPage.services.cytology'), price: t('femaleHealthPage.prices.cytology') },
+    { name: t('femaleHealthPage.services.bloodGroup'), price: t('femaleHealthPage.prices.bloodGroup') },
+    { name: t('femaleHealthPage.services.total'), price: t('femaleHealthPage.prices.total'), isTotal: true },
+    { name: t('femaleHealthPage.services.back'), price: '' }
   ];
 
   const handleServiceClick = (serviceName, servicePrice, isTotal) => {
-    if (serviceName === 'Назад') {
+    if (serviceName === t('femaleHealthPage.services.back')) {
       onBack();
     } else if (!isTotal) {
       onButtonClick(serviceName, servicePrice);
@@ -35,25 +38,25 @@ const FemaleHealthPage = ({ onButtonClick, onBack }) => {
       <header className="header">
         <div className="clinic-logo">
           <div className="logo-icon">👩</div>
-          <h1>Чек-ап. Женское здоровье</h1>
+          <h1>{t('femaleHealthPage.title')}</h1>
         </div>
         
         <div className="user-greeting">
-          <p>Комплексная программа обследования</p>
+          <p>{t('femaleHealthPage.subtitle')}</p>
         </div>
       </header>
 
       <main className="main-content">
         <div className="welcome-section">
-          <h2>Чек-ап. Женское здоровье</h2>
-          <p className="subtitle">Программа включает 16 исследований</p>
+          <h2>{t('femaleHealthPage.welcome')}</h2>
+          <p className="subtitle">{t('femaleHealthPage.description')}</p>
         </div>
 
         <div className="buttons-grid">
           {femaleHealthServices.map((service, index) => (
             <button 
               key={index}
-              className={`service-btn ${service.name === 'Назад' ? 'back-btn' : ''} ${service.isTotal ? 'total-btn' : ''}`}
+              className={`service-btn ${service.name === t('femaleHealthPage.services.back') ? 'back-btn' : ''} ${service.isTotal ? 'total-btn' : ''}`}
               onClick={() => handleServiceClick(service.name, service.price, service.isTotal)}
               disabled={service.isTotal}
             >
@@ -67,8 +70,8 @@ const FemaleHealthPage = ({ onButtonClick, onBack }) => {
       </main>
 
       <footer className="footer">
-        <p>Полное обследование женского здоровья</p>
-        <p className="footer-info">Комплексная диагностика по выгодной цене</p>
+        <p>{t('femaleHealthPage.footer.main')}</p>
+        <p className="footer-info">{t('femaleHealthPage.footer.info')}</p>
       </footer>
     </>
   );

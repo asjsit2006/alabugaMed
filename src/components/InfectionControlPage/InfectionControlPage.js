@@ -1,30 +1,33 @@
 import React from 'react';
+import { useTranslation } from 'react-i18next';
 
 const InfectionControlPage = ({ onButtonClick, onBack }) => {
+  const { t } = useTranslation();
+  
   const infectionServices = [
-    { name: '1. Клинический анализ крови лейкоцитарной формулой и СОЭ (с микроскопией мазка крови при выявлении патологических изменений)(венозная кровь)', price: '530 руб' },
-    { name: '2. Общий анализ мочи скрининг (с микроскопией при выявлении патологических изменений)', price: '280 руб' },
-    { name: '3. Холестерин общий (венозная кровь)', price: '220 руб' },
-    { name: '4. Глюкоза (венозная кровь)', price: '190 руб' },
-    { name: '5. Креатинин (венозная кровь)', price: '230 руб' },
-    { name: '6. Мочевая кислота (венозная кровь)', price: '240 руб' },
-    { name: '7. Аспартатаминотрансфераза (АСТ) (венозная кровь)', price: '220 руб' },
-    { name: '8. Аланинаминотрансфераза (АЛТ) (венозная кровь)', price: '250 руб' },
-    { name: '9. Амилаза (венозная кровь)', price: '240 руб' },
-    { name: '10. Фосфатаза щелочная (венозная кровь)', price: '220 руб' },
-    { name: '11. Билирубин общий (венозная кровь)', price: '200 руб' },
-    { name: '12. Альбумин (венозная кровь)', price: '240 руб' },
-    { name: '13. Амилаза (венозная кровь)', price: '240 руб' },
-    { name: '14. Качественный анализ на антитела к SARC-CoV-2 (экспресс-тест)', price: '350 руб' },
-    { name: '15. Качественный анализ на антитела к вирусу гриппа А и В (экспресс-тест)', price: '350 руб' },
-    { name: '16. Качественный анализ выявления стрептококков группы А (экспресс-тест)', price: '350 руб' },
-    { name: '17. Определение основных групп крови по системе АВО', price: '650 руб' },
-    { name: 'ИТОГО:', price: '5010 руб', isTotal: true },
-    { name: 'Назад', price: '' }
+    { name: t('infectionControlPage.services.bloodAnalysis'), price: t('infectionControlPage.prices.bloodAnalysis') },
+    { name: t('infectionControlPage.services.urineAnalysis'), price: t('infectionControlPage.prices.urineAnalysis') },
+    { name: t('infectionControlPage.services.cholesterol'), price: t('infectionControlPage.prices.cholesterol') },
+    { name: t('infectionControlPage.services.glucose'), price: t('infectionControlPage.prices.glucose') },
+    { name: t('infectionControlPage.services.creatinine'), price: t('infectionControlPage.prices.creatinine') },
+    { name: t('infectionControlPage.services.uricAcid'), price: t('infectionControlPage.prices.uricAcid') },
+    { name: t('infectionControlPage.services.ast'), price: t('infectionControlPage.prices.ast') },
+    { name: t('infectionControlPage.services.alt'), price: t('infectionControlPage.prices.alt') },
+    { name: t('infectionControlPage.services.amylase1'), price: t('infectionControlPage.prices.amylase1') },
+    { name: t('infectionControlPage.services.alkalinePhosphatase'), price: t('infectionControlPage.prices.alkalinePhosphatase') },
+    { name: t('infectionControlPage.services.bilirubin'), price: t('infectionControlPage.prices.bilirubin') },
+    { name: t('infectionControlPage.services.albumin'), price: t('infectionControlPage.prices.albumin') },
+    { name: t('infectionControlPage.services.amylase2'), price: t('infectionControlPage.prices.amylase2') },
+    { name: t('infectionControlPage.services.covidTest'), price: t('infectionControlPage.prices.covidTest') },
+    { name: t('infectionControlPage.services.fluTest'), price: t('infectionControlPage.prices.fluTest') },
+    { name: t('infectionControlPage.services.strepTest'), price: t('infectionControlPage.prices.strepTest') },
+    { name: t('infectionControlPage.services.bloodGroup'), price: t('infectionControlPage.prices.bloodGroup') },
+    { name: t('infectionControlPage.services.total'), price: t('infectionControlPage.prices.total'), isTotal: true },
+    { name: t('infectionControlPage.services.back'), price: '' }
   ];
 
   const handleServiceClick = (serviceName, servicePrice, isTotal) => {
-    if (serviceName === 'Назад') {
+    if (serviceName === t('infectionControlPage.services.back')) {
       onBack();
     } else if (!isTotal) {
       onButtonClick(serviceName, servicePrice);
@@ -36,25 +39,25 @@ const InfectionControlPage = ({ onButtonClick, onBack }) => {
       <header className="header">
         <div className="clinic-logo">
           <div className="logo-icon">🦠</div>
-          <h1>Инфекционный контроль</h1>
+          <h1>{t('infectionControlPage.title')}</h1>
         </div>
         
         <div className="user-greeting">
-          <p>Программа контроля инфекционных заболеваний</p>
+          <p>{t('infectionControlPage.subtitle')}</p>
         </div>
       </header>
 
       <main className="main-content">
         <div className="welcome-section">
-          <h2>Инфекционный контроль</h2>
-          <p className="subtitle">Программа включает 17 исследований</p>
+          <h2>{t('infectionControlPage.welcome')}</h2>
+          <p className="subtitle">{t('infectionControlPage.description')}</p>
         </div>
 
         <div className="buttons-grid">
           {infectionServices.map((service, index) => (
             <button 
               key={index}
-              className={`service-btn ${service.name === 'Назад' ? 'back-btn' : ''} ${service.isTotal ? 'total-btn' : ''}`}
+              className={`service-btn ${service.name === t('infectionControlPage.services.back') ? 'back-btn' : ''} ${service.isTotal ? 'total-btn' : ''}`}
               onClick={() => handleServiceClick(service.name, service.price, service.isTotal)}
               disabled={service.isTotal}
             >
@@ -68,8 +71,8 @@ const InfectionControlPage = ({ onButtonClick, onBack }) => {
       </main>
 
       <footer className="footer">
-        <p>Контроль инфекционных заболеваний</p>
-        <p className="footer-info">Комплексная диагностика по выгодной цене</p>
+        <p>{t('infectionControlPage.footer.main')}</p>
+        <p className="footer-info">{t('infectionControlPage.footer.info')}</p>
       </footer>
     </>
   );

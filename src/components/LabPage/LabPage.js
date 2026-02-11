@@ -1,39 +1,42 @@
 import React from 'react';
+import { useTranslation } from 'react-i18next';
 
 const LabPage = ({ onButtonClick, onBack, onOpenMicroscopy, onOpenMicroscopyUro, onOpenClinical, onOpenBlood, onOpenBiochemistry, onOpenCoagulation, onOpenSerology, onOpenExpress, onOpenCytology }) => {
+  const { t } = useTranslation();
+  
   const labServices = [
-    { icon: '🔬', name: 'Микроскопическое исследование и патогенные грибы', price: '' },
-    { icon: '📊', name: 'Микроскопическое исследование', price: '' },
-    { icon: '🧪', name: 'Клиническое исследование мочи/кала', price: '' },
-    { icon: '💉', name: 'Клиническое исследование крови', price: '' },
-    { icon: '📈', name: 'Биохимическое исследование крови', price: '' },
-    { icon: '🩸', name: 'Исследование свертываемости крови', price: '' },
-    { icon: '🧫', name: 'Серологические исследования', price: '' },
-    { icon: '⚡', name: 'Экспресс-тестирование', price: '' },
-    { icon: '🔍', name: 'Цитология', price: '' },
-    { icon: '⬅️', name: 'Назад', price: '' }
+    { icon: 'microscopy.png', name: t('labPage.services.microscopy'), price: '' },
+    { icon: 'uroscopy.png', name: t('labPage.services.microscopyUro'), price: '' },
+    { icon: 'urine.png', name: t('labPage.services.clinical'), price: '' },
+    { icon: 'blood-test.png', name: t('labPage.services.blood'), price: '' },
+    { icon: 'biochemistry.png', name: t('labPage.services.biochemistry'), price: '' },
+    { icon: 'coagulation.png', name: t('labPage.services.coagulation'), price: '' },
+    { icon: 'serology.png', name: t('labPage.services.serology'), price: '' },
+    { icon: 'express-test.png', name: t('labPage.services.express'), price: '' },
+    { icon: 'cytology.png', name: t('labPage.services.cytology'), price: '' },
+    { icon: 'back.png', name: t('labPage.services.back'), price: '' }
   ];
 
   const handleServiceClick = (serviceName) => {
-    if (serviceName === 'Назад') {
+    if (serviceName === t('labPage.services.back')) {
       onBack();
-    } else if (serviceName === 'Микроскопическое исследование и патогенные грибы') {
+    } else if (serviceName === t('labPage.services.microscopy')) {
       onOpenMicroscopy();
-    } else if (serviceName === 'Микроскопическое исследование') {
+    } else if (serviceName === t('labPage.services.microscopyUro')) {
       onOpenMicroscopyUro();
-    } else if (serviceName === 'Клиническое исследование мочи/кала') {
+    } else if (serviceName === t('labPage.services.clinical')) {
       onOpenClinical();
-    } else if (serviceName === 'Клиническое исследование крови') {
+    } else if (serviceName === t('labPage.services.blood')) {
       onOpenBlood();
-    } else if (serviceName === 'Биохимическое исследование крови') {
+    } else if (serviceName === t('labPage.services.biochemistry')) {
       onOpenBiochemistry();
-    } else if (serviceName === 'Исследование свертываемости крови') {
+    } else if (serviceName === t('labPage.services.coagulation')) {
       onOpenCoagulation();
-    } else if (serviceName === 'Серологические исследования') {
+    } else if (serviceName === t('labPage.services.serology')) {
       onOpenSerology();
-    } else if (serviceName === 'Экспресс-тестирование') {
+    } else if (serviceName === t('labPage.services.express')) {
       onOpenExpress();
-    } else if (serviceName === 'Цитология') {
+    } else if (serviceName === t('labPage.services.cytology')) {
       onOpenCytology();
     } else {
       onButtonClick(serviceName);
@@ -44,29 +47,38 @@ const LabPage = ({ onButtonClick, onBack, onOpenMicroscopy, onOpenMicroscopyUro,
     <>
       <header className="header">
         <div className="clinic-logo">
-          <div className="logo-icon">🧪</div>
-          <h1>Лабораторная диагностика</h1>
+          <div className="logo-icon">
+            <img src="/icons/lab.png" alt={t('labPage.title')} width="40" height="40" />
+          </div>
+          <h1>{t('labPage.title')}</h1>
         </div>
         
         <div className="user-greeting">
-          <p>Точные анализы на современном оборудовании</p>
+          <p>{t('labPage.subtitle')}</p>
         </div>
       </header>
 
       <main className="main-content">
         <div className="welcome-section">
-          <h2>Лабораторные исследования</h2>
-          <p className="subtitle">Выберите тип лабораторного исследования</p>
+          <h2>{t('labPage.welcome')}</h2>
+          <p className="subtitle">{t('labPage.chooseService')}</p>
         </div>
 
         <div className="buttons-grid">
           {labServices.map((service, index) => (
             <button 
               key={index}
-              className={`service-btn ${service.name === 'Назад' ? 'back-btn' : ''}`}
+              className={`service-btn ${service.name === t('labPage.services.back') ? 'back-btn' : ''}`}
               onClick={() => handleServiceClick(service.name)}
             >
-              <span className="btn-icon">{service.icon}</span>
+              <span className="btn-icon">
+                <img 
+                  src={`/icons/${service.icon}`} 
+                  alt={service.name} 
+                  width="30" 
+                  height="30" 
+                />
+              </span>
               <div className="service-info">
                 <span className="service-name">{service.name}</span>
               </div>
@@ -76,8 +88,8 @@ const LabPage = ({ onButtonClick, onBack, onOpenMicroscopy, onOpenMicroscopyUro,
       </main>
 
       <footer className="footer">
-        <p>Высокая точность • Быстрые результаты</p>
-        <p className="footer-info">Все анализы выполняются в собственной лаборатории</p>
+        <p>{t('labPage.footer.main')}</p>
+        <p className="footer-info">{t('labPage.footer.info')}</p>
       </footer>
     </>
   );

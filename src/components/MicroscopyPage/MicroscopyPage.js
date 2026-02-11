@@ -1,15 +1,18 @@
 import React from 'react';
+import { useTranslation } from 'react-i18next';
 
 const MicroscopyPage = ({ onButtonClick, onBack }) => {
+  const { t } = useTranslation();
+  
   const microscopyServices = [
-    { icon: '💅', name: 'Мазок из области ногтевой пластины на грибы рода кандида', price: '650 руб' },
-    { icon: '🦠', name: 'Мазок с поверхности кожи на грибы рода кандида', price: '500 руб' },
-    { icon: '👩', name: 'Микроскопическое исследование волос на дерматомицеты', price: '620 руб' },
-    { icon: '⬅️', name: 'Назад', price: '' }
+    { icon: '💅', name: t('microscopyPage.services.nail'), price: t('microscopyPage.prices.nail') },
+    { icon: '🦠', name: t('microscopyPage.services.skin'), price: t('microscopyPage.prices.skin') },
+    { icon: '👩', name: t('microscopyPage.services.hair'), price: t('microscopyPage.prices.hair') },
+    { icon: '⬅️', name: t('microscopyPage.services.back'), price: '' }
   ];
 
   const handleServiceClick = (serviceName, servicePrice) => {
-    if (serviceName === 'Назад') {
+    if (serviceName === t('microscopyPage.services.back')) {
       onBack();
     } else {
       onButtonClick(serviceName, servicePrice);
@@ -18,31 +21,28 @@ const MicroscopyPage = ({ onButtonClick, onBack }) => {
 
   return (
     <>
-      {/* Шапка раздела Микроскопических исследований */}
       <header className="header">
         <div className="clinic-logo">
           <div className="logo-icon">🔬</div>
-          <h1>Микроскопические исследования</h1>
+          <h1>{t('microscopyPage.title')}</h1>
         </div>
         
         <div className="user-greeting">
-          <p>Исследования на патогенные грибы</p>
+          <p>{t('microscopyPage.subtitle')}</p>
         </div>
       </header>
 
-      {/* Основной контент */}
       <main className="main-content">
         <div className="welcome-section">
-          <h2>Микроскопическое исследование патогенные грибы рода</h2>
-          <p className="subtitle">Выберите тип исследования</p>
+          <h2>{t('microscopyPage.welcome')}</h2>
+          <p className="subtitle">{t('microscopyPage.chooseStudy')}</p>
         </div>
 
-        {/* Сетка кнопок микроскопических услуг */}
         <div className="buttons-grid">
           {microscopyServices.map((service, index) => (
             <button 
               key={index}
-              className={`service-btn ${service.name === 'Назад' ? 'back-btn' : ''}`}
+              className={`service-btn ${service.name === t('microscopyPage.services.back') ? 'back-btn' : ''}`}
               onClick={() => handleServiceClick(service.name, service.price)}
             >
               <span className="btn-icon">{service.icon}</span>
@@ -55,10 +55,9 @@ const MicroscopyPage = ({ onButtonClick, onBack }) => {
         </div>
       </main>
 
-      {/* Футер */}
       <footer className="footer">
-        <p>Точная диагностика грибковых заболеваний</p>
-        <p className="footer-info">Результаты готовы в течение 2-3 рабочих дней</p>
+        <p>{t('microscopyPage.footer.main')}</p>
+        <p className="footer-info">{t('microscopyPage.footer.info')}</p>
       </footer>
     </>
   );

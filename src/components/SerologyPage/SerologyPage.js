@@ -1,13 +1,16 @@
 import React from 'react';
+import { useTranslation } from 'react-i18next';
 
 const SerologyPage = ({ onButtonClick, onBack }) => {
+  const { t } = useTranslation();
+  
   const serologyServices = [
-    { icon: '🧫', name: 'RPR исследование на выявление полуколичественным методом сифилиса Treponema pallidum', price: '320 руб' },
-    { icon: '⬅️', name: 'Назад', price: '' }
+    { icon: '🧫', name: t('serologyPage.services.syphilis'), price: t('serologyPage.prices.syphilis') },
+    { icon: '⬅️', name: t('serologyPage.services.back'), price: '' }
   ];
 
   const handleServiceClick = (serviceName, servicePrice) => {
-    if (serviceName === 'Назад') {
+    if (serviceName === t('serologyPage.services.back')) {
       onBack();
     } else {
       onButtonClick(serviceName, servicePrice);
@@ -19,25 +22,25 @@ const SerologyPage = ({ onButtonClick, onBack }) => {
       <header className="header">
         <div className="clinic-logo">
           <div className="logo-icon">🧫</div>
-          <h1>Серологические исследования</h1>
+          <h1>{t('serologyPage.title')}</h1>
         </div>
         
         <div className="user-greeting">
-          <p>Исследования на инфекционные заболевания</p>
+          <p>{t('serologyPage.subtitle')}</p>
         </div>
       </header>
 
       <main className="main-content">
         <div className="welcome-section">
-          <h2>Серологические исследования</h2>
-          <p className="subtitle">Выберите тип исследования</p>
+          <h2>{t('serologyPage.welcome')}</h2>
+          <p className="subtitle">{t('serologyPage.chooseStudy')}</p>
         </div>
 
         <div className="buttons-grid">
           {serologyServices.map((service, index) => (
             <button 
               key={index}
-              className={`service-btn ${service.name === 'Назад' ? 'back-btn' : ''}`}
+              className={`service-btn ${service.name === t('serologyPage.services.back') ? 'back-btn' : ''}`}
               onClick={() => handleServiceClick(service.name, service.price)}
             >
               <span className="btn-icon">{service.icon}</span>
@@ -51,8 +54,8 @@ const SerologyPage = ({ onButtonClick, onBack }) => {
       </main>
 
       <footer className="footer">
-        <p>Точная диагностика инфекционных заболеваний</p>
-        <p className="footer-info">Результаты готовы в течение 1-2 рабочих дней</p>
+        <p>{t('serologyPage.footer.main')}</p>
+        <p className="footer-info">{t('serologyPage.footer.info')}</p>
       </footer>
     </>
   );

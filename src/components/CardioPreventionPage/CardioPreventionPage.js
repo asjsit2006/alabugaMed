@@ -1,28 +1,31 @@
 import React from 'react';
+import { useTranslation } from 'react-i18next';
 
 const CardioPreventionPage = ({ onButtonClick, onBack }) => {
+  const { t } = useTranslation();
+  
   const cardioServices = [
-    { name: '1. Клинический анализ крови с лейкоцитарной формулой и СОЭ (с микроскопией мазка крови при выявлении патологических изменений)(венозная кровь)', price: '530 руб' },
-    { name: '2. Общий анализ мочи скрининг (с микроскопией при выявлении патологических изменений)', price: '280 руб' },
-    { name: '3. Холестерин общий (венозная кровь)', price: '220 руб' },
-    { name: '4. Глюкоза (венозная кровь)', price: '190 руб' },
-    { name: '5. Креатинин (венозная кровь)', price: '230 руб' },
-    { name: '6. Мочевая кислота (венозная кровь)', price: '240 руб' },
-    { name: '7. Аспартатаминотрансфераза (АСТ) (венозная кровь)', price: '220 руб' },
-    { name: '8. Аланинаминотрансфераза(АСТ) (венозная кровь)', price: '250 руб' },
-    { name: '9. Амилаза (венозная кровь)', price: '240 руб' },
-    { name: '10. Фосфатаза щелочная (венозная кровь)', price: '220 руб' },
-    { name: '11. Билирубин общий (венозная кровь)', price: '200 руб' },
-    { name: '12. Альбумин (венозная кровь)', price: '240 руб' },
-    { name: '13. Амилаза (венозная кровь)', price: '240 руб' },
-    { name: '14. АЧТВ/АПТВ (время, отношение) половых органов мужчин (микрофлора)', price: '290 руб' },
-    { name: '15. Определение основных групп крови по системе ABO', price: '650 руб' },
-    { name: 'ИТОГО:', price: '4550 руб', isTotal: true },
-    { name: 'Назад', price: '' }
+    { name: t('cardioPreventionPage.services.bloodAnalysis'), price: t('cardioPreventionPage.prices.bloodAnalysis') },
+    { name: t('cardioPreventionPage.services.urineAnalysis'), price: t('cardioPreventionPage.prices.urineAnalysis') },
+    { name: t('cardioPreventionPage.services.cholesterol'), price: t('cardioPreventionPage.prices.cholesterol') },
+    { name: t('cardioPreventionPage.services.glucose'), price: t('cardioPreventionPage.prices.glucose') },
+    { name: t('cardioPreventionPage.services.creatinine'), price: t('cardioPreventionPage.prices.creatinine') },
+    { name: t('cardioPreventionPage.services.uricAcid'), price: t('cardioPreventionPage.prices.uricAcid') },
+    { name: t('cardioPreventionPage.services.ast'), price: t('cardioPreventionPage.prices.ast') },
+    { name: t('cardioPreventionPage.services.alt'), price: t('cardioPreventionPage.prices.alt') },
+    { name: t('cardioPreventionPage.services.amylase1'), price: t('cardioPreventionPage.prices.amylase1') },
+    { name: t('cardioPreventionPage.services.alkalinePhosphatase'), price: t('cardioPreventionPage.prices.alkalinePhosphatase') },
+    { name: t('cardioPreventionPage.services.bilirubin'), price: t('cardioPreventionPage.prices.bilirubin') },
+    { name: t('cardioPreventionPage.services.albumin'), price: t('cardioPreventionPage.prices.albumin') },
+    { name: t('cardioPreventionPage.services.amylase2'), price: t('cardioPreventionPage.prices.amylase2') },
+    { name: t('cardioPreventionPage.services.aptt'), price: t('cardioPreventionPage.prices.aptt') },
+    { name: t('cardioPreventionPage.services.bloodGroup'), price: t('cardioPreventionPage.prices.bloodGroup') },
+    { name: t('cardioPreventionPage.services.total'), price: t('cardioPreventionPage.prices.total'), isTotal: true },
+    { name: t('cardioPreventionPage.services.back'), price: '' }
   ];
 
   const handleServiceClick = (serviceName, servicePrice, isTotal) => {
-    if (serviceName === 'Назад') {
+    if (serviceName === t('cardioPreventionPage.services.back')) {
       onBack();
     } else if (!isTotal) {
       onButtonClick(serviceName, servicePrice);
@@ -34,25 +37,25 @@ const CardioPreventionPage = ({ onButtonClick, onBack }) => {
       <header className="header">
         <div className="clinic-logo">
           <div className="logo-icon">❤️</div>
-          <h1>Профилактика СС заболеваний</h1>
+          <h1>{t('cardioPreventionPage.title')}</h1>
         </div>
         
         <div className="user-greeting">
-          <p>Программа профилактики сердечно-сосудистых заболеваний</p>
+          <p>{t('cardioPreventionPage.subtitle')}</p>
         </div>
       </header>
 
       <main className="main-content">
         <div className="welcome-section">
-          <h2>Профилактика СС заболеваний</h2>
-          <p className="subtitle">Программа включает 15 исследований</p>
+          <h2>{t('cardioPreventionPage.welcome')}</h2>
+          <p className="subtitle">{t('cardioPreventionPage.description')}</p>
         </div>
 
         <div className="buttons-grid">
           {cardioServices.map((service, index) => (
             <button 
               key={index}
-              className={`service-btn ${service.name === 'Назад' ? 'back-btn' : ''} ${service.isTotal ? 'total-btn' : ''}`}
+              className={`service-btn ${service.name === t('cardioPreventionPage.services.back') ? 'back-btn' : ''} ${service.isTotal ? 'total-btn' : ''}`}
               onClick={() => handleServiceClick(service.name, service.price, service.isTotal)}
               disabled={service.isTotal}
             >
@@ -66,8 +69,8 @@ const CardioPreventionPage = ({ onButtonClick, onBack }) => {
       </main>
 
       <footer className="footer">
-        <p>Профилактика сердечно-сосудистых заболеваний</p>
-        <p className="footer-info">Комплексная диагностика по выгодной цене</p>
+        <p>{t('cardioPreventionPage.footer.main')}</p>
+        <p className="footer-info">{t('cardioPreventionPage.footer.info')}</p>
       </footer>
     </>
   );

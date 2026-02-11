@@ -1,0 +1,1102 @@
+{
+  "mainPage": {
+    "welcome": "Welcome!",
+    "title": "Hello, my name is AlabugaMed",
+    "subtitle": "How can I help you?",
+    "price": "View price list",
+    "checkup": "Medical check-ups",
+    "review": "Leave a review",
+    "faq": "Frequently asked questions",
+    "contacts": "Our contacts",
+    "support": "Support",
+    "lang": "Change language"
+  },
+  "pricePage": {
+    "title": "Price list",
+    "subtitle": "Select service category",
+    "welcome": "Our services and prices",
+    "chooseCategory": "Choose the category you are interested in",
+    "categories": {
+      "radiology": "Radiation diagnostics",
+      "labDiagnostics": "Laboratory diagnostics",
+      "checkup": "Check-up",
+      "functionalDiagnostics": "Functional diagnostics",
+      "cosmetology": "Cosmetology",
+      "doctorServices": "Doctor consultations and services",
+      "emergency": "Emergency care",
+      "back": "Back"
+    },
+    "footer": {
+      "main": "Current prices • Pre-registration",
+      "info": "Prices may vary depending on the complexity of the procedure"
+    }
+  },
+  "faqPage": {
+    "title": "Frequently asked questions",
+    "subtitle": "Find answers to popular questions",
+    "backButton": "Return to main menu",
+    "questions": {
+      "howToBook": "How to book an appointment at AlabugaMed?",
+      "requiredDocuments": "What documents are needed for the visit?",
+      "insurance": "Do you work with insurance?",
+      "urgentTests": "Are there urgent tests?",
+      "getResults": "How to get test results?",
+      "medicalExam": "Do you conduct medical examinations?",
+      "homeDoctor": "Can I call a doctor to my home?",
+      "parking": "Is there parking for patients?",
+      "paymentMethods": "What payment methods do you accept?",
+      "taxDeduction": "Can I get a tax deduction?"
+    },
+    "answers": {
+      "howToBook": "Select a service in the 'View price list' section, click 'Select'. Our administrator will contact you to confirm the appointment.",
+      "requiredDocuments": "Passport, compulsory health insurance/voluntary health insurance policy (if available). For foreign citizens - passport with translation and migration card.",
+      "insurance": "Yes, we cooperate with leading insurance companies. Check with your insurer if our center is in their network of clinics.",
+      "urgentTests": "Yes, we perform express tests CITO (within 1-2 hours). Basic blood, urine, and COVID tests are available.",
+      "getResults": "Results are available: 1) in your personal account on the website, 2) by email, 3) in printed form at the registration desk.",
+      "medicalExam": "Yes, full range of medical examination under compulsory health insurance and extended check-up programs with individual recommendations.",
+      "homeDoctor": "Yes, therapist, pediatrician, and specialized doctors. The service is available within the city. Cost from 3000 ₽.",
+      "parking": "Yes, free guarded parking on the clinic territory. Just tell the guard your car number.",
+      "paymentMethods": "Cash, bank cards (Visa, MasterCard, Mir), bank transfer for legal entities, payment via SBP.",
+      "taxDeduction": "Yes, when paying for medical services, you can get a 13% tax deduction. We provide all necessary documents."
+    }
+  },
+  "radiologyPage": {
+    "title": "Radiation diagnostics",
+    "subtitle": "Modern diagnostic equipment",
+    "welcome": "Radiation diagnostics",
+    "description": "Accurate diagnostics on modern equipment",
+    "services": {
+      "ct": "Computed tomography/CT",
+      "xray": "X-ray/MMG",
+      "mri": "MRI",
+      "back": "Back"
+    },
+    "footer": {
+      "main": "High-precision diagnostics • Modern equipment",
+      "info": "All studies are conducted by qualified specialists"
+    }
+  },
+  "labPage": {
+    "title": "Laboratory diagnostics",
+    "subtitle": "Accurate tests on modern equipment",
+    "welcome": "Laboratory studies",
+    "chooseService": "Select type of laboratory study",
+    "services": {
+      "microscopy": "Microscopic examination and pathogenic fungi",
+      "microscopyUro": "Microscopic examination",
+      "clinical": "Clinical examination of urine/feces",
+      "blood": "Clinical blood test",
+      "biochemistry": "Biochemical blood test",
+      "coagulation": "Blood clotting study",
+      "serology": "Serological studies",
+      "express": "Express testing",
+      "cytology": "Cytology",
+      "back": "Back"
+    },
+    "footer": {
+      "main": "High accuracy • Fast results",
+      "info": "All tests are performed in our own laboratory"
+    }
+  },
+  "checkupPage": {
+    "title": "Check-up programs",
+    "subtitle": "Comprehensive examination programs",
+    "welcome": "Check-up programs",
+    "chooseProgram": "Select comprehensive examination program",
+    "services": {
+      "maleHealth": "Men's health",
+      "femaleHealth": "Women's health",
+      "cardioPrevention": "Cardiovascular disease prevention",
+      "infectionControl": "Infection control",
+      "back": "Back"
+    },
+    "footer": {
+      "main": "Comprehensive examination • Individual approach",
+      "info": "Programs are developed taking into account age and gender characteristics"
+    }
+  },
+  "functionalPage": {
+    "title": "Functional diagnostics",
+    "subtitle": "Cardiovascular system function studies",
+    "welcome": "Functional diagnostics",
+    "chooseService": "Select type of functional study",
+    "services": {
+      "ekg": "Electrocardiogram registration",
+      "holterEkg": "Holter monitoring of heart rhythm",
+      "holterPressure": "Holter monitoring of blood pressure",
+      "back": "Back"
+    },
+    "prices": {
+      "ekg": "450 rub",
+      "holterEkg": "2300 rub",
+      "holterPressure": "2400 rub"
+    },
+    "footer": {
+      "main": "Accurate diagnosis of body functions",
+      "info": "Modern equipment for accurate results"
+    }
+  },
+  "cosmetologyPage": {
+    "title": "Cosmetology",
+    "subtitle": "Modern cosmetological procedures",
+    "welcome": "Cosmetology",
+    "chooseProcedure": "Select cosmetological procedure",
+    "services": {
+      "removal": "Tumor removal",
+      "phototherapy": "Phototherapy",
+      "vesselRemoval": "Vessel removal, couperosis, rosacea",
+      "skinResurfacing": "Fractional skin resurfacing",
+      "back": "Back"
+    },
+    "footer": {
+      "main": "Modern equipment • Qualified specialists",
+      "info": "Procedures are performed by certified cosmetologists"
+    }
+  },
+  "doctorsPage": {
+    "title": "Doctor consultations",
+    "subtitle": "Specialist consultations and examinations",
+    "doctorInfo": "Doctor information",
+    "backToList": "Back to doctor list",
+    "backToMain": "Return to main menu",
+    "ourSpecialists": "Our specialists",
+    "chooseDoctor": "Select doctor for appointment",
+    "bookAppointment": "Book appointment",
+    "scheduleTitle": "Appointment schedule:",
+    "aboutDoctor": "About the doctor:",
+    "photoAlt": "Photo of {{name}}",
+    "doctors": {
+      "ent": {
+        "specialty": "Otolaryngologist",
+        "name": "Magomedov Ruslan Valerievich",
+        "description": "Your trusted specialist in ear, nose and throat health. He has over seven years of practice, during which he received fundamental education in otolaryngology and continued to improve his skills. His qualifications are constantly being improved, as evidenced by courses in occupational pathology in otolaryngology, emergency care and cardiopulmonary resuscitation, as well as specialization in the diagnosis and treatment of coronavirus infection.",
+        "schedule": [
+          "from 08:00-13:30 medical examinations",
+          "from 13:00-14:00 available",
+          "from 14:00-15:00 available",
+          "from 15:00-16:00 available",
+          "from 16:00-17:00 available"
+        ]
+      },
+      "pediatrician": {
+        "specialty": "Pediatrician",
+        "name": "Menshova Tatyana Alexandrovna",
+        "description": "In 2009 she graduated from SibSMU with a degree in Pediatrics, successfully completing internship and residency in infectious diseases. For 15 years she has been implementing clinical practice as a pediatrician and infectious disease specialist in leading medical institutions. She has been awarded honorary certificates and letters of gratitude for her significant contribution to the development of medical science and effective measures to prevent COVID-19, confirming her high professionalism and responsibility.",
+        "schedule": [
+          "from 08:00-13:30 medical examinations",
+          "from 13:00-14:00 available",
+          "from 14:00-15:00 available",
+          "from 15:00-16:00 available",
+          "from 16:00-17:00 available"
+        ]
+      },
+      "psychiatrist": {
+        "specialty": "Psychiatrist",
+        "name": "Kuklina Anna Mikhailovna",
+        "description": "Psychiatrist, psychotherapist, narcologist of the highest category, Candidate of Medical Sciences. Work experience - more than 16 years. I work with adolescents within the framework of deviant and autoaggressive behavior, as well as depressive disorders. In addition, I consult people over 18 years old on the entire spectrum of mental disorders. I also work separately with patients suffering from various types of addictions.",
+        "schedule": [
+          "from 08:00-13:30 medical examinations",
+          "from 13:00-14:00 available",
+          "from 14:00-15:00 available",
+          "from 15:00-16:00 available",
+          "from 16:00-17:00 available"
+        ]
+      },
+      "dermatologist": {
+        "specialty": "Dermatologist",
+        "name": "Rauashde Karina Raedovna",
+        "description": "Qualified dermatologist with over 10 years of experience. Specializes in the treatment of skin diseases, allergic reactions, acne and other dermatological problems.",
+        "schedule": [
+          "from 08:00-13:30 medical examinations",
+          "from 13:00-14:00 available",
+          "from 14:00-15:00 available",
+          "from 15:00-16:00 available",
+          "from 16:00-17:00 available"
+        ]
+      },
+      "ophthalmologist": {
+        "specialty": "Ophthalmologist",
+        "name": "Yusupova Chamanora Ashuralievna",
+        "description": "Ophthalmologist, graduate of the Department of Ophthalmology of Kazan State Medical University. She received a specialty in pediatrics at the Chita State Medical Academy, then completed an internship at the Moscow branch of the MNTK 'Eye Microsurgery named after S. N. Fedorov'. Specializes in anterior segment pathology.",
+        "schedule": [
+          "from 08:00-13:30 medical examinations",
+          "from 13:00-14:00 available",
+          "from 14:00-15:00 available",
+          "from 15:00-16:00 available",
+          "from 16:00-17:00 available"
+        ]
+      },
+      "dentist": {
+        "specialty": "Dentist",
+        "name": "Suslov Igor Mikhailovich",
+        "description": "Highly qualified specialist with impressive work experience: has extensive internship experience abroad, including China and Hong Kong; in 2023 he defended his PhD in Hong Kong. Fluent in English, which allows him to receive foreign patients.",
+        "schedule": [
+          "from 08:00-13:30 medical examinations",
+          "from 13:00-14:00 available",
+          "from 14:00-15:00 available",
+          "from 15:00-16:00 available",
+          "from 16:00-17:00 available"
+        ]
+      },
+      "neurologist": {
+        "specialty": "Neurologist",
+        "name": "Sirazov Zufar Saubanovich",
+        "description": "Leading neurologist of the clinic with expertise in diseases of the nervous system. Specializes in the treatment of headaches, back pain, and stroke consequences.",
+        "schedule": [
+          "from 08:00-13:30 medical examinations",
+          "from 13:00-14:00 available",
+          "from 14:00-15:00 available",
+          "from 15:00-16:00 available",
+          "from 16:00-17:00 available"
+        ]
+      }
+    }
+  },
+  "ctPage": {
+    "title": "Computed tomography",
+    "subtitle": "Modern accurate diagnostics",
+    "welcome": "CT studies",
+    "chooseStudy": "Select type of study",
+    "services": {
+      "brain": "CT of the brain",
+      "spine": "CT of the spine (1 section)",
+      "lungs": "CT of the lungs",
+      "abdomen": "CT of abdominal organs",
+      "kidneys": "CT of kidneys and adrenal glands",
+      "pelvis": "CT of pelvic organs",
+      "sinuses": "CT of paranasal sinuses",
+      "arm": "CT of upper limb",
+      "leg": "CT of lower limb",
+      "ear": "CT of temporal bone",
+      "aorta": "CT of abdominal aorta",
+      "back": "Back"
+    },
+    "prices": {
+      "brain": "2500 rub",
+      "spine": "2500 rub",
+      "lungs": "2800 rub",
+      "abdomen": "2600 rub",
+      "kidneys": "2500 rub",
+      "pelvis": "2500 rub",
+      "sinuses": "2300 rub",
+      "arm": "3300 rub",
+      "leg": "3300 rub",
+      "ear": "2600 rub",
+      "aorta": "7200 rub"
+    },
+    "footer": {
+      "main": "High quality images • Fast interpretation",
+      "info": "Appointment for study by prior registration"
+    }
+  },
+  "xrayPage": {
+    "title": "X-ray/MMG",
+    "subtitle": "Classical radiography and mammography",
+    "welcome": "Radiological studies",
+    "chooseStudy": "Select type of study",
+    "services": {
+      "ear": "X-ray of temporal bone",
+      "nose": "X-ray of nasal bones",
+      "skull": "X-ray of skull",
+      "lungs": "X-ray of lungs",
+      "fluorography": "Fluorography",
+      "abdomen": "X-ray of abdominal cavity",
+      "thigh": "X-ray of thigh/shank",
+      "chestSpine": "X-ray of thoracic spine",
+      "foot": "X-ray of foot",
+      "joint": "X-ray of joint",
+      "neckSpine": "X-ray of cervical spine",
+      "clavicle": "X-ray of clavicle",
+      "pelvis": "X-ray of pelvic bones",
+      "scapula": "X-ray of scapula",
+      "shoulder": "X-ray of shoulder/forearm",
+      "lumbarSpine": "X-ray of lumbar spine",
+      "mammography": "Mammography",
+      "back": "Back"
+    },
+    "prices": {
+      "ear": "750 rub",
+      "nose": "700 rub",
+      "skull": "800 rub",
+      "lungs": "800 rub",
+      "fluorography": "450 rub",
+      "abdomen": "750 rub",
+      "thigh": "600 rub",
+      "chestSpine": "600 rub",
+      "foot": "900 rub",
+      "joint": "650 rub",
+      "neckSpine": "650 rub",
+      "clavicle": "600 rub",
+      "pelvis": "700 rub",
+      "scapula": "600 rub",
+      "shoulder": "600 rub",
+      "lumbarSpine": "600 rub",
+      "mammography": "750 rub"
+    },
+    "footer": {
+      "main": "Fast diagnostics • Affordable prices",
+      "info": "Results ready within 30 minutes"
+    }
+  },
+  "mriPage": {
+    "title": "Magnetic resonance imaging",
+    "subtitle": "High-precision diagnostics without radiation",
+    "welcome": "MRI studies",
+    "chooseStudy": "Select type of magnetic resonance imaging",
+    "services": {
+      "sacralSpine": "MRI of sacral spine and coccyx",
+      "lumbarSpine": "MRI of lumbar spine",
+      "thoracicSpine": "MRI of thoracic spine",
+      "cervicalSpine": "MRI of cervical spine",
+      "brain": "MRI of brain",
+      "sinusesTreatment": "MRI of nasal sinuses before and after treatment",
+      "brainArteries": "MRI of brain arteries",
+      "brainVeins": "MRI of brain veins",
+      "paranasalSinuses": "MRI of paranasal sinuses",
+      "eyeOrbits": "MRI of eye orbits area",
+      "pituitary": "MRI of pituitary gland",
+      "softTissues": "MRI of soft tissues",
+      "abdominal": "MRI of abdominal area",
+      "retroperitoneal": "MRI of retroperitoneal space",
+      "pelvis": "MRI of pelvic organs",
+      "rectum": "MRI of rectum",
+      "scrotum": "MRI of scrotum",
+      "prostate": "MRI of prostate gland",
+      "brachialPlexus": "MRI of brachial plexus",
+      "lumbarPlexus": "MRI of lumbosacral plexus",
+      "vessels": "MRI of vessels of any area",
+      "back": "Back"
+    },
+    "prices": {
+      "sacralSpine": "5600 rub",
+      "lumbarSpine": "4200 rub",
+      "thoracicSpine": "4200 rub",
+      "cervicalSpine": "4600 rub",
+      "brain": "4100 rub",
+      "sinusesTreatment": "4800 rub",
+      "brainArteries": "4600 rub",
+      "brainVeins": "5000 rub",
+      "paranasalSinuses": "3600 rub",
+      "eyeOrbits": "4300 rub",
+      "pituitary": "3800 rub",
+      "softTissues": "6000 rub",
+      "abdominal": "5700 rub",
+      "retroperitoneal": "5800 rub",
+      "pelvis": "5600 rub",
+      "rectum": "6000 rub",
+      "scrotum": "5500 rub",
+      "prostate": "5650 rub",
+      "brachialPlexus": "5100 rub",
+      "lumbarPlexus": "5400 rub",
+      "vessels": "10400 rub"
+    },
+    "footer": {
+      "main": "Safe diagnostics • High resolution images",
+      "info": "Studies are conducted on modern expert-class equipment"
+    }
+  },
+  "microscopyPage": {
+    "title": "Microscopic studies",
+    "subtitle": "Studies on pathogenic fungi",
+    "welcome": "Microscopic examination of pathogenic fungi",
+    "chooseStudy": "Select type of study",
+    "services": {
+      "nail": "Smear from nail plate area for Candida fungi",
+      "skin": "Smear from skin surface for Candida fungi",
+      "hair": "Microscopic examination of hair for dermatophytes",
+      "back": "Back"
+    },
+    "prices": {
+      "nail": "650 rub",
+      "skin": "500 rub",
+      "hair": "620 rub"
+    },
+    "footer": {
+      "main": "Accurate diagnosis of fungal diseases",
+      "info": "Results ready within 2-3 working days"
+    }
+  },
+  "microscopyUroPage": {
+    "title": "Microscopic studies",
+    "subtitle": "Studies of urogenital system microflora",
+    "welcome": "Microscopic studies of urogenital system",
+    "chooseStudy": "Select type of study",
+    "services": {
+      "urogenital": "Microscopic examination of discharge from female urogenital organs (microflora, localizations)",
+      "vaginal": "Smear for flora from vagina",
+      "urethra": "Smear for flora from urethra",
+      "urethraMale": "Smear for flora from urethra (male)",
+      "cervical": "Smear for flora from cervical canal",
+      "back": "Back"
+    },
+    "prices": {
+      "urogenital": "520 rub",
+      "vaginal": "550 rub",
+      "urethra": "480 rub",
+      "urethraMale": "500 rub",
+      "cervical": "570 rub"
+    },
+    "footer": {
+      "main": "Accurate diagnosis of urogenital system microflora",
+      "info": "Results ready within 1-2 working days"
+    }
+  },
+  "clinicalPage": {
+    "title": "Clinical studies",
+    "subtitle": "Urine and feces tests",
+    "welcome": "Clinical studies of urine and feces",
+    "chooseAnalysis": "Select type of analysis",
+    "services": {
+      "urineScreening": "General urine screening (with microscopy when pathological changes are detected)",
+      "urineGeneral": "General urine analysis (with microscopy)",
+      "amylase": "Determination of alpha-amylase activity in urine",
+      "glucose": "Study of glucose level in urine",
+      "enterobiosis": "Study of scraping for enterobiasis",
+      "back": "Back"
+    },
+    "prices": {
+      "urineScreening": "300 rub",
+      "urineGeneral": "350 rub",
+      "amylase": "350 rub",
+      "glucose": "350 rub",
+      "enterobiosis": "330 rub"
+    },
+    "footer": {
+      "main": "Comprehensive diagnosis of body condition",
+      "info": "Results ready within 1-2 working days"
+    }
+  },
+  "bloodPage": {
+    "title": "Clinical blood studies",
+    "subtitle": "Comprehensive blood tests",
+    "welcome": "Clinical blood studies",
+    "chooseAnalysis": "Select type of blood test",
+    "services": {
+      "clinicalExtended": "Clinical blood test with leukocyte formula and ESR (with blood smear microscopy when pathological changes are detected) (venous blood)",
+      "clinicalMicroscopy": "Clinical blood test with leukocyte formula and ESR with mandatory blood smear microscopy 5 DIFF Mindray 6800",
+      "generalNoFormula": "General blood test without leukocyte formula (venous blood)",
+      "clinicalExpanded": "Clinical blood test expanded with leukocyte formula and reticulocytes (only venous blood)",
+      "clinicalWithFormula": "Clinical blood test with leukocyte formula (venous blood)",
+      "esrPanchenkov": "ESR by Panchenkov method (venous blood)",
+      "esrAutomatic": "ESR automatic analysis (venous blood)",
+      "reticulocytes": "Reticulocytes (venous blood) 5 DIFF Mindray 6800",
+      "mononuclears": "Determination of percentage of mononuclear cells in blood (venous blood) (prescribe together with 'CBC')",
+      "back": "Back"
+    },
+    "prices": {
+      "clinicalExtended": "750 rub",
+      "clinicalMicroscopy": "590 rub",
+      "generalNoFormula": "340 rub",
+      "clinicalExpanded": "650 rub",
+      "clinicalWithFormula": "400 rub",
+      "esrPanchenkov": "150 rub",
+      "esrAutomatic": "300 rub",
+      "reticulocytes": "350 rub",
+      "mononuclears": "510 rub"
+    },
+    "footer": {
+      "main": "Accurate diagnosis of blood condition",
+      "info": "Results ready within 1 working day"
+    }
+  },
+  "biochemistryPage": {
+    "title": "Biochemical studies",
+    "subtitle": "Comprehensive biochemical blood tests",
+    "welcome": "Biochemical blood studies",
+    "chooseAnalysis": "Select type of biochemical analysis",
+    "services": {
+      "creatinine": "Creatinine (venous blood)",
+      "uricAcid": "Uric acid (venous blood)",
+      "urea": "Urea (venous blood)",
+      "totalProtein": "Total protein (venous blood)",
+      "rheumatoidFactor": "Rheumatoid factor",
+      "crp": "C-reactive protein",
+      "triglycerides": "Triglycerides (venous blood)",
+      "totalCholesterol": "Total cholesterol (venous blood)",
+      "hdl": "Cholesterol-HDL (venous blood)",
+      "ldl": "Cholesterol-LDL (venous blood)",
+      "glucose": "Glucose (venous blood)",
+      "gtt120": "Glucose tolerance test (0-120)",
+      "gtt60120": "Glucose tolerance test (0-60-120)",
+      "ast": "Aspartate aminotransferase (AST) (venous blood)",
+      "alt": "Alanine aminotransferase (ALT) (venous blood)",
+      "amylase": "Amylase (venous blood)",
+      "ggt": "Gamma-GT (venous blood)",
+      "alkalinePhosphatase": "Alkaline phosphatase (venous blood)",
+      "indirectBilirubin": "Indirect bilirubin (Direct bilirubin, Total bilirubin) (venous blood)",
+      "totalBilirubin": "Total bilirubin (venous blood)",
+      "directBilirubin": "Direct bilirubin (venous blood)",
+      "back": "Back"
+    },
+    "prices": {
+      "creatinine": "230 rub",
+      "uricAcid": "240 rub",
+      "urea": "220 rub",
+      "totalProtein": "210 rub",
+      "rheumatoidFactor": "340 rub",
+      "crp": "360 rub",
+      "triglycerides": "240 rub",
+      "totalCholesterol": "220 rub",
+      "hdl": "360 rub",
+      "ldl": "360 rub",
+      "glucose": "190 rub",
+      "gtt120": "460 rub",
+      "gtt60120": "390 rub",
+      "ast": "230 rub",
+      "alt": "250 rub",
+      "amylase": "240 rub",
+      "ggt": "220 rub",
+      "alkalinePhosphatase": "220 rub",
+      "indirectBilirubin": "250 rub",
+      "totalBilirubin": "200 rub",
+      "directBilirubin": "200 rub"
+    },
+    "footer": {
+      "main": "Accurate diagnosis of biochemical parameters",
+      "info": "Results ready within 1 working day"
+    }
+  },
+  "coagulationPage": {
+    "title": "Blood clotting studies",
+    "subtitle": "Coagulology and isoserology",
+    "welcome": "Blood clotting study. Isoserology",
+    "chooseStudy": "Select type of study",
+    "services": {
+      "prothrombin": "Prothrombin test (PV, PO, INR, % Quick)",
+      "aptt": "APTT/APTV (time, ratio)",
+      "thrombinTime": "Thrombin time (time, ratio)",
+      "fibrinogen": "Fibrinogen concentration by Clauss method (in g/l)",
+      "bloodGroup": "Determination of main blood groups by ABO system",
+      "back": "Back"
+    },
+    "prices": {
+      "prothrombin": "330 rub",
+      "aptt": "290 rub",
+      "thrombinTime": "330 rub",
+      "fibrinogen": "300 rub",
+      "bloodGroup": "650 rub"
+    },
+    "footer": {
+      "main": "Accurate diagnosis of hemostasis system",
+      "info": "Results ready within 1 working day"
+    }
+  },
+  "serologyPage": {
+    "title": "Serological studies",
+    "subtitle": "Studies on infectious diseases",
+    "welcome": "Serological studies",
+    "chooseStudy": "Select type of study",
+    "services": {
+      "syphilis": "RPR study for detection of syphilis Treponema pallidum by semi-quantitative method",
+      "back": "Back"
+    },
+    "prices": {
+      "syphilis": "320 rub"
+    },
+    "footer": {
+      "main": "Accurate diagnosis of infectious diseases",
+      "info": "Results ready within 1-2 working days"
+    }
+  },
+  "expressPage": {
+    "title": "Express testing",
+    "subtitle": "Fast tests with instant results",
+    "welcome": "Express testing",
+    "chooseAnalysis": "Select type of express analysis",
+    "services": {
+      "covid": "Qualitative analysis for antibodies to SARS-CoV-2 (express test) nasal swab",
+      "flu": "Qualitative analysis for antibodies to influenza A and B virus (express test) oral swab",
+      "glucose": "Study of glucose level in capillary blood (aquchek system) express",
+      "cholesterol": "Study of cholesterol level in capillary blood (aquchek system) express",
+      "hemoglobin": "Determination of hemoglobin level in capillary blood (aquchek system) express",
+      "strepThroat": "Bacteriological study of throat discharge for group A streptococcus (Streptococcus gr.A)",
+      "back": "Back"
+    },
+    "prices": {
+      "covid": "350 rub",
+      "flu": "350 rub",
+      "glucose": "350 rub",
+      "cholesterol": "350 rub",
+      "hemoglobin": "250 rub",
+      "strepThroat": "350 rub"
+    },
+    "footer": {
+      "main": "Instant results • High accuracy",
+      "info": "Results ready within 15-30 minutes"
+    }
+  },
+  "cytologyPage": {
+    "title": "Cytology",
+    "subtitle": "Study of cellular composition of tissues",
+    "welcome": "Cytology",
+    "chooseStudy": "Select type of cytological study",
+    "services": {
+      "cervical": "Cytological examination of smears (scrapings) from cervical surface (by Romanowsky method)",
+      "nasal": "Rhinocytogram (study of nasal mucosa smear)",
+      "back": "Back"
+    },
+    "prices": {
+      "cervical": "660 rub",
+      "nasal": "580 rub"
+    },
+    "footer": {
+      "main": "Accurate diagnosis of cellular changes",
+      "info": "Results ready within 3-5 working days"
+    }
+  },
+  "maleHealthPage": {
+    "title": "Check-up. Men's health",
+    "subtitle": "Comprehensive examination program",
+    "welcome": "Check-up. Men's health",
+    "description": "Program includes 15 studies",
+    "services": {
+      "bloodAnalysis": "1. Clinical blood test with leukocyte formula and ESR (with blood smear microscopy when pathological changes are detected)(venous blood)",
+      "urineAnalysis": "2. General urine screening (with microscopy when pathological changes are detected)",
+      "cholesterol": "3. Total cholesterol (venous blood)",
+      "glucose": "4. Glucose (venous blood)",
+      "creatinine": "5. Creatinine (venous blood)",
+      "uricAcid": "6. Uric acid (venous blood)",
+      "ast": "7. Aspartate aminotransferase (AST) (venous blood)",
+      "alt": "8. Alanine aminotransferase (ALT) (venous blood)",
+      "amylase1": "9. Amylase (venous blood)",
+      "alkalinePhosphatase": "10. Alkaline phosphatase (venous blood)",
+      "bilirubin": "11. Total bilirubin (venous blood)",
+      "albumin": "12. Albumin (venous blood)",
+      "amylase2": "13. Amylase (venous blood)",
+      "microscopy": "14. Microscopic examination of discharge from male urogenital organs (microflora)",
+      "bloodGroup": "15. Determination of main blood groups by ABO system",
+      "total": "TOTAL:",
+      "back": "Back"
+    },
+    "prices": {
+      "bloodAnalysis": "530 rub",
+      "urineAnalysis": "280 rub",
+      "cholesterol": "220 rub",
+      "glucose": "190 rub",
+      "creatinine": "230 rub",
+      "uricAcid": "240 rub",
+      "ast": "220 rub",
+      "alt": "250 rub",
+      "amylase1": "240 rub",
+      "alkalinePhosphatase": "220 rub",
+      "bilirubin": "200 rub",
+      "albumin": "240 rub",
+      "amylase2": "240 rub",
+      "microscopy": "500 rub",
+      "bloodGroup": "650 rub",
+      "total": "4460 rub"
+    },
+    "footer": {
+      "main": "Complete men's health examination",
+      "info": "Comprehensive diagnostics at an advantageous price"
+    }
+  },
+  "femaleHealthPage": {
+    "title": "Check-up. Women's health",
+    "subtitle": "Comprehensive examination program",
+    "welcome": "Check-up. Women's health",
+    "description": "Program includes 16 studies",
+    "services": {
+      "bloodAnalysis": "1. Clinical blood test with leukocyte formula and ESR (with blood smear microscopy when pathological changes are detected) (venous blood)",
+      "urineAnalysis": "2. General urine screening (with microscopy when pathological changes are detected)",
+      "cholesterol": "3. Total cholesterol (venous blood)",
+      "glucose": "4. Glucose (venous blood)",
+      "creatinine": "5. Creatinine (venous blood)",
+      "uricAcid": "6. Uric acid (venous blood)",
+      "ast": "7. Aspartate aminotransferase (AST) (venous blood)",
+      "alt": "8. Alanine aminotransferase (ALT) (venous blood)",
+      "amylase1": "9. Amylase (venous blood)",
+      "alkalinePhosphatase": "10. Alkaline phosphatase (venous blood)",
+      "bilirubin": "11. Total bilirubin (venous blood)",
+      "albumin": "12. Albumin (venous blood)",
+      "amylase2": "13. Amylase (venous blood)",
+      "microscopy": "14. Microscopic examination of discharge from female urogenital organs (microflora), 3 localizations",
+      "cytology": "15. Cytological examination of smears (scrapings) from cervical surface (by Romanowsky method)",
+      "bloodGroup": "16. Determination of main blood groups by ABO system",
+      "total": "TOTAL:",
+      "back": "Back"
+    },
+    "prices": {
+      "bloodAnalysis": "530 rub",
+      "urineAnalysis": "280 rub",
+      "cholesterol": "220 rub",
+      "glucose": "190 rub",
+      "creatinine": "230 rub",
+      "uricAcid": "240 rub",
+      "ast": "220 rub",
+      "alt": "250 rub",
+      "amylase1": "240 rub",
+      "alkalinePhosphatase": "220 rub",
+      "bilirubin": "200 rub",
+      "albumin": "240 rub",
+      "amylase2": "240 rub",
+      "microscopy": "520 rub",
+      "cytology": "660 rub",
+      "bloodGroup": "650 rub",
+      "total": "5140 rub"
+    },
+    "footer": {
+      "main": "Complete women's health examination",
+      "info": "Comprehensive diagnostics at an advantageous price"
+    }
+  },
+  "cardioPreventionPage": {
+    "title": "Cardiovascular disease prevention",
+    "subtitle": "Cardiovascular disease prevention program",
+    "welcome": "Cardiovascular disease prevention",
+    "description": "Program includes 15 studies",
+    "services": {
+      "bloodAnalysis": "1. Clinical blood test with leukocyte formula and ESR (with blood smear microscopy when pathological changes are detected)(venous blood)",
+      "urineAnalysis": "2. General urine screening (with microscopy when pathological changes are detected)",
+      "cholesterol": "3. Total cholesterol (venous blood)",
+      "glucose": "4. Glucose (venous blood)",
+      "creatinine": "5. Creatinine (venous blood)",
+      "uricAcid": "6. Uric acid (venous blood)",
+      "ast": "7. Aspartate aminotransferase (AST) (venous blood)",
+      "alt": "8. Alanine aminotransferase (ALT) (venous blood)",
+      "amylase1": "9. Amylase (venous blood)",
+      "alkalinePhosphatase": "10. Alkaline phosphatase (venous blood)",
+      "bilirubin": "11. Total bilirubin (venous blood)",
+      "albumin": "12. Albumin (venous blood)",
+      "amylase2": "13. Amylase (venous blood)",
+      "aptt": "14. APTT/APTV (time, ratio) of male genital organs (microflora)",
+      "bloodGroup": "15. Determination of main blood groups by ABO system",
+      "total": "TOTAL:",
+      "back": "Back"
+    },
+    "prices": {
+      "bloodAnalysis": "530 rub",
+      "urineAnalysis": "280 rub",
+      "cholesterol": "220 rub",
+      "glucose": "190 rub",
+      "creatinine": "230 rub",
+      "uricAcid": "240 rub",
+      "ast": "220 rub",
+      "alt": "250 rub",
+      "amylase1": "240 rub",
+      "alkalinePhosphatase": "220 rub",
+      "bilirubin": "200 rub",
+      "albumin": "240 rub",
+      "amylase2": "240 rub",
+      "aptt": "290 rub",
+      "bloodGroup": "650 rub",
+      "total": "4550 rub"
+    },
+    "footer": {
+      "main": "Cardiovascular disease prevention",
+      "info": "Comprehensive diagnostics at an advantageous price"
+    }
+  },
+  "infectionControlPage": {
+    "title": "Infection control",
+    "subtitle": "Infectious disease control program",
+    "welcome": "Infection control",
+    "description": "Program includes 17 studies",
+    "services": {
+      "bloodAnalysis": "1. Clinical blood test with leukocyte formula and ESR (with blood smear microscopy when pathological changes are detected)(venous blood)",
+      "urineAnalysis": "2. General urine screening (with microscopy when pathological changes are detected)",
+      "cholesterol": "3. Total cholesterol (venous blood)",
+      "glucose": "4. Glucose (venous blood)",
+      "creatinine": "5. Creatinine (venous blood)",
+      "uricAcid": "6. Uric acid (venous blood)",
+      "ast": "7. Aspartate aminotransferase (AST) (venous blood)",
+      "alt": "8. Alanine aminotransferase (ALT) (venous blood)",
+      "amylase1": "9. Amylase (venous blood)",
+      "alkalinePhosphatase": "10. Alkaline phosphatase (venous blood)",
+      "bilirubin": "11. Total bilirubin (venous blood)",
+      "albumin": "12. Albumin (venous blood)",
+      "amylase2": "13. Amylase (venous blood)",
+      "covidTest": "14. Qualitative analysis for antibodies to SARS-CoV-2 (express test)",
+      "fluTest": "15. Qualitative analysis for antibodies to influenza A and B virus (express test)",
+      "strepTest": "16. Qualitative analysis for detection of group A streptococci (express test)",
+      "bloodGroup": "17. Determination of main blood groups by ABO system",
+      "total": "TOTAL:",
+      "back": "Back"
+    },
+    "prices": {
+      "bloodAnalysis": "530 rub",
+      "urineAnalysis": "280 rub",
+      "cholesterol": "220 rub",
+      "glucose": "190 rub",
+      "creatinine": "230 rub",
+      "uricAcid": "240 rub",
+      "ast": "220 rub",
+      "alt": "250 rub",
+      "amylase1": "240 rub",
+      "alkalinePhosphatase": "220 rub",
+      "bilirubin": "200 rub",
+      "albumin": "240 rub",
+      "amylase2": "240 rub",
+      "covidTest": "350 rub",
+      "fluTest": "350 rub",
+      "strepTest": "350 rub",
+      "bloodGroup": "650 rub",
+      "total": "5010 rub"
+    },
+    "footer": {
+      "main": "Infectious disease control",
+      "info": "Comprehensive diagnostics at an advantageous price"
+    }
+  },
+  "removalPage": {
+    "title": "Tumor removal",
+    "subtitle": "Modern methods of skin tumor removal",
+    "welcome": "Tumor removal",
+    "chooseProcedure": "Select type of removal procedure",
+    "services": {
+      "body2mm": "Removal of superficial skin tumors up to 2 mm on body, using radiofrequency scalpel",
+      "face2mm": "Removal of superficial skin tumors up to 2 mm on face, using radiofrequency scalpel",
+      "body5mm": "Removal of superficial skin tumors up to 5 mm on body, using radiofrequency scalpel",
+      "face5mm": "Removal of superficial skin tumors up to 5 mm on face, using radiofrequency scalpel",
+      "complexity1": "Removal of superficial skin tumors up to 10 mm (complexity level 1) using radiofrequency scalpel",
+      "complexity2": "Removal of superficial skin tumors up to 10 mm (complexity level 2) using radiofrequency scalpel",
+      "complexity3": "Removal of superficial skin tumors up to 10 mm (complexity level 3) using radiofrequency scalpel",
+      "over10mm1": "Removal of superficial skin tumors over 10 mm (complexity level 1) using radiofrequency scalpel",
+      "over10mm2": "Removal of superficial skin tumors over 10 mm (complexity level 2) using radiofrequency scalpel",
+      "over10mm3": "Removal of superficial skin tumors over 10 mm (complexity level 3) using radiofrequency scalpel",
+      "over10mm4": "Removal of superficial skin tumors over 10 mm (complexity level 2) using radiofrequency scalpel",
+      "papilloma": "Papilloma removal",
+      "wartsFace": "Removal of warts on face by laser method, per 1 pc",
+      "wartsPlantar": "Removal of palmoplantar warts by laser method, per 1 pc",
+      "condylomas": "Removal of single condylomas by laser method, per 1 pc",
+      "papillomas10": "Papilloma removal (up to 10 pcs.)",
+      "papillomas20": "Papilloma removal (up to 20 pcs.)",
+      "cryotherapy05": "Cryodestruction of skin (CryoPro device), tumor up to 0.5 cm, per 1 pc.",
+      "cryotherapy06": "Removal of benign skin tumor with liquid nitrogen, tumor 0.6 - 0.9 cm, per 1 pc.",
+      "cryotherapy10": "Removal of benign skin tumor with liquid nitrogen, tumor 1.0-1.9 cm, per 1 pc.",
+      "cryotherapy19": "Removal of benign skin tumor with liquid nitrogen, tumor 1.0-1.9 cm, per 1 pc.",
+      "anesthesia": "Anesthesia",
+      "back": "Back"
+    },
+    "prices": {
+      "body2mm": "1000 rub",
+      "face2mm": "1500 rub",
+      "body5mm": "3000 rub",
+      "face5mm": "2000 rub",
+      "complexity1": "2200 rub",
+      "complexity2": "3000 rub",
+      "complexity3": "4000 rub",
+      "over10mm1": "3000 rub",
+      "over10mm2": "4000 rub",
+      "over10mm3": "5000 rub",
+      "over10mm4": "5000 rub",
+      "papilloma": "850 rub",
+      "wartsFace": "4000 rub",
+      "wartsPlantar": "3000 rub",
+      "condylomas": "2000 rub",
+      "papillomas10": "4000 rub",
+      "papillomas20": "5000 rub",
+      "cryotherapy05": "850 rub",
+      "cryotherapy06": "1500 rub",
+      "cryotherapy10": "2000 rub",
+      "cryotherapy19": "2800 rub",
+      "anesthesia": "500 rub"
+    },
+    "footer": {
+      "main": "Safe removal • Modern technologies",
+      "info": "Procedures are performed by qualified specialists"
+    }
+  },
+  "phototherapyPage": {
+    "title": "Phototherapy",
+    "subtitle": "Modern skin rejuvenation technology",
+    "welcome": "Phototherapy",
+    "lightTherapy": "Light therapy for skin rejuvenation",
+    "description": "Modern technology based on the use of high-intensity light flux, laser effect on the skin, with the aim of activating collagen synthesis and accelerating cell renewal processes.",
+    "services": {
+      "face": "Face (60 minutes)",
+      "nose": "Nose (20 minutes)",
+      "cheeks": "Cheeks (20 minutes)",
+      "chin": "Chin (20 minutes)",
+      "neck": "Neck (20 minutes)",
+      "decollete": "Décolleté (60 minutes)",
+      "forehead": "Forehead (15 minutes)",
+      "hands": "Hands (15 minutes)",
+      "elbows": "Arms up to elbows (60 minutes)",
+      "armsAbove": "Arms above elbows (60 minutes)",
+      "faceNeck": "Face+neck (60 minutes)",
+      "neckDecollete": "Neck+décolleté (60 minutes)",
+      "faceNeckDecollete": "Face+neck+décolleté (90 minutes)",
+      "faceNeckDecolleteHands": "Face+neck+décolleté+hands (120 minutes)",
+      "backHalf": "Back 1/2 (120 minutes)",
+      "area1": "Area 1-3 cm² (15 minutes)",
+      "area2": "Area 3-5 cm² (15 minutes)",
+      "flash": "1 flash (15 minutes)",
+      "back": "Back"
+    },
+    "prices": {
+      "face": "12000 rub",
+      "nose": "6000 rub",
+      "cheeks": "7000 rub",
+      "chin": "4000 rub",
+      "neck": "7000 rub",
+      "decollete": "12000 rub",
+      "forehead": "4500 rub",
+      "hands": "7000 rub",
+      "elbows": "12000 rub",
+      "armsAbove": "13000 rub",
+      "faceNeck": "17000 rub",
+      "neckDecollete": "15000 rub",
+      "faceNeckDecollete": "27000 rub",
+      "faceNeckDecolleteHands": "30000 rub",
+      "backHalf": "20000 rub",
+      "area1": "2500 rub",
+      "area2": "3500 rub",
+      "flash": "800 rub"
+    },
+    "footer": {
+      "main": "Skin rejuvenation • Pigmentation elimination • Face color improvement",
+      "info": "Procedures are performed by certified cosmetologists"
+    }
+  },
+  "vesselRemovalPage": {
+    "title": "Vessel removal",
+    "subtitle": "Couperose and rosacea removal",
+    "welcome": "Vessel removal, couperosis, rosacea",
+    "effectiveRemoval": "Effective removal of vascular formations",
+    "services": {
+      "forehead": "Forehead",
+      "noseArea": "Nose, nasolabial triangle (including nasal wings)",
+      "chin": "Chin",
+      "neck": "Neck",
+      "cheekbone": "Cheek-zygomatic area",
+      "intimate": "Intimate area",
+      "noseChin": "Nasolabial triangle, nasal wings and chin",
+      "decollete": "Décolleté",
+      "hemangioma": "Stellate hemangioma",
+      "pointVessel": "Point hemangioma/vessel on face and body 1 cm²",
+      "legsAbove": "Vessel removal on legs: Above knees, both legs",
+      "legsBelow": "Vessel removal on legs, below knees",
+      "poikiloderma10": "Poikiloderma Civatte 10 cm²",
+      "poikiloderma20": "Poikiloderma Civatte 20 cm²",
+      "back": "Back"
+    },
+    "prices": {
+      "forehead": "5000 rub",
+      "noseArea": "3000 rub",
+      "chin": "3000 rub",
+      "neck": "7000 rub",
+      "cheekbone": "6000 rub",
+      "intimate": "9000 rub",
+      "noseChin": "7000 rub",
+      "decollete": "12000 rub",
+      "hemangioma": "2500 rub",
+      "pointVessel": "1500 rub",
+      "legsAbove": "25000 rub",
+      "legsBelow": "20000 rub",
+      "poikiloderma10": "5000 rub",
+      "poikiloderma20": "9000 rub"
+    },
+    "footer": {
+      "main": "Safe removal • Modern laser technologies",
+      "info": "Procedures are performed by qualified specialists"
+    }
+  },
+  "skinResurfacingPage": {
+    "title": "Fractional skin resurfacing",
+    "subtitle": "Non-ablative laser resurfacing",
+    "welcome": "Fractional skin resurfacing",
+    "laserResurfacing": "Non-ablative laser resurfacing",
+    "description": "The procedure is prescribed for prevention and correction of the first signs of photo and chrono aging, as well as correction of scar skin changes. The technology consists of affecting the skin with laser micro-beams to the depth of the epidermis and dermis.",
+    "services": {
+      "face": "Face (60 minutes)",
+      "faceNeck": "Face+neck (60 minutes)",
+      "faceNeckDecollete": "Face+neck+décolleté (90 minutes)",
+      "faceNeckDecolleteHands": "Face+neck+décolleté+hands (120 minutes)",
+      "decollete": "Décolleté (90 minutes)",
+      "hands": "Hands (60 minutes)",
+      "periorbital": "Periorbital area (40 minutes)",
+      "backHalf": "Back 1/2 (120 minutes)",
+      "forehead": "Forehead (40 minutes)",
+      "nose": "Nose (40 minutes)",
+      "chin": "Chin (40 minutes)",
+      "neck": "Neck (40 minutes)",
+      "cheeks": "Cheeks (40 minutes)",
+      "intimate": "Intimate area (40 minutes)",
+      "elbows": "Arms up to elbows (90 minutes)",
+      "armsAbove": "Arms above elbows (90 minutes)",
+      "area1": "Area 1-3 cm² (30 minutes)",
+      "area2": "Area 3-5 cm² (30 minutes)",
+      "lips": "Lips (30 minutes)",
+      "back": "Back"
+    },
+    "prices": {
+      "face": "12000 rub",
+      "faceNeck": "17000 rub",
+      "faceNeckDecollete": "27000 rub",
+      "faceNeckDecolleteHands": "30000 rub",
+      "decollete": "12000 rub",
+      "hands": "7000 rub",
+      "periorbital": "7000 rub",
+      "backHalf": "20000 rub",
+      "forehead": "5000 rub",
+      "nose": "3000 rub",
+      "chin": "3000 rub",
+      "neck": "7000 rub",
+      "cheeks": "6000 rub",
+      "intimate": "9000 rub",
+      "elbows": "12000 rub",
+      "armsAbove": "14000 rub",
+      "area1": "2500 rub",
+      "area2": "3500 rub",
+      "lips": "4000 rub"
+    },
+    "footer": {
+      "main": "Rejuvenation • Scar elimination • Skin texture improvement",
+      "info": "Procedures are performed by certified cosmetologists"
+    }
+  },
+  "reviewPage": {
+    "title": "Rate our work",
+    "subtitle": "Help us become better!",
+    "back": "Back",
+    "switcher": {
+      "services": "Services",
+      "doctors": "Doctors"
+    },
+    "services": {
+      "medicalExams": "Medical check-ups",
+      "radiology": "Radiation diagnostics",
+      "labDiagnostics": "Laboratory diagnostics",
+      "checkup": "Check-up",
+      "functionalDiagnostics": "Functional diagnostics",
+      "cosmetology": "Cosmetology"
+    },
+    "aspects": {
+      "quality": "Service quality",
+      "speed": "Fast service",
+      "cleanliness": "Cleanliness and comfort",
+      "politeness": "Staff politeness",
+      "waitingTime": "Waiting time",
+      "value": "Cost / Quality"
+    },
+    "alerts": {
+      "ratingRequired": "Please give a rating"
+    },
+    "messages": {
+      "doctorReview": "Review for doctor {{doctorName}}: Rating {{rating}} stars. Liked: {{aspects}}. Comment: {{comment}}",
+      "serviceReview": "Review for service \"{{serviceName}}\": Rating {{rating}} stars. Liked: {{aspects}}. Comment: {{comment}}",
+      "noComment": "none"
+    },
+    "modal": {
+      "leaveRating": "Leave rating",
+      "rateQuality": "Rate the quality of reception",
+      "whatLiked": "What did you especially like?",
+      "shareExperience": "Tell us more...",
+      "commentPlaceholder": "Share your impressions...",
+      "characters": "characters",
+      "submit": "Done"
+    },
+    "doctorList": {
+      "title": "Select doctor for rating",
+      "rateButton": "Leave rating"
+    },
+    "serviceList": {
+      "title": "Select service for rating",
+      "rateButton": "Leave rating"
+    },
+    "footer": {
+      "note": "Your review will help us improve service quality!"
+    }
+  }
+}

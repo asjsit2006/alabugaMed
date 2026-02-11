@@ -1,0 +1,1102 @@
+{
+  "mainPage": {
+    "welcome": "Bem-vindo(a)!",
+    "title": "Olá, meu nome é AlabugaMed",
+    "subtitle": "Como posso ajudá-lo(a)?",
+    "price": "Ver preços",
+    "checkup": "Exames médicos",
+    "review": "Deixar um comentário",
+    "faq": "Respostas a perguntas frequentes",
+    "contacts": "Nossos contatos",
+    "support": "Suporte",
+    "lang": "Alterar idioma"
+  },
+  "pricePage": {
+    "title": "Lista de preços",
+    "subtitle": "Selecione uma categoria de serviços",
+    "welcome": "Nossos serviços e preços",
+    "chooseCategory": "Selecione a categoria de seu interesse",
+    "categories": {
+      "radiology": "Diagnóstico por imagem",
+      "labDiagnostics": "Diagnóstico laboratorial",
+      "checkup": "Check-up",
+      "functionalDiagnostics": "Diagnóstico funcional",
+      "cosmetology": "Cosmetologia",
+      "doctorServices": "Consultas e serviços médicos",
+      "emergency": "Pronto-socorro",
+      "back": "Voltar"
+    },
+    "footer": {
+      "main": "Preços atualizados • Agendamento prévio",
+      "info": "Os preços podem variar dependendo da complexidade do procedimento"
+    }
+  },
+  "faqPage": {
+    "title": "Perguntas frequentes",
+    "subtitle": "Encontre respostas para perguntas populares",
+    "backButton": "Voltar ao menu principal",
+    "questions": {
+      "howToBook": "Como marcar uma consulta na AlabugaMed?",
+      "requiredDocuments": "Quais documentos são necessários para a visita?",
+      "insurance": "Vocês atendem por convênio?",
+      "urgentTests": "Existem exames urgentes?",
+      "getResults": "Como obter os resultados dos exames?",
+      "medicalExam": "Vocês realizam check-up?",
+      "homeDoctor": "É possível chamar um médico em casa?",
+      "parking": "Há estacionamento para pacientes?",
+      "paymentMethods": "Quais métodos de pagamento são aceitos?",
+      "taxDeduction": "É possível obter dedução fiscal?"
+    },
+    "answers": {
+      "howToBook": "Selecione um serviço na seção 'Ver preços', clique em 'Selecionar'. Nosso administrador entrará em contato para confirmar o agendamento.",
+      "requiredDocuments": "Passaporte, apólice do SUS/seguro saúde (se tiver). Para estrangeiros - passaporte com tradução e cartão de migração.",
+      "insurance": "Sim, colaboramos com as principais seguradoras. Verifique com sua seguradora se nosso centro faz parte da rede de clínicas.",
+      "urgentTests": "Sim, realizamos exames expresso CITO (em 1-2 horas). Indicadores básicos de sangue, urina, testes COVID disponíveis.",
+      "getResults": "Resultados disponíveis: 1) na área do paciente no site, 2) por email, 3) impressos na recepção.",
+      "medicalExam": "Sim, check-up completo pelo SUS e programas de check-up ampliados com recomendações personalizadas.",
+      "homeDoctor": "Sim, clínico geral, pediatra, especialistas. Serviço disponível dentro da cidade. Preço a partir de 3000 ₽.",
+      "parking": "Sim, estacionamento gratuito e vigiado no território do centro. Basta informar o número do carro na segurança.",
+      "paymentMethods": "Dinheiro, cartões bancários (Visa, MasterCard, Mir), pagamento sem dinheiro para empresas, pagamento via SBP.",
+      "taxDeduction": "Sim, ao pagar por serviços médicos é possível obter dedução fiscal de 13%. Fornecemos todos os documentos necessários."
+    }
+  },
+  "radiologyPage": {
+    "title": "Diagnóstico por imagem",
+    "subtitle": "Equipamentos de diagnóstico modernos",
+    "welcome": "Diagnóstico por imagem",
+    "description": "Diagnóstico preciso em equipamentos modernos",
+    "services": {
+      "ct": "Tomografia computadorizada/TC",
+      "xray": "Radiografia/Mamografia",
+      "mri": "Ressonância magnética/RM",
+      "back": "Voltar"
+    },
+    "footer": {
+      "main": "Diagnóstico de alta precisão • Equipamentos modernos",
+      "info": "Todos os exames são realizados por especialistas qualificados"
+    }
+  },
+  "labPage": {
+    "title": "Diagnóstico laboratorial",
+    "subtitle": "Exames precisos em equipamentos modernos",
+    "welcome": "Exames laboratoriais",
+    "chooseService": "Selecione o tipo de exame laboratorial",
+    "services": {
+      "microscopy": "Exame microscópico e fungos patogênicos",
+      "microscopyUro": "Exame microscópico",
+      "clinical": "Exame clínico de urina/fezes",
+      "blood": "Exame clínico de sangue",
+      "biochemistry": "Exame bioquímico de sangue",
+      "coagulation": "Exame de coagulação sanguínea",
+      "serology": "Exames sorológicos",
+      "express": "Teste rápido",
+      "cytology": "Citologia",
+      "back": "Voltar"
+    },
+    "footer": {
+      "main": "Alta precisão • Resultados rápidos",
+      "info": "Todos os exames são realizados em nosso próprio laboratório"
+    }
+  },
+  "checkupPage": {
+    "title": "Programas Check-up",
+    "subtitle": "Programas de exame completos",
+    "welcome": "Programas Check-up",
+    "chooseProgram": "Selecione um programa de exame completo",
+    "services": {
+      "maleHealth": "Saúde masculina",
+      "femaleHealth": "Saúde feminina",
+      "cardioPrevention": "Prevenção de doenças cardiovasculares",
+      "infectionControl": "Controle de infecções",
+      "back": "Voltar"
+    },
+    "footer": {
+      "main": "Exame completo • Abordagem individual",
+      "info": "Programas desenvolvidos considerando características etárias e de gênero"
+    }
+  },
+  "functionalPage": {
+    "title": "Diagnóstico funcional",
+    "subtitle": "Exames das funções do sistema cardiovascular",
+    "welcome": "Diagnóstico funcional",
+    "chooseService": "Selecione o tipo de exame funcional",
+    "services": {
+      "ekg": "Registro de eletrocardiograma",
+      "holterEkg": "Monitoramento Holter do ritmo cardíaco",
+      "holterPressure": "Monitoramento Holter da pressão arterial",
+      "back": "Voltar"
+    },
+    "prices": {
+      "ekg": "450 rublos",
+      "holterEkg": "2300 rublos",
+      "holterPressure": "2400 rublos"
+    },
+    "footer": {
+      "main": "Diagnóstico preciso das funções do organismo",
+      "info": "Equipamentos modernos para resultados precisos"
+    }
+  },
+  "cosmetologyPage": {
+    "title": "Cosmetologia",
+    "subtitle": "Procedimentos cosméticos modernos",
+    "welcome": "Cosmetologia",
+    "chooseProcedure": "Selecione um procedimento cosmético",
+    "services": {
+      "removal": "Remoção de neoformações",
+      "phototherapy": "Fototerapia",
+      "vesselRemoval": "Remoção de vasos, couperose, rosácea",
+      "skinResurfacing": "Polimento fracionado da pele",
+      "back": "Voltar"
+    },
+    "footer": {
+      "main": "Equipamentos modernos • Especialistas qualificados",
+      "info": "Procedimentos realizados por cosmetologistas certificados"
+    }
+  },
+  "doctorsPage": {
+    "title": "Consultas médicas",
+    "subtitle": "Consultas e exames de especialistas",
+    "doctorInfo": "Informações sobre o médico",
+    "backToList": "Voltar à lista de médicos",
+    "backToMain": "Voltar ao menu principal",
+    "ourSpecialists": "Nossos especialistas",
+    "chooseDoctor": "Selecione um médico para marcar uma consulta",
+    "bookAppointment": "Marcar consulta",
+    "scheduleTitle": "Horário de atendimento:",
+    "aboutDoctor": "Sobre o médico:",
+    "photoAlt": "Foto de {{name}}",
+    "doctors": {
+      "ent": {
+        "specialty": "Otorrinolaringologista",
+        "name": "Magomedov Ruslan Valerievich",
+        "description": "Seu especialista de confiança para a saúde do ouvido, garganta e nariz. Possui mais de sete anos de prática, durante os quais obteve formação fundamental em otorrinolaringologia e continuou a aperfeiçoar suas habilidades. Sua qualificação está em constante aprimoramento, conforme evidenciado por cursos em patologia profissional em ORL, primeiros socorros e reanimação cardiopulmonar, além de especialização em diagnóstico e tratamento da infecção por coronavírus.",
+        "schedule": [
+          "das 08:00 às 13:30 exames médicos",
+          "das 13:00 às 14:00 livre",
+          "das 14:00 às 15:00 livre",
+          "das 15:00 às 16:00 livre",
+          "das 16:00 às 17:00 livre"
+        ]
+      },
+      "pediatrician": {
+        "specialty": "Pediatra",
+        "name": "Menshova Tatiana Alexandrovna",
+        "description": "Formada em 2009 pela Universidade Médica da Sibéria na especialidade 'pediatria', tendo concluído com sucesso a residência e especialização em doenças infecciosas. Durante 15 anos exerce prática clínica como médica pediatra e infectologista nas principais instituições médicas. Recebeu diplomas de honra e agradecimentos por sua contribuição significativa ao desenvolvimento da ciência médica e por medidas eficazes de prevenção da COVID-19, confirmando alto profissionalismo e responsabilidade.",
+        "schedule": [
+          "das 08:00 às 13:30 exames médicos",
+          "das 13:00 às 14:00 livre",
+          "das 14:00 às 15:00 livre",
+          "das 15:00 às 16:00 livre",
+          "das 16:00 às 17:00 livre"
+        ]
+      },
+      "psychiatrist": {
+        "specialty": "Psiquiatra",
+        "name": "Kuklina Anna Mikhailovna",
+        "description": "Médica psiquiatra, psicoterapeuta, narcologista da categoria superior, candidata em ciências médicas. Experiência profissional - mais de 16 anos. Trabalho com adolescentes no âmbito de comportamentos desviantes e autoagressivos, bem como transtornos depressivos. Além disso, consulto pessoas acima de 18 anos em todo o espectro de transtornos mentais. Realizo trabalho específico com pacientes que sofrem de vários tipos de dependências.",
+        "schedule": [
+          "das 08:00 às 13:30 exames médicos",
+          "das 13:00 às 14:00 livre",
+          "das 14:00 às 15:00 livre",
+          "das 15:00 às 16:00 livre",
+          "das 16:00 às 17:00 livre"
+        ]
+      },
+      "dermatologist": {
+        "specialty": "Dermatologista",
+        "name": "Rauashde Karina Raedovna",
+        "description": "Dermatologista qualificada com mais de 10 anos de experiência. Especializada no tratamento de doenças cutâneas, reações alérgicas, acne e outros problemas dermatológicos.",
+        "schedule": [
+          "das 08:00 às 13:30 exames médicos",
+          "das 13:00 às 14:00 livre",
+          "das 14:00 às 15:00 livre",
+          "das 15:00 às 16:00 livre",
+          "das 16:00 às 17:00 livre"
+        ]
+      },
+      "ophthalmologist": {
+        "specialty": "Oftalmologista",
+        "name": "Yusupova Tchamanora Ashuralievna",
+        "description": "Médica oftalmologista, graduada do departamento de oftalmologia da Universidade Médica Estatal de Kazan. Obteve especialização em pediatria na Academia Médica Estatal de Chita, depois realizou estágio na filial de Moscou do Centro de Microcirurgia Ocular 'S.N. Fyodorov'. Especializada em patologia do segmento anterior do olho.",
+        "schedule": [
+          "das 08:00 às 13:30 exames médicos",
+          "das 13:00 às 14:00 livre",
+          "das 14:00 às 15:00 livre",
+          "das 15:00 às 16:00 livre",
+          "das 16:00 às 17:00 livre"
+        ]
+      },
+      "dentist": {
+        "specialty": "Dentista",
+        "name": "Suslov Igor Mikhailovich",
+        "description": "Especialista altamente qualificado com experiência impressionante: possui longa experiência de estágio no exterior, incluindo China e Hong Kong; defendeu doutorado (PhD) em Hong Kong em 2023. Domina fluentemente o inglês, o que permite atender pacientes estrangeiros.",
+        "schedule": [
+          "das 08:00 às 13:30 exames médicos",
+          "das 13:00 às 14:00 livre",
+          "das 14:00 às 15:00 livre",
+          "das 15:00 às 16:00 livre",
+          "das 16:00 às 17:00 livre"
+        ]
+      },
+      "neurologist": {
+        "specialty": "Neurologista",
+        "name": "Sirazov Zufar Saubanovich",
+        "description": "Neurologista principal da clínica com expertise em doenças do sistema nervoso. Especializado no tratamento de dores de cabeça, dores nas costas, sequelas de AVC.",
+        "schedule": [
+          "das 08:00 às 13:30 exames médicos",
+          "das 13:00 às 14:00 livre",
+          "das 14:00 às 15:00 livre",
+          "das 15:00 às 16:00 livre",
+          "das 16:00 às 17:00 livre"
+        ]
+      }
+    }
+  },
+  "ctPage": {
+    "title": "Tomografia computadorizada",
+    "subtitle": "Diagnóstico moderno e preciso",
+    "welcome": "Exames de TC",
+    "chooseStudy": "Selecione o tipo de exame",
+    "services": {
+      "brain": "TC do cérebro",
+      "spine": "TC da coluna vertebral (1 segmento)",
+      "lungs": "TC dos pulmões",
+      "abdomen": "TC dos órgãos abdominais",
+      "kidneys": "TC dos rins e glândulas suprarrenais",
+      "pelvis": "TC dos órgãos pélvicos",
+      "sinuses": "TC dos seios paranasais",
+      "arm": "TC do membro superior",
+      "leg": "TC do membro inferior",
+      "ear": "TC do osso temporal",
+      "aorta": "TC da aorta abdominal",
+      "back": "Voltar"
+    },
+    "prices": {
+      "brain": "2500 rublos",
+      "spine": "2500 rublos",
+      "lungs": "2800 rublos",
+      "abdomen": "2600 rublos",
+      "kidneys": "2500 rublos",
+      "pelvis": "2500 rublos",
+      "sinuses": "2300 rublos",
+      "arm": "3300 rublos",
+      "leg": "3300 rublos",
+      "ear": "2600 rublos",
+      "aorta": "7200 rublos"
+    },
+    "footer": {
+      "main": "Alta qualidade das imagens • Decodificação rápida",
+      "info": "Agendamento para exame com reserva prévia"
+    }
+  },
+  "xrayPage": {
+    "title": "Radiografia/Mamografia",
+    "subtitle": "Radiografia clássica e mamografia",
+    "welcome": "Exames radiológicos",
+    "chooseStudy": "Selecione o tipo de exame",
+    "services": {
+      "ear": "Radiografia do osso temporal",
+      "nose": "Radiografia dos ossos do nariz",
+      "skull": "Radiografia do crânio",
+      "lungs": "Radiografia dos pulmões",
+      "fluorography": "Fluorografia",
+      "abdomen": "Radiografia da cavidade abdominal",
+      "thigh": "Radiografia da coxa/perna",
+      "chestSpine": "Radiografia da coluna torácica",
+      "foot": "Radiografia do pé",
+      "joint": "Radiografia da articulação",
+      "neckSpine": "Radiografia da coluna cervical",
+      "clavicle": "Radiografia da clavícula",
+      "pelvis": "Radiografia dos ossos pélvicos",
+      "scapula": "Radiografia da omoplata",
+      "shoulder": "Radiografia do ombro/antebraço",
+      "lumbarSpine": "Radiografia da coluna lombar",
+      "mammography": "Mamografia",
+      "back": "Voltar"
+    },
+    "prices": {
+      "ear": "750 rublos",
+      "nose": "700 rublos",
+      "skull": "800 rublos",
+      "lungs": "800 rublos",
+      "fluorography": "450 rublos",
+      "abdomen": "750 rublos",
+      "thigh": "600 rublos",
+      "chestSpine": "600 rublos",
+      "foot": "900 rublos",
+      "joint": "650 rublos",
+      "neckSpine": "650 rublos",
+      "clavicle": "600 rublos",
+      "pelvis": "700 rublos",
+      "scapula": "600 rublos",
+      "shoulder": "600 rublos",
+      "lumbarSpine": "600 rublos",
+      "mammography": "750 rublos"
+    },
+    "footer": {
+      "main": "Diagnóstico rápido • Preços acessíveis",
+      "info": "Resultados prontos em 30 minutos"
+    }
+  },
+  "mriPage": {
+    "title": "Ressonância magnética",
+    "subtitle": "Diagnóstico de alta precisão sem radiação",
+    "welcome": "Exames de RM",
+    "chooseStudy": "Selecione o tipo de ressonância magnética",
+    "services": {
+      "sacralSpine": "RM da coluna sacral e cóccix",
+      "lumbarSpine": "RM da coluna lombar",
+      "thoracicSpine": "RM da coluna torácica",
+      "cervicalSpine": "RM da coluna cervical",
+      "brain": "RM do cérebro",
+      "sinusesTreatment": "RM dos seios nasais antes e após tratamento",
+      "brainArteries": "RM das artérias cerebrais",
+      "brainVeins": "RM das veias cerebrais",
+      "paranasalSinuses": "RM dos seios paranasais",
+      "eyeOrbits": "RM das órbitas oculares",
+      "pituitary": "RM da hipófise",
+      "softTissues": "RM dos tecidos moles",
+      "abdominal": "RM da cavidade abdominal",
+      "retroperitoneal": "RM do espaço retroperitoneal",
+      "pelvis": "RM dos órgãos pélvicos",
+      "rectum": "RM do reto",
+      "scrotum": "RM do escroto",
+      "prostate": "RM da próstata",
+      "brachialPlexus": "RM do plexo braquial",
+      "lumbarPlexus": "RM do plexo lombossacral",
+      "vessels": "RM dos vasos de qualquer segmento",
+      "back": "Voltar"
+    },
+    "prices": {
+      "sacralSpine": "5600 rublos",
+      "lumbarSpine": "4200 rublos",
+      "thoracicSpine": "4200 rublos",
+      "cervicalSpine": "4600 rublos",
+      "brain": "4100 rublos",
+      "sinusesTreatment": "4800 rublos",
+      "brainArteries": "4600 rublos",
+      "brainVeins": "5000 rublos",
+      "paranasalSinuses": "3600 rublos",
+      "eyeOrbits": "4300 rublos",
+      "pituitary": "3800 rublos",
+      "softTissues": "6000 rublos",
+      "abdominal": "5700 rublos",
+      "retroperitoneal": "5800 rublos",
+      "pelvis": "5600 rublos",
+      "rectum": "6000 rublos",
+      "scrotum": "5500 rublos",
+      "prostate": "5650 rublos",
+      "brachialPlexus": "5100 rublos",
+      "lumbarPlexus": "5400 rublos",
+      "vessels": "10400 rublos"
+    },
+    "footer": {
+      "main": "Diagnóstico seguro • Alta resolução das imagens",
+      "info": "Exames realizados em equipamentos modernos de classe especializada"
+    }
+  },
+  "microscopyPage": {
+    "title": "Exames microscópicos",
+    "subtitle": "Exames para fungos patogênicos",
+    "welcome": "Exame microscópico de fungos patogênicos do gênero",
+    "chooseStudy": "Selecione o tipo de exame",
+    "services": {
+      "nail": "Esfregaço da região da placa ungueal para fungos do gênero Candida",
+      "skin": "Esfregaço da superfície da pele para fungos do gênero Candida",
+      "hair": "Exame microscópico dos cabelos para dermatófitos",
+      "back": "Voltar"
+    },
+    "prices": {
+      "nail": "650 rublos",
+      "skin": "500 rublos",
+      "hair": "620 rublos"
+    },
+    "footer": {
+      "main": "Diagnóstico preciso de micoses",
+      "info": "Resultados prontos em 2-3 dias úteis"
+    }
+  },
+  "microscopyUroPage": {
+    "title": "Exames microscópicos",
+    "subtitle": "Exames da microflora do sistema geniturinário",
+    "welcome": "Exames microscópicos do sistema geniturinário",
+    "chooseStudy": "Selecione o tipo de exame",
+    "services": {
+      "urogenital": "Exame microscópico da secreção dos órgãos geniturinários femininos (microflora, localizações)",
+      "vaginal": "Esfregaço para flora vaginal",
+      "urethra": "Esfregaço para flora uretral",
+      "urethraMale": "Esfregaço para flora uretral (homem)",
+      "cervical": "Esfregaço para flora do canal cervical",
+      "back": "Voltar"
+    },
+    "prices": {
+      "urogenital": "520 rublos",
+      "vaginal": "550 rublos",
+      "urethra": "480 rublos",
+      "urethraMale": "500 rublos",
+      "cervical": "570 rublos"
+    },
+    "footer": {
+      "main": "Diagnóstico preciso da microflora geniturinária",
+      "info": "Resultados prontos em 1-2 dias úteis"
+    }
+  },
+  "clinicalPage": {
+    "title": "Exames clínicos",
+    "subtitle": "Exames de urina e fezes",
+    "welcome": "Exames clínicos de urina e fezes",
+    "chooseAnalysis": "Selecione o tipo de exame",
+    "services": {
+      "urineScreening": "Exame geral de urina de triagem (com microscopia em caso de alterações patológicas)",
+      "urineGeneral": "Exame geral de urina (com microscopia)",
+      "amylase": "Determinação da atividade da alfa-amilase na urina",
+      "glucose": "Exame do nível de glicose na urina",
+      "enterobiosis": "Exame da raspagem para enterobiose",
+      "back": "Voltar"
+    },
+    "prices": {
+      "urineScreening": "300 rublos",
+      "urineGeneral": "350 rublos",
+      "amylase": "350 rublos",
+      "glucose": "350 rublos",
+      "enterobiosis": "330 rublos"
+    },
+    "footer": {
+      "main": "Diagnóstico completo do estado do organismo",
+      "info": "Resultados prontos em 1-2 dias úteis"
+    }
+  },
+  "bloodPage": {
+    "title": "Exames clínicos de sangue",
+    "subtitle": "Exames sanguíneos complexos",
+    "welcome": "Exames clínicos de sangue",
+    "chooseAnalysis": "Selecione o tipo de exame sanguíneo",
+    "services": {
+      "clinicalExtended": "Exame clínico de sangue com fórmula leucocitária e VHS (com microscopia do esfregaço sanguíneo em caso de alterações patológicas) (sangue venoso)",
+      "clinicalMicroscopy": "Exame clínico de sangue com fórmula leucocitária e VHS com microscopia obrigatória do esfregaço sanguíneo 5 DIFF Mindray 6800",
+      "generalNoFormula": "Exame geral de sangue sem fórmula leucocitária (sangue venoso)",
+      "clinicalExpanded": "Exame clínico de sangue ampliado com fórmula leucocitária e reticulócitos (apenas sangue venoso)",
+      "clinicalWithFormula": "Exame clínico de sangue com fórmula leucocitária (sangue venoso)",
+      "esrPanchenkov": "VHS por Panchenkov (sangue venoso)",
+      "esrAutomatic": "VHS análise automática (sangue venoso)",
+      "reticulocytes": "Reticulócitos (sangue venoso) 5 DIFF Mindray 6800",
+      "mononuclears": "Determinação da porcentagem de mononucleares no sangue (sangue venoso) (prescrever junto com 'Hemograma')",
+      "back": "Voltar"
+    },
+    "prices": {
+      "clinicalExtended": "750 rublos",
+      "clinicalMicroscopy": "590 rublos",
+      "generalNoFormula": "340 rublos",
+      "clinicalExpanded": "650 rublos",
+      "clinicalWithFormula": "400 rublos",
+      "esrPanchenkov": "150 rublos",
+      "esrAutomatic": "300 rublos",
+      "reticulocytes": "350 rublos",
+      "mononuclears": "510 rublos"
+    },
+    "footer": {
+      "main": "Diagnóstico preciso do estado sanguíneo",
+      "info": "Resultados prontos em 1 dia útil"
+    }
+  },
+  "biochemistryPage": {
+    "title": "Exames bioquímicos",
+    "subtitle": "Exames bioquímicos complexos de sangue",
+    "welcome": "Exames bioquímicos de sangue",
+    "chooseAnalysis": "Selecione o tipo de exame bioquímico",
+    "services": {
+      "creatinine": "Creatinina (sangue venoso)",
+      "uricAcid": "Ácido úrico (sangue venoso)",
+      "urea": "Ureia (sangue venoso)",
+      "totalProtein": "Proteína total (sangue venoso)",
+      "rheumatoidFactor": "Fator reumatoide",
+      "crp": "Proteína C-reativa",
+      "triglycerides": "Triglicerídeos (sangue venoso)",
+      "totalCholesterol": "Colesterol total (sangue venoso)",
+      "hdl": "Colesterol-HDL (sangue venoso)",
+      "ldl": "Colesterol-LDL (sangue venoso)",
+      "glucose": "Glicose (sangue venoso)",
+      "gtt120": "Teste de tolerância à glicose (0-120)",
+      "gtt60120": "Teste de tolerância à glicose (0-60-120)",
+      "ast": "Aspartato aminotransferase (AST) (sangue venoso)",
+      "alt": "Alanina aminotransferase (ALT) (sangue venoso)",
+      "amylase": "Amilase (sangue venoso)",
+      "ggt": "Gama-GT (sangue venoso)",
+      "alkalinePhosphatase": "Fosfatase alcalina (sangue venoso)",
+      "indirectBilirubin": "Bilirrubina indireta (Bilirrubina direta, Bilirrubina total) (sangue venoso)",
+      "totalBilirubin": "Bilirrubina total (sangue venoso)",
+      "directBilirubin": "Bilirrubina direta (sangue venoso)",
+      "back": "Voltar"
+    },
+    "prices": {
+      "creatinine": "230 rublos",
+      "uricAcid": "240 rublos",
+      "urea": "220 rublos",
+      "totalProtein": "210 rublos",
+      "rheumatoidFactor": "340 rublos",
+      "crp": "360 rublos",
+      "triglycerides": "240 rublos",
+      "totalCholesterol": "220 rublos",
+      "hdl": "360 rublos",
+      "ldl": "360 rublos",
+      "glucose": "190 rublos",
+      "gtt120": "460 rublos",
+      "gtt60120": "390 rublos",
+      "ast": "230 rublos",
+      "alt": "250 rublos",
+      "amylase": "240 rublos",
+      "ggt": "220 rublos",
+      "alkalinePhosphatase": "220 rublos",
+      "indirectBilirubin": "250 rublos",
+      "totalBilirubin": "200 rublos",
+      "directBilirubin": "200 rublos"
+    },
+    "footer": {
+      "main": "Diagnóstico preciso dos parâmetros bioquímicos",
+      "info": "Resultados prontos em 1 dia útil"
+    }
+  },
+  "coagulationPage": {
+    "title": "Exames da coagulação sanguínea",
+    "subtitle": "Coagulologia e iso-sorologia",
+    "welcome": "Exame da coagulação sanguínea. Iso-sorologia",
+    "chooseStudy": "Selecione o tipo de exame",
+    "services": {
+      "prothrombin": "Teste de protrombina (TP, PO, INR, % Quick)",
+      "aptt": "TTPA/APTT (tempo, relação)",
+      "thrombinTime": "Tempo de trombina (tempo, relação)",
+      "fibrinogen": "Concentração de fibrinogênio por Clauss (em g/l)",
+      "bloodGroup": "Determinação dos grupos sanguíneos principais pelo sistema ABO",
+      "back": "Voltar"
+    },
+    "prices": {
+      "prothrombin": "330 rublos",
+      "aptt": "290 rublos",
+      "thrombinTime": "330 rublos",
+      "fibrinogen": "300 rublos",
+      "bloodGroup": "650 rublos"
+    },
+    "footer": {
+      "main": "Diagnóstico preciso do sistema hemostático",
+      "info": "Resultados prontos em 1 dia útil"
+    }
+  },
+  "serologyPage": {
+    "title": "Exames sorológicos",
+    "subtitle": "Exames para doenças infecciosas",
+    "welcome": "Exames sorológicos",
+    "chooseStudy": "Selecione o tipo de exame",
+    "services": {
+      "syphilis": "Exame RPR para detecção semi-quantitativa da sífilis Treponema pallidum",
+      "back": "Voltar"
+    },
+    "prices": {
+      "syphilis": "320 rublos"
+    },
+    "footer": {
+      "main": "Diagnóstico preciso de doenças infecciosas",
+      "info": "Resultados prontos em 1-2 dias úteis"
+    }
+  },
+  "expressPage": {
+    "title": "Teste rápido",
+    "subtitle": "Exames rápidos com resultados instantâneos",
+    "welcome": "Teste rápido",
+    "chooseAnalysis": "Selecione o tipo de exame rápido",
+    "services": {
+      "covid": "Análise qualitativa de anticorpos contra SARS-CoV-2 (teste rápido) esfregaço da cavidade nasal",
+      "flu": "Análise qualitativa de anticorpos contra os vírus da gripe A e B (teste rápido) esfregaço da cavidade oral",
+      "glucose": "Exame do nível de glicose no sangue capilar (sistema Aquachek) rápido",
+      "cholesterol": "Exame do nível de colesterol no sangue capilar (sistema Aquachek) rápido",
+      "hemoglobin": "Determinação do nível de hemoglobina no sangue capilar (sistema Aquachek) rápido",
+      "strepThroat": "Exame bacteriológico da secreção da faringe para estreptococo do grupo A (Streptococcus gr. A)",
+      "back": "Voltar"
+    },
+    "prices": {
+      "covid": "350 rublos",
+      "flu": "350 rublos",
+      "glucose": "350 rublos",
+      "cholesterol": "350 rublos",
+      "hemoglobin": "250 rublos",
+      "strepThroat": "350 rublos"
+    },
+    "footer": {
+      "main": "Resultados instantâneos • Alta precisão",
+      "info": "Resultados prontos em 15-30 minutos"
+    }
+  },
+  "cytologyPage": {
+    "title": "Citologia",
+    "subtitle": "Exame da composição celular dos tecidos",
+    "welcome": "Citologia",
+    "chooseStudy": "Selecione o tipo de exame citológico",
+    "services": {
+      "cervical": "Exame citológico de esfregaços (raspagens) da superfície do colo do útero (por Romanowsky)",
+      "nasal": "Rinocitograma (exame do esfregaço da mucosa nasal)",
+      "back": "Voltar"
+    },
+    "prices": {
+      "cervical": "660 rublos",
+      "nasal": "580 rublos"
+    },
+    "footer": {
+      "main": "Diagnóstico preciso de alterações celulares",
+      "info": "Resultados prontos em 3-5 dias úteis"
+    }
+  },
+  "maleHealthPage": {
+    "title": "Check-up. Saúde masculina",
+    "subtitle": "Programa de exame completo",
+    "welcome": "Check-up. Saúde masculina",
+    "description": "O programa inclui 15 exames",
+    "services": {
+      "bloodAnalysis": "1. Exame clínico de sangue com fórmula leucocitária e VHS (com microscopia do esfregaço sanguíneo em caso de alterações patológicas) (sangue venoso)",
+      "urineAnalysis": "2. Exame geral de urina de triagem (com microscopia em caso de alterações patológicas)",
+      "cholesterol": "3. Colesterol total (sangue venoso)",
+      "glucose": "4. Glicose (sangue venoso)",
+      "creatinine": "5. Creatinina (sangue venoso)",
+      "uricAcid": "6. Ácido úrico (sangue venoso)",
+      "ast": "7. Aspartato aminotransferase (AST) (sangue venoso)",
+      "alt": "8. Alanina aminotransferase (ALT) (sangue venoso)",
+      "amylase1": "9. Amilase (sangue venoso)",
+      "alkalinePhosphatase": "10. Fosfatase alcalina (sangue venoso)",
+      "bilirubin": "11. Bilirrubina total (sangue venoso)",
+      "albumin": "12. Albumina (sangue venoso)",
+      "amylase2": "13. Amilase (sangue venoso)",
+      "microscopy": "14. Exame microscópico da secreção dos órgãos geniturinários masculinos (microflora)",
+      "bloodGroup": "15. Determinação dos grupos sanguíneos principais pelo sistema ABO",
+      "total": "TOTAL:",
+      "back": "Voltar"
+    },
+    "prices": {
+      "bloodAnalysis": "530 rublos",
+      "urineAnalysis": "280 rublos",
+      "cholesterol": "220 rublos",
+      "glucose": "190 rublos",
+      "creatinine": "230 rublos",
+      "uricAcid": "240 rublos",
+      "ast": "220 rublos",
+      "alt": "250 rublos",
+      "amylase1": "240 rublos",
+      "alkalinePhosphatase": "220 rublos",
+      "bilirubin": "200 rublos",
+      "albumin": "240 rublos",
+      "amylase2": "240 rublos",
+      "microscopy": "500 rublos",
+      "bloodGroup": "650 rublos",
+      "total": "4460 rublos"
+    },
+    "footer": {
+      "main": "Exame completo da saúde masculina",
+      "info": "Diagnóstico complexo a preço vantajoso"
+    }
+  },
+  "femaleHealthPage": {
+    "title": "Check-up. Saúde feminina",
+    "subtitle": "Programa de exame completo",
+    "welcome": "Check-up. Saúde feminina",
+    "description": "O programa inclui 16 exames",
+    "services": {
+      "bloodAnalysis": "1. Exame clínico de sangue com fórmula leucocitária e VHS (com microscopia do esfregaço sanguíneo em caso de alterações patológicas) (sangue venoso)",
+      "urineAnalysis": "2. Exame geral de urina de triagem (com microscopia em caso de alterações patológicas)",
+      "cholesterol": "3. Colesterol total (sangue venoso)",
+      "glucose": "4. Glicose (sangue venoso)",
+      "creatinine": "5. Creatinina (sangue venoso)",
+      "uricAcid": "6. Ácido úrico (sangue venoso)",
+      "ast": "7. Aspartato aminotransferase (AST) (sangue venoso)",
+      "alt": "8. Alanina aminotransferase (AST) (sangue venoso)",
+      "amylase1": "9. Amilase (sangue venoso)",
+      "alkalinePhosphatase": "10. Fosfatase alcalina (sangue venoso)",
+      "bilirubin": "11. Bilirrubina total (sangue venoso)",
+      "albumin": "12. Albumina (sangue venoso)",
+      "amylase2": "13. Amilase (sangue venoso)",
+      "microscopy": "14. Exame microscópico da secreção dos órgãos geniturinários femininos (microflora), 3 localizações",
+      "cytology": "15. Exame citológico de esfregaços (raspagens) da superfície do colo do útero (por Romanowsky)",
+      "bloodGroup": "16. Determinação dos grupos sanguíneos principais pelo sistema ABO",
+      "total": "TOTAL:",
+      "back": "Voltar"
+    },
+    "prices": {
+      "bloodAnalysis": "530 rublos",
+      "urineAnalysis": "280 rublos",
+      "cholesterol": "220 rublos",
+      "glucose": "190 rublos",
+      "creatinine": "230 rublos",
+      "uricAcid": "240 rublos",
+      "ast": "220 rublos",
+      "alt": "250 rublos",
+      "amylase1": "240 rublos",
+      "alkalinePhosphatase": "220 rublos",
+      "bilirubin": "200 rublos",
+      "albumin": "240 rublos",
+      "amylase2": "240 rublos",
+      "microscopy": "520 rublos",
+      "cytology": "660 rublos",
+      "bloodGroup": "650 rublos",
+      "total": "5140 rublos"
+    },
+    "footer": {
+      "main": "Exame completo da saúde feminina",
+      "info": "Diagnóstico complexo a preço vantajoso"
+    }
+  },
+  "cardioPreventionPage": {
+    "title": "Prevenção de doenças cardiovasculares",
+    "subtitle": "Programa de prevenção de doenças cardiovasculares",
+    "welcome": "Prevenção de doenças cardiovasculares",
+    "description": "O programa inclui 15 exames",
+    "services": {
+      "bloodAnalysis": "1. Exame clínico de sangue com fórmula leucocitária e VHS (com microscopia do esfregaço sanguíneo em caso de alterações patológicas) (sangue venoso)",
+      "urineAnalysis": "2. Exame geral de urina de triagem (com microscopia em caso de alterações patológicas)",
+      "cholesterol": "3. Colesterol total (sangue venoso)",
+      "glucose": "4. Glicose (sangue venoso)",
+      "creatinine": "5. Creatinina (sangue venoso)",
+      "uricAcid": "6. Ácido úrico (sangue venoso)",
+      "ast": "7. Aspartato aminotransferase (AST) (sangue venoso)",
+      "alt": "8. Alanina aminotransferase (AST) (sangue venoso)",
+      "amylase1": "9. Amilase (sangue venoso)",
+      "alkalinePhosphatase": "10. Fosfatase alcalina (sangue venoso)",
+      "bilirubin": "11. Bilirrubina total (sangue venoso)",
+      "albumin": "12. Albumina (sangue venoso)",
+      "amylase2": "13. Amilase (sangue venoso)",
+      "aptt": "14. TTPA/APTT (tempo, relação) dos órgãos genitais masculinos (microflora)",
+      "bloodGroup": "15. Determinação dos grupos sanguíneos principais pelo sistema ABO",
+      "total": "TOTAL:",
+      "back": "Voltar"
+    },
+    "prices": {
+      "bloodAnalysis": "530 rublos",
+      "urineAnalysis": "280 rublos",
+      "cholesterol": "220 rublos",
+      "glucose": "190 rublos",
+      "creatinine": "230 rublos",
+      "uricAcid": "240 rublos",
+      "ast": "220 rublos",
+      "alt": "250 rublos",
+      "amylase1": "240 rublos",
+      "alkalinePhosphatase": "220 rublos",
+      "bilirubin": "200 rublos",
+      "albumin": "240 rublos",
+      "amylase2": "240 rublos",
+      "aptt": "290 rublos",
+      "bloodGroup": "650 rublos",
+      "total": "4550 rublos"
+    },
+    "footer": {
+      "main": "Prevenção de doenças cardiovasculares",
+      "info": "Diagnóstico complexo a preço vantajoso"
+    }
+  },
+  "infectionControlPage": {
+    "title": "Controle de infecções",
+    "subtitle": "Programa de controle de doenças infecciosas",
+    "welcome": "Controle de infecções",
+    "description": "O programa inclui 17 exames",
+    "services": {
+      "bloodAnalysis": "1. Exame clínico de sangue com fórmula leucocitária e VHS (com microscopia do esfregaço sanguíneo em caso de alterações patológicas) (sangue venoso)",
+      "urineAnalysis": "2. Exame geral de urina de triagem (com microscopia em caso de alterações patológicas)",
+      "cholesterol": "3. Colesterol total (sangue venoso)",
+      "glucose": "4. Glicose (sangue venoso)",
+      "creatinine": "5. Creatinina (sangue venoso)",
+      "uricAcid": "6. Ácido úrico (sangue venoso)",
+      "ast": "7. Aspartato aminotransferase (AST) (sangue venoso)",
+      "alt": "8. Alanina aminotransferase (ALT) (sangue venoso)",
+      "amylase1": "9. Amilase (sangue venoso)",
+      "alkalinePhosphatase": "10. Fosfatase alcalina (sangue venoso)",
+      "bilirubin": "11. Bilirrubina total (sangue venoso)",
+      "albumin": "12. Albumina (sangue venoso)",
+      "amylase2": "13. Amilase (sangue venoso)",
+      "covidTest": "14. Análise qualitativa de anticorpos contra SARS-CoV-2 (teste rápido)",
+      "fluTest": "15. Análise qualitativa de anticorpos contra os vírus da gripe A e B (teste rápido)",
+      "strepTest": "16. Análise qualitativa para detecção de estreptococos do grupo A (teste rápido)",
+      "bloodGroup": "17. Determinação dos grupos sanguíneos principais pelo sistema ABO",
+      "total": "TOTAL:",
+      "back": "Voltar"
+    },
+    "prices": {
+      "bloodAnalysis": "530 rublos",
+      "urineAnalysis": "280 rublos",
+      "cholesterol": "220 rublos",
+      "glucose": "190 rublos",
+      "creatinine": "230 rublos",
+      "uricAcid": "240 rublos",
+      "ast": "220 rublos",
+      "alt": "250 rublos",
+      "amylase1": "240 rublos",
+      "alkalinePhosphatase": "220 rublos",
+      "bilirubin": "200 rublos",
+      "albumin": "240 rublos",
+      "amylase2": "240 rublos",
+      "covidTest": "350 rublos",
+      "fluTest": "350 rublos",
+      "strepTest": "350 rublos",
+      "bloodGroup": "650 rublos",
+      "total": "5010 rublos"
+    },
+    "footer": {
+      "main": "Controle de doenças infecciosas",
+      "info": "Diagnóstico complexo a preço vantajoso"
+    }
+  },
+  "removalPage": {
+    "title": "Remoção de neoformações",
+    "subtitle": "Métodos modernos de remoção de neoformações cutâneas",
+    "welcome": "Remoção de neoformações",
+    "chooseProcedure": "Selecione o tipo de procedimento de remoção",
+    "services": {
+      "body2mm": "Remoção de neoformações cutâneas superficiais até 2 mm no corpo, com bisturi de radiofrequência",
+      "face2mm": "Remoção de neoformações cutâneas superficiais até 2 mm no rosto, com bisturi de radiofrequência",
+      "body5mm": "Remoção de neoformações cutâneas superficiais até 5 mm no corpo, com bisturi de radiofrequência",
+      "face5mm": "Remoção de neoformações cutâneas superficiais até 5 mm no rosto, com bisturi de radiofrequência",
+      "complexity1": "Remoção de neoformações cutâneas superficiais até 10 mm (1º grau de complexidade) com bisturi de radiofrequência",
+      "complexity2": "Remoção de neoformações cutâneas superficiais até 10 mm (2º grau de complexidade) com bisturi de radiofrequência",
+      "complexity3": "Remoção de neoformações cutâneas superficiais até 10 mm (3º grau de complexidade) com bisturi de radiofrequência",
+      "over10mm1": "Remoção de neoformações cutâneas superficiais acima de 10 mm (1º grau de complexidade) com bisturi de radiofrequência",
+      "over10mm2": "Remoção de neoformações cutâneas superficiais acima de 10 mm (2º grau de complexidade) com bisturi de radiofrequência",
+      "over10mm3": "Remoção de neoformações cutâneas superficiais acima de 10 mm (3º grau de complexidade) com bisturi de radiofrequência",
+      "over10mm4": "Remoção de neoformações cutâneas superficiais acima de 10 mm (2º grau de complexidade) com bisturi de radiofrequência",
+      "papilloma": "Remoção de papiloma",
+      "wartsFace": "Remoção a laser de verrugas no rosto, por 1 unidade",
+      "wartsPlantar": "Remoção a laser de verrugas plantares, por 1 unidade",
+      "condylomas": "Remoção a laser de condilomas isolados, por 1 unidade",
+      "papillomas10": "Remoção de papilomas (até 10 unidades)",
+      "papillomas20": "Remoção de papilomas (até 20 unidades)",
+      "cryotherapy05": "Criodestrução da pele (aparelho CryoPro), neoformação até 0,5 cm, por 1 unidade.",
+      "cryotherapy06": "Remoção de neoformação cutânea benigna com nitrogênio líquido, neoformação 0,6 - 0,9 cm, por 1 unidade.",
+      "cryotherapy10": "Remoção de neoformação cutânea benigna com nitrogênio líquido, neoformação 1,0-1,9 cm, por 1 unidade.",
+      "cryotherapy19": "Remoção de neoformação cutânea benigna com nitrogênio líquido, neoformação 1,0-1,9 cm, por 1 unidade.",
+      "anesthesia": "Anestesia",
+      "back": "Voltar"
+    },
+    "prices": {
+      "body2mm": "1000 rublos",
+      "face2mm": "1500 rublos",
+      "body5mm": "3000 rublos",
+      "face5mm": "2000 rublos",
+      "complexity1": "2200 rublos",
+      "complexity2": "3000 rublos",
+      "complexity3": "4000 rublos",
+      "over10mm1": "3000 rublos",
+      "over10mm2": "4000 rublos",
+      "over10mm3": "5000 rublos",
+      "over10mm4": "5000 rublos",
+      "papilloma": "850 rublos",
+      "wartsFace": "4000 rublos",
+      "wartsPlantar": "3000 rublos",
+      "condylomas": "2000 rublos",
+      "papillomas10": "4000 rublos",
+      "papillomas20": "5000 rublos",
+      "cryotherapy05": "850 rublos",
+      "cryotherapy06": "1500 rublos",
+      "cryotherapy10": "2000 rublos",
+      "cryotherapy19": "2800 rublos",
+      "anesthesia": "500 rublos"
+    },
+    "footer": {
+      "main": "Remoção segura • Tecnologias modernas",
+      "info": "Procedimentos realizados por especialistas qualificados"
+    }
+  },
+  "phototherapyPage": {
+    "title": "Fototerapia",
+    "subtitle": "Tecnologia moderna de rejuvenescimento da pele",
+    "welcome": "Fototerapia",
+    "lightTherapy": "Terapia de luz para rejuvenescimento da pele",
+    "description": "Tecnologia moderna baseada no uso de fluxo luminoso de alta intensidade, ação na pele por laser, para ativar a síntese de colágeno e acelerar os processos de renovação celular.",
+    "services": {
+      "face": "Rosto (60 minutos)",
+      "nose": "Nariz (20 minutos)",
+      "cheeks": "Bochechas (20 minutos)",
+      "chin": "Queixo (20 minutos)",
+      "neck": "Pescoço (20 minutos)",
+      "decollete": "Decote (60 minutos)",
+      "forehead": "Testa (15 minutos)",
+      "hands": "Mãos (15 minutos)",
+      "elbows": "Braços até os cotovelos (60 minutos)",
+      "armsAbove": "Braços acima dos cotovelos (60 minutos)",
+      "faceNeck": "Rosto+pescoço (60 minutos)",
+      "neckDecollete": "Pescoço+decote (60 minutos)",
+      "faceNeckDecollete": "Rosto+pescoço+decote (90 minutos)",
+      "faceNeckDecolleteHands": "Rosto+pescoço+decote+mãos (120 minutos)",
+      "backHalf": "Costas 1/2 (120 minutos)",
+      "area1": "Área 1-3 cm² (15 minutos)",
+      "area2": "Área 3-5 cm² (15 minutos)",
+      "flash": "1 flash (15 minutos)",
+      "back": "Voltar"
+    },
+    "prices": {
+      "face": "12000 rublos",
+      "nose": "6000 rublos",
+      "cheeks": "7000 rublos",
+      "chin": "4000 rublos",
+      "neck": "7000 rublos",
+      "decollete": "12000 rublos",
+      "forehead": "4500 rublos",
+      "hands": "7000 rublos",
+      "elbows": "12000 rublos",
+      "armsAbove": "13000 rublos",
+      "faceNeck": "17000 rublos",
+      "neckDecollete": "15000 rublos",
+      "faceNeckDecollete": "27000 rublos",
+      "faceNeckDecolleteHands": "30000 rublos",
+      "backHalf": "20000 rublos",
+      "area1": "2500 rublos",
+      "area2": "3500 rublos",
+      "flash": "800 rublos"
+    },
+    "footer": {
+      "main": "Rejuvenescimento da pele • Eliminação de pigmentação • Melhora da cor da pele",
+      "info": "Procedimentos realizados por cosmetologistas certificados"
+    }
+  },
+  "vesselRemovalPage": {
+    "title": "Remoção de vasos",
+    "subtitle": "Remoção de couperose e rosácea",
+    "welcome": "Remoção de vasos, couperose, rosácea",
+    "effectiveRemoval": "Remoção eficaz de formações vasculares",
+    "services": {
+      "forehead": "Testa",
+      "noseArea": "Nariz, triângulo nasolabial (incluindo asas do nariz)",
+      "chin": "Queixo",
+      "neck": "Pescoço",
+      "cheekbone": "Região zigomática",
+      "intimate": "Zona íntima",
+      "noseChin": "Triângulo nasolabial, asas do nariz e queixo",
+      "decollete": "Decote",
+      "hemangioma": "Hemangioma estrelado",
+      "pointVessel": "Hemangioma/vaso pontual no rosto e corpo 1 cm²",
+      "legsAbove": "Remoção de vasos nas pernas: Acima dos joelhos, ambas as pernas",
+      "legsBelow": "Remoção de vasos nas pernas, abaixo dos joelhos",
+      "poikiloderma10": "Poiquilodermia de Civatte 10 cm²",
+      "poikiloderma20": "Poiquilodermia de Civatte 20 cm²",
+      "back": "Voltar"
+    },
+    "prices": {
+      "forehead": "5000 rublos",
+      "noseArea": "3000 rublos",
+      "chin": "3000 rublos",
+      "neck": "7000 rublos",
+      "cheekbone": "6000 rublos",
+      "intimate": "9000 rublos",
+      "noseChin": "7000 rublos",
+      "decollete": "12000 rublos",
+      "hemangioma": "2500 rublos",
+      "pointVessel": "1500 rublos",
+      "legsAbove": "25000 rublos",
+      "legsBelow": "20000 rublos",
+      "poikiloderma10": "5000 rublos",
+      "poikiloderma20": "9000 rublos"
+    },
+    "footer": {
+      "main": "Remoção segura • Tecnologias laser modernas",
+      "info": "Procedimentos realizados por especialistas qualificados"
+    }
+  },
+  "skinResurfacingPage": {
+    "title": "Polimento fracionado da pele",
+    "subtitle": "Polimento laser não ablativo",
+    "welcome": "Polimento fracionado da pele",
+    "laserResurfacing": "Polimento laser não ablativo",
+    "description": "O procedimento é prescrito para prevenção e correção dos primeiros sinais de foto e cronoenvelhecimento, bem como para correção de alterações cicatriciais da pele. A tecnologia consiste em expor a pele a micro raios laser na profundidade da epiderme e derme.",
+    "services": {
+      "face": "Rosto (60 minutos)",
+      "faceNeck": "Rosto+pescoço (60 minutos)",
+      "faceNeckDecollete": "Rosto+pescoço+decote (90 minutos)",
+      "faceNeckDecolleteHands": "Rosto+pescoço+decote+mãos (120 minutos)",
+      "decollete": "Decote (90 minutos)",
+      "hands": "Mãos (60 minutos)",
+      "periorbital": "Região peri-orbitária (40 minutos)",
+      "backHalf": "Costas 1/2 (120 minutos)",
+      "forehead": "Testa (40 minutos)",
+      "nose": "Nariz (40 minutos)",
+      "chin": "Queixo (40 minutos)",
+      "neck": "Pescoço (40 minutos)",
+      "cheeks": "Bochechas (40 minutos)",
+      "intimate": "Zona íntima (40 minutos)",
+      "elbows": "Braços até os cotovelos (90 minutos)",
+      "armsAbove": "Braços acima dos cotovelos (90 minutos)",
+      "area1": "Área 1-3 cm² (30 minutos)",
+      "area2": "Área 3-5 cm² (30 minutos)",
+      "lips": "Lábios (30 minutos)",
+      "back": "Voltar"
+    },
+    "prices": {
+      "face": "12000 rublos",
+      "faceNeck": "17000 rublos",
+      "faceNeckDecollete": "27000 rublos",
+      "faceNeckDecolleteHands": "30000 rublos",
+      "decollete": "12000 rublos",
+      "hands": "7000 rublos",
+      "periorbital": "7000 rublos",
+      "backHalf": "20000 rublos",
+      "forehead": "5000 rublos",
+      "nose": "3000 rublos",
+      "chin": "3000 rublos",
+      "neck": "7000 rublos",
+      "cheeks": "6000 rublos",
+      "intimate": "9000 rublos",
+      "elbows": "12000 rublos",
+      "armsAbove": "14000 rublos",
+      "area1": "2500 rublos",
+      "area2": "3500 rublos",
+      "lips": "4000 rublos"
+    },
+    "footer": {
+      "main": "Rejuvenescimento • Eliminação de cicatrizes • Melhora da textura da pele",
+      "info": "Procedimentos realizados por cosmetologistas certificados"
+    }
+  },
+  "reviewPage": {
+    "title": "Avalie nosso trabalho",
+    "subtitle": "Ajude-nos a melhorar!",
+    "back": "Voltar",
+    "switcher": {
+      "services": "Serviços",
+      "doctors": "Médicos"
+    },
+    "services": {
+      "medicalExams": "Exames médicos",
+      "radiology": "Diagnóstico por imagem",
+      "labDiagnostics": "Diagnóstico laboratorial",
+      "checkup": "Check-up",
+      "functionalDiagnostics": "Diagnóstico funcional",
+      "cosmetology": "Cosmetologia"
+    },
+    "aspects": {
+      "quality": "Qualidade dos serviços",
+      "speed": "Atendimento rápido",
+      "cleanliness": "Limpeza e conforto",
+      "politeness": "Educação da equipe",
+      "waitingTime": "Tempo de espera",
+      "value": "Custo/Benefício"
+    },
+    "alerts": {
+      "ratingRequired": "Por favor, atribua uma nota"
+    },
+    "messages": {
+      "doctorReview": "Comentário sobre o médico {{doctorName}}: Nota {{rating}} estrelas. Gostei: {{aspects}}. Comentário: {{comment}}",
+      "serviceReview": "Comentário sobre o serviço \"{{serviceName}}\": Nota {{rating}} estrelas. Gostei: {{aspects}}. Comentário: {{comment}}",
+      "noComment": "nenhum"
+    },
+    "modal": {
+      "leaveRating": "Deixar uma avaliação",
+      "rateQuality": "Avalie a qualidade do atendimento",
+      "whatLiked": "O que você especialmente gostou?",
+      "shareExperience": "Conte em detalhes...",
+      "commentPlaceholder": "Compartilhe suas impressões...",
+      "characters": "caracteres",
+      "submit": "Pronto"
+    },
+    "doctorList": {
+      "title": "Selecione um médico para avaliar",
+      "rateButton": "Deixar uma avaliação"
+    },
+    "serviceList": {
+      "title": "Selecione um serviço para avaliar",
+      "rateButton": "Deixar uma avaliação"
+    },
+    "footer": {
+      "note": "Seu comentário nos ajudará a melhorar a qualidade dos serviços!"
+    }
+  }
+}

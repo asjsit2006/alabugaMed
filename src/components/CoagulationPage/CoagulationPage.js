@@ -1,17 +1,20 @@
 import React from 'react';
+import { useTranslation } from 'react-i18next';
 
 const CoagulationPage = ({ onButtonClick, onBack }) => {
+  const { t } = useTranslation();
+  
   const coagulationServices = [
-    { icon: '🩸', name: 'Протромбиновый тест (ПВ,ПО,МНО, % Квику)', price: '330 руб' },
-    { icon: '⏱️', name: 'АЧТВ/АПТВ (время, отношение)', price: '290 руб' },
-    { icon: '🕒', name: 'Тромбиновое время (время, отношение)', price: '330 руб' },
-    { icon: '📊', name: 'Концентрация фибриногена по Клауссу (в г/л)', price: '300 руб' },
-    { icon: '🔬', name: 'Определение основных групп по системе АВО', price: '650 руб' },
-    { icon: '⬅️', name: 'Назад', price: '' }
+    { icon: '🩸', name: t('coagulationPage.services.prothrombin'), price: t('coagulationPage.prices.prothrombin') },
+    { icon: '⏱️', name: t('coagulationPage.services.aptt'), price: t('coagulationPage.prices.aptt') },
+    { icon: '🕒', name: t('coagulationPage.services.thrombinTime'), price: t('coagulationPage.prices.thrombinTime') },
+    { icon: '📊', name: t('coagulationPage.services.fibrinogen'), price: t('coagulationPage.prices.fibrinogen') },
+    { icon: '🔬', name: t('coagulationPage.services.bloodGroup'), price: t('coagulationPage.prices.bloodGroup') },
+    { icon: '⬅️', name: t('coagulationPage.services.back'), price: '' }
   ];
 
   const handleServiceClick = (serviceName, servicePrice) => {
-    if (serviceName === 'Назад') {
+    if (serviceName === t('coagulationPage.services.back')) {
       onBack();
     } else {
       onButtonClick(serviceName, servicePrice);
@@ -23,25 +26,25 @@ const CoagulationPage = ({ onButtonClick, onBack }) => {
       <header className="header">
         <div className="clinic-logo">
           <div className="logo-icon">🩸</div>
-          <h1>Исследования свертываемости крови</h1>
+          <h1>{t('coagulationPage.title')}</h1>
         </div>
         
         <div className="user-greeting">
-          <p>Коагулология и изосерология</p>
+          <p>{t('coagulationPage.subtitle')}</p>
         </div>
       </header>
 
       <main className="main-content">
         <div className="welcome-section">
-          <h2>Исследование свертываемости крови. Изосерология</h2>
-          <p className="subtitle">Выберите тип исследования</p>
+          <h2>{t('coagulationPage.welcome')}</h2>
+          <p className="subtitle">{t('coagulationPage.chooseStudy')}</p>
         </div>
 
         <div className="buttons-grid">
           {coagulationServices.map((service, index) => (
             <button 
               key={index}
-              className={`service-btn ${service.name === 'Назад' ? 'back-btn' : ''}`}
+              className={`service-btn ${service.name === t('coagulationPage.services.back') ? 'back-btn' : ''}`}
               onClick={() => handleServiceClick(service.name, service.price)}
             >
               <span className="btn-icon">{service.icon}</span>
@@ -55,8 +58,8 @@ const CoagulationPage = ({ onButtonClick, onBack }) => {
       </main>
 
       <footer className="footer">
-        <p>Точная диагностика системы гемостаза</p>
-        <p className="footer-info">Результаты готовы в течение 1 рабочего дня</p>
+        <p>{t('coagulationPage.footer.main')}</p>
+        <p className="footer-info">{t('coagulationPage.footer.info')}</p>
       </footer>
     </>
   );

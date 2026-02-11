@@ -1,18 +1,21 @@
 import React from 'react';
+import { useTranslation } from 'react-i18next';
 
 const ExpressPage = ({ onButtonClick, onBack }) => {
+  const { t } = useTranslation();
+  
   const expressServices = [
-    { icon: '🦠', name: 'Качественный анализ на антитела к sars-coy-2 (экспресс-тест) мазок из носовой полости', price: '350 руб' },
-    { icon: '🤒', name: 'Качественный анализ на антитела к вирусу гриппа а и в (экспресс тест) мазок из ротовой полости', price: '350 руб' },
-    { icon: '🍬', name: 'Исследование уровня глюкозы в капиллярной крови (система aquchek) экспресс', price: '350 руб' },
-    { icon: '📊', name: 'Исследование уровня холестерина в капиллярной крови (система aquchek) экспресс', price: '350 руб' },
-    { icon: '🩸', name: 'Определение уровня гемоглобина в капиллярной крови (система aquchek) экспресс', price: '250 руб' },
-    { icon: '🧫', name: 'Бактериологическое исследование отделяемого из зева на стрептококк группы а (streptococcus gr.a)', price: '350 руб' },
-    { icon: '⬅️', name: 'Назад', price: '' }
+    { icon: '🦠', name: t('expressPage.services.covid'), price: t('expressPage.prices.covid') },
+    { icon: '🤒', name: t('expressPage.services.flu'), price: t('expressPage.prices.flu') },
+    { icon: '🍬', name: t('expressPage.services.glucose'), price: t('expressPage.prices.glucose') },
+    { icon: '📊', name: t('expressPage.services.cholesterol'), price: t('expressPage.prices.cholesterol') },
+    { icon: '🩸', name: t('expressPage.services.hemoglobin'), price: t('expressPage.prices.hemoglobin') },
+    { icon: '🧫', name: t('expressPage.services.strepThroat'), price: t('expressPage.prices.strepThroat') },
+    { icon: '⬅️', name: t('expressPage.services.back'), price: '' }
   ];
 
   const handleServiceClick = (serviceName, servicePrice) => {
-    if (serviceName === 'Назад') {
+    if (serviceName === t('expressPage.services.back')) {
       onBack();
     } else {
       onButtonClick(serviceName, servicePrice);
@@ -24,25 +27,25 @@ const ExpressPage = ({ onButtonClick, onBack }) => {
       <header className="header">
         <div className="clinic-logo">
           <div className="logo-icon">⚡</div>
-          <h1>Экспресс тестирование</h1>
+          <h1>{t('expressPage.title')}</h1>
         </div>
         
         <div className="user-greeting">
-          <p>Быстрые анализы с мгновенными результатами</p>
+          <p>{t('expressPage.subtitle')}</p>
         </div>
       </header>
 
       <main className="main-content">
         <div className="welcome-section">
-          <h2>Экспресс тестирование</h2>
-          <p className="subtitle">Выберите тип экспресс-анализа</p>
+          <h2>{t('expressPage.welcome')}</h2>
+          <p className="subtitle">{t('expressPage.chooseAnalysis')}</p>
         </div>
 
         <div className="buttons-grid">
           {expressServices.map((service, index) => (
             <button 
               key={index}
-              className={`service-btn ${service.name === 'Назад' ? 'back-btn' : ''}`}
+              className={`service-btn ${service.name === t('expressPage.services.back') ? 'back-btn' : ''}`}
               onClick={() => handleServiceClick(service.name, service.price)}
             >
               <span className="btn-icon">{service.icon}</span>
@@ -56,8 +59,8 @@ const ExpressPage = ({ onButtonClick, onBack }) => {
       </main>
 
       <footer className="footer">
-        <p>Мгновенные результаты • Высокая точность</p>
-        <p className="footer-info">Результаты готовы в течение 15-30 минут</p>
+        <p>{t('expressPage.footer.main')}</p>
+        <p className="footer-info">{t('expressPage.footer.info')}</p>
       </footer>
     </>
   );

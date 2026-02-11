@@ -1,44 +1,49 @@
+import React from 'react';
+import { useTranslation } from 'react-i18next';
+
 const FaqPage = ({ onButtonClick, onBack }) => {
+  const { t } = useTranslation();
+  
   const faqData = [
     {
-      question: "Как записаться на прием в AlabugaMed?",
-      answer: "Выберите услугу в разделе 'Посмотреть прайс', нажмите 'Выбрать'. Наш администратор свяжется с вами для подтверждения записи."
+      question: t('faqPage.questions.howToBook'),
+      answer: t('faqPage.answers.howToBook')
     },
     {
-      question: "Какие документы нужны для посещения?",
-      answer: "Паспорт, полис ОМС/ДМС (при наличии). Для иностранных граждан - паспорт с переводом и миграционная карта."
+      question: t('faqPage.questions.requiredDocuments'),
+      answer: t('faqPage.answers.requiredDocuments')
     },
     {
-      question: "Работаете ли вы по страховке?",
-      answer: "Да, сотрудничаем с ведущими страховыми компаниями. Уточните у вашего страховщика, входит ли наш центр в сеть клиник."
+      question: t('faqPage.questions.insurance'),
+      answer: t('faqPage.answers.insurance')
     },
     {
-      question: "Есть ли срочные анализы?",
-      answer: "Да, выполняем экспресс-анализы CITO (за 1-2 часа). Доступны основные показатели крови, мочи, COVID-тесты."
+      question: t('faqPage.questions.urgentTests'),
+      answer: t('faqPage.answers.urgentTests')
     },
     {
-      question: "Как получить результаты анализов?",
-      answer: "Результаты доступны: 1) в личном кабинете на сайте, 2) по email, 3) в распечатанном виде в регистратуре."
+      question: t('faqPage.questions.getResults'),
+      answer: t('faqPage.answers.getResults')
     },
     {
-      question: "Проводите ли вы диспансеризацию?",
-      answer: "Да, полный комплекс диспансеризации по ОМС и расширенные программы check-up с индивидуальными рекомендациями."
+      question: t('faqPage.questions.medicalExam'),
+      answer: t('faqPage.answers.medicalExam')
     },
     {
-      question: "Можно ли вызвать врача на дом?",
-      answer: "Да, терапевт, педиатр, узкие специалисты. Услуга доступна в пределах города. Стоимость от 3000 ₽."
+      question: t('faqPage.questions.homeDoctor'),
+      answer: t('faqPage.answers.homeDoctor')
     },
     {
-      question: "Есть ли парковка для пациентов?",
-      answer: "Да, бесплатная охраняемая парковка на территории центра. Достаточно сказать номер машины на охране."
+      question: t('faqPage.questions.parking'),
+      answer: t('faqPage.answers.parking')
     },
     {
-      question: "Какие методы оплаты принимаете?",
-      answer: "Наличные, банковские карты (Visa, MasterCard, Мир), безналичный расчет для юрлиц, оплата через СБП."
+      question: t('faqPage.questions.paymentMethods'),
+      answer: t('faqPage.answers.paymentMethods')
     },
     {
-      question: "Можно ли получить налоговый вычет?",
-      answer: "Да, при оплате медицинских услуг можно получить налоговый вычет 13%. Мы предоставляем все необходимые документы."
+      question: t('faqPage.questions.taxDeduction'),
+      answer: t('faqPage.answers.taxDeduction')
     }
   ];
 
@@ -47,8 +52,8 @@ const FaqPage = ({ onButtonClick, onBack }) => {
       {/* Заголовок */}
       <div className="faq-header">
         <div className="section-divider">
-          <h2>Часто задаваемые вопросы</h2>
-          <p className="faq-subtitle">Найдите ответы на популярные вопросы</p>
+          <h2>{t('faqPage.title')}</h2>
+          <p className="faq-subtitle">{t('faqPage.subtitle')}</p>
         </div>
       </div>
 
@@ -73,7 +78,7 @@ const FaqPage = ({ onButtonClick, onBack }) => {
       <div className="faq-footer">
         <button className="service-btn back-btn" onClick={onBack}>
           <span className="btn-icon">←</span>
-          <span className="btn-text">Вернуться в главное меню</span>
+          <span className="btn-text">{t('faqPage.backButton')}</span>
         </button>
       </div>
     </div>

@@ -1,26 +1,29 @@
 import React from 'react';
+import { useTranslation } from 'react-i18next';
 
 const VesselRemovalPage = ({ onButtonClick, onBack }) => {
+  const { t } = useTranslation();
+  
   const vesselServices = [
-    { name: 'Лоб', price: '5000 руб' },
-    { name: 'Нос, носогубный треугольник (включая крылья носа)', price: '3000 руб' },
-    { name: 'Подбородок', price: '3000 руб' },
-    { name: 'Шея', price: '7000 руб' },
-    { name: 'Щечно-скуловая область', price: '6000 руб' },
-    { name: 'Интимная зона', price: '9000 руб' },
-    { name: 'Носогубный треугольник, крылья носа и подбородок', price: '7000 руб' },
-    { name: 'Декольте', price: '12000 руб' },
-    { name: 'Звездчатая Гемангиома', price: '2500 руб' },
-    { name: 'Точечная гемангиома/сосуд на лице и теле 1 см²', price: '1500 руб' },
-    { name: 'Удаление сосудов на ногах: Выше колен, обе ноги', price: '25000 руб' },
-    { name: 'Удаление сосудов на ногах, ниже колен', price: '20000 руб' },
-    { name: 'Пойкилодермия сиватта 10 см²', price: '5000 руб' },
-    { name: 'Пойкилодермия сиватта 20 см²', price: '9000 руб' },
-    { name: 'Назад', price: '' }
+    { name: t('vesselRemovalPage.services.forehead'), price: t('vesselRemovalPage.prices.forehead') },
+    { name: t('vesselRemovalPage.services.noseArea'), price: t('vesselRemovalPage.prices.noseArea') },
+    { name: t('vesselRemovalPage.services.chin'), price: t('vesselRemovalPage.prices.chin') },
+    { name: t('vesselRemovalPage.services.neck'), price: t('vesselRemovalPage.prices.neck') },
+    { name: t('vesselRemovalPage.services.cheekbone'), price: t('vesselRemovalPage.prices.cheekbone') },
+    { name: t('vesselRemovalPage.services.intimate'), price: t('vesselRemovalPage.prices.intimate') },
+    { name: t('vesselRemovalPage.services.noseChin'), price: t('vesselRemovalPage.prices.noseChin') },
+    { name: t('vesselRemovalPage.services.decollete'), price: t('vesselRemovalPage.prices.decollete') },
+    { name: t('vesselRemovalPage.services.hemangioma'), price: t('vesselRemovalPage.prices.hemangioma') },
+    { name: t('vesselRemovalPage.services.pointVessel'), price: t('vesselRemovalPage.prices.pointVessel') },
+    { name: t('vesselRemovalPage.services.legsAbove'), price: t('vesselRemovalPage.prices.legsAbove') },
+    { name: t('vesselRemovalPage.services.legsBelow'), price: t('vesselRemovalPage.prices.legsBelow') },
+    { name: t('vesselRemovalPage.services.poikiloderma10'), price: t('vesselRemovalPage.prices.poikiloderma10') },
+    { name: t('vesselRemovalPage.services.poikiloderma20'), price: t('vesselRemovalPage.prices.poikiloderma20') },
+    { name: t('vesselRemovalPage.services.back'), price: '' }
   ];
 
   const handleServiceClick = (serviceName, servicePrice) => {
-    if (serviceName === 'Назад') {
+    if (serviceName === t('vesselRemovalPage.services.back')) {
       onBack();
     } else {
       onButtonClick(serviceName, servicePrice);
@@ -32,25 +35,25 @@ const VesselRemovalPage = ({ onButtonClick, onBack }) => {
       <header className="header">
         <div className="clinic-logo">
           <div className="logo-icon">🩸</div>
-          <h1>Удаление сосудов</h1>
+          <h1>{t('vesselRemovalPage.title')}</h1>
         </div>
         
         <div className="user-greeting">
-          <p>Удаление куперозов и розацеа</p>
+          <p>{t('vesselRemovalPage.subtitle')}</p>
         </div>
       </header>
 
       <main className="main-content">
         <div className="welcome-section">
-          <h2>Удаление сосудов, куперозов, розацея</h2>
-          <p className="subtitle">Эффективное удаление сосудистых образований</p>
+          <h2>{t('vesselRemovalPage.welcome')}</h2>
+          <p className="subtitle">{t('vesselRemovalPage.effectiveRemoval')}</p>
         </div>
 
         <div className="buttons-grid">
           {vesselServices.map((service, index) => (
             <button 
               key={index}
-              className={`service-btn ${service.name === 'Назад' ? 'back-btn' : ''}`}
+              className={`service-btn ${service.name === t('vesselRemovalPage.services.back') ? 'back-btn' : ''}`}
               onClick={() => handleServiceClick(service.name, service.price)}
             >
               <div className="service-info-full">
@@ -63,8 +66,8 @@ const VesselRemovalPage = ({ onButtonClick, onBack }) => {
       </main>
 
       <footer className="footer">
-        <p>Безопасное удаление • Современные лазерные технологии</p>
-        <p className="footer-info">Процедуры проводятся квалифицированными специалистами</p>
+        <p>{t('vesselRemovalPage.footer.main')}</p>
+        <p className="footer-info">{t('vesselRemovalPage.footer.info')}</p>
       </footer>
     </>
   );

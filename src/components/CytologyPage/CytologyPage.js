@@ -1,14 +1,17 @@
 import React from 'react';
+import { useTranslation } from 'react-i18next';
 
 const CytologyPage = ({ onButtonClick, onBack }) => {
+  const { t } = useTranslation();
+  
   const cytologyServices = [
-    { icon: '🔬', name: 'Цитологическое исследование мазков (соскобов) с поверхности шейки матки (по Романовскому)', price: '660 руб' },
-    { icon: '👃', name: 'Риноцитограмма (исследование мазка со слизистой оболочки носа)', price: '580 руб' },
-    { icon: '⬅️', name: 'Назад', price: '' }
+    { icon: '🔬', name: t('cytologyPage.services.cervical'), price: t('cytologyPage.prices.cervical') },
+    { icon: '👃', name: t('cytologyPage.services.nasal'), price: t('cytologyPage.prices.nasal') },
+    { icon: '⬅️', name: t('cytologyPage.services.back'), price: '' }
   ];
 
   const handleServiceClick = (serviceName, servicePrice) => {
-    if (serviceName === 'Назад') {
+    if (serviceName === t('cytologyPage.services.back')) {
       onBack();
     } else {
       onButtonClick(serviceName, servicePrice);
@@ -20,25 +23,25 @@ const CytologyPage = ({ onButtonClick, onBack }) => {
       <header className="header">
         <div className="clinic-logo">
           <div className="logo-icon">🔬</div>
-          <h1>Цитология</h1>
+          <h1>{t('cytologyPage.title')}</h1>
         </div>
         
         <div className="user-greeting">
-          <p>Исследование клеточного состава тканей</p>
+          <p>{t('cytologyPage.subtitle')}</p>
         </div>
       </header>
 
       <main className="main-content">
         <div className="welcome-section">
-          <h2>Цитология</h2>
-          <p className="subtitle">Выберите тип цитологического исследования</p>
+          <h2>{t('cytologyPage.welcome')}</h2>
+          <p className="subtitle">{t('cytologyPage.chooseStudy')}</p>
         </div>
 
         <div className="buttons-grid">
           {cytologyServices.map((service, index) => (
             <button 
               key={index}
-              className={`service-btn ${service.name === 'Назад' ? 'back-btn' : ''}`}
+              className={`service-btn ${service.name === t('cytologyPage.services.back') ? 'back-btn' : ''}`}
               onClick={() => handleServiceClick(service.name, service.price)}
             >
               <span className="btn-icon">{service.icon}</span>
@@ -52,8 +55,8 @@ const CytologyPage = ({ onButtonClick, onBack }) => {
       </main>
 
       <footer className="footer">
-        <p>Точная диагностика клеточных изменений</p>
-        <p className="footer-info">Результаты готовы в течение 3-5 рабочих дней</p>
+        <p>{t('cytologyPage.footer.main')}</p>
+        <p className="footer-info">{t('cytologyPage.footer.info')}</p>
       </footer>
     </>
   );

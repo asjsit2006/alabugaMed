@@ -1,17 +1,20 @@
 import React from 'react';
+import { useTranslation } from 'react-i18next';
 
 const MicroscopyUroPage = ({ onButtonClick, onBack }) => {
+  const { t } = useTranslation();
+  
   const microscopyUroServices = [
-    { icon: '🔬', name: 'Микроскопическое исследование отделяемого мочеполовых органов женщин (микрофлора, локализации)', price: '520 руб' },
-    { icon: '🌸', name: 'Мазок на флору из влагалища', price: '550 руб' },
-    { icon: '📋', name: 'Мазок на флору из уретры', price: '480 руб' },
-    { icon: '👨', name: 'Мазок на флору из уретры (муж)', price: '500 руб' },
-    { icon: '🩺', name: 'Мазок на флору из цервикального канала', price: '570 руб' },
-    { icon: '⬅️', name: 'Назад', price: '' }
+    { icon: '🔬', name: t('microscopyUroPage.services.urogenital'), price: t('microscopyUroPage.prices.urogenital') },
+    { icon: '🌸', name: t('microscopyUroPage.services.vaginal'), price: t('microscopyUroPage.prices.vaginal') },
+    { icon: '📋', name: t('microscopyUroPage.services.urethra'), price: t('microscopyUroPage.prices.urethra') },
+    { icon: '👨', name: t('microscopyUroPage.services.urethraMale'), price: t('microscopyUroPage.prices.urethraMale') },
+    { icon: '🩺', name: t('microscopyUroPage.services.cervical'), price: t('microscopyUroPage.prices.cervical') },
+    { icon: '⬅️', name: t('microscopyUroPage.services.back'), price: '' }
   ];
 
   const handleServiceClick = (serviceName, servicePrice) => {
-    if (serviceName === 'Назад') {
+    if (serviceName === t('microscopyUroPage.services.back')) {
       onBack();
     } else {
       onButtonClick(serviceName, servicePrice);
@@ -20,31 +23,28 @@ const MicroscopyUroPage = ({ onButtonClick, onBack }) => {
 
   return (
     <>
-      {/* Шапка раздела Микроскопических исследований мочеполовой системы */}
       <header className="header">
         <div className="clinic-logo">
           <div className="logo-icon">🔬</div>
-          <h1>Микроскопические исследования</h1>
+          <h1>{t('microscopyUroPage.title')}</h1>
         </div>
         
         <div className="user-greeting">
-          <p>Исследования микрофлоры мочеполовой системы</p>
+          <p>{t('microscopyUroPage.subtitle')}</p>
         </div>
       </header>
 
-      {/* Основной контент */}
       <main className="main-content">
         <div className="welcome-section">
-          <h2>Микроскопические исследования мочеполовой системы</h2>
-          <p className="subtitle">Выберите тип исследования</p>
+          <h2>{t('microscopyUroPage.welcome')}</h2>
+          <p className="subtitle">{t('microscopyUroPage.chooseStudy')}</p>
         </div>
 
-        {/* Сетка кнопок микроскопических услуг */}
         <div className="buttons-grid">
           {microscopyUroServices.map((service, index) => (
             <button 
               key={index}
-              className={`service-btn ${service.name === 'Назад' ? 'back-btn' : ''}`}
+              className={`service-btn ${service.name === t('microscopyUroPage.services.back') ? 'back-btn' : ''}`}
               onClick={() => handleServiceClick(service.name, service.price)}
             >
               <span className="btn-icon">{service.icon}</span>
@@ -57,10 +57,9 @@ const MicroscopyUroPage = ({ onButtonClick, onBack }) => {
         </div>
       </main>
 
-      {/* Футер */}
       <footer className="footer">
-        <p>Точная диагностика микрофлоры мочеполовой системы</p>
-        <p className="footer-info">Результаты готовы в течение 1-2 рабочих дней</p>
+        <p>{t('microscopyUroPage.footer.main')}</p>
+        <p className="footer-info">{t('microscopyUroPage.footer.info')}</p>
       </footer>
     </>
   );

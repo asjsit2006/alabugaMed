@@ -1,30 +1,33 @@
 import React from 'react';
+import { useTranslation } from 'react-i18next';
 
 const PhototherapyPage = ({ onButtonClick, onBack }) => {
+  const { t } = useTranslation();
+  
   const phototherapyServices = [
-    { name: 'Лицо (60 минут)', price: '12000 руб' },
-    { name: 'Нос (20 минут)', price: '6000 руб' },
-    { name: 'Щеки (20 минут)', price: '7000 руб' },
-    { name: 'Подбородок (20 минут)', price: '4000 руб' },
-    { name: 'Шея (20 минут)', price: '7000 руб' },
-    { name: 'Декольте (60 минут)', price: '12000 руб' },
-    { name: 'Лоб (15 минут)', price: '4500 руб' },
-    { name: 'Кисти рук (15 минут)', price: '7000 руб' },
-    { name: 'Руки до локтей (60 минут)', price: '12000 руб' },
-    { name: 'Руки выше локтя (60 минут)', price: '13000 руб' },
-    { name: 'Лицо+шея (60 минут)', price: '17000 руб' },
-    { name: 'Шея+декольте (60 минут)', price: '15000 руб' },
-    { name: 'Лицо+шея+декольте (90 минут)', price: '27000 руб' },
-    { name: 'Лицо+шея+декольте+кисти рук (120 минут)', price: '30000 руб' },
-    { name: 'Спина 1/2 (120 минут)', price: '20000 руб' },
-    { name: 'Зона 1-3 см² (15 минут)', price: '2500 руб' },
-    { name: 'Зона 3-5 см² (15 минут)', price: '3500 руб' },
-    { name: '1 вспышка (15 минут)', price: '800 руб' },
-    { name: 'Назад', price: '' }
+    { name: t('phototherapyPage.services.face'), price: t('phototherapyPage.prices.face') },
+    { name: t('phototherapyPage.services.nose'), price: t('phototherapyPage.prices.nose') },
+    { name: t('phototherapyPage.services.cheeks'), price: t('phototherapyPage.prices.cheeks') },
+    { name: t('phototherapyPage.services.chin'), price: t('phototherapyPage.prices.chin') },
+    { name: t('phototherapyPage.services.neck'), price: t('phototherapyPage.prices.neck') },
+    { name: t('phototherapyPage.services.decollete'), price: t('phototherapyPage.prices.decollete') },
+    { name: t('phototherapyPage.services.forehead'), price: t('phototherapyPage.prices.forehead') },
+    { name: t('phototherapyPage.services.hands'), price: t('phototherapyPage.prices.hands') },
+    { name: t('phototherapyPage.services.elbows'), price: t('phototherapyPage.prices.elbows') },
+    { name: t('phototherapyPage.services.armsAbove'), price: t('phototherapyPage.prices.armsAbove') },
+    { name: t('phototherapyPage.services.faceNeck'), price: t('phototherapyPage.prices.faceNeck') },
+    { name: t('phototherapyPage.services.neckDecollete'), price: t('phototherapyPage.prices.neckDecollete') },
+    { name: t('phototherapyPage.services.faceNeckDecollete'), price: t('phototherapyPage.prices.faceNeckDecollete') },
+    { name: t('phototherapyPage.services.faceNeckDecolleteHands'), price: t('phototherapyPage.prices.faceNeckDecolleteHands') },
+    { name: t('phototherapyPage.services.backHalf'), price: t('phototherapyPage.prices.backHalf') },
+    { name: t('phototherapyPage.services.area1'), price: t('phototherapyPage.prices.area1') },
+    { name: t('phototherapyPage.services.area2'), price: t('phototherapyPage.prices.area2') },
+    { name: t('phototherapyPage.services.flash'), price: t('phototherapyPage.prices.flash') },
+    { name: t('phototherapyPage.services.back'), price: '' }
   ];
 
   const handleServiceClick = (serviceName, servicePrice) => {
-    if (serviceName === 'Назад') {
+    if (serviceName === t('phototherapyPage.services.back')) {
       onBack();
     } else {
       onButtonClick(serviceName, servicePrice);
@@ -36,26 +39,26 @@ const PhototherapyPage = ({ onButtonClick, onBack }) => {
       <header className="header">
         <div className="clinic-logo">
           <div className="logo-icon">💡</div>
-          <h1>Фототерапия</h1>
+          <h1>{t('phototherapyPage.title')}</h1>
         </div>
         
         <div className="user-greeting">
-          <p>Современная технология омоложения кожи</p>
+          <p>{t('phototherapyPage.subtitle')}</p>
         </div>
       </header>
 
       <main className="main-content">
         <div className="welcome-section">
-          <h2>Фототерапия</h2>
-          <p className="subtitle">Световая терапия для омоложения кожи</p>
-          <p className="description">Современная технология основанная на использовании светового потока высокой интенсивности, воздействие на кожу лазером, с целью активации синтеза коллагена и ускорения процессов обновления клеток.</p>
+          <h2>{t('phototherapyPage.welcome')}</h2>
+          <p className="subtitle">{t('phototherapyPage.lightTherapy')}</p>
+          <p className="description">{t('phototherapyPage.description')}</p>
         </div>
 
         <div className="buttons-grid">
           {phototherapyServices.map((service, index) => (
             <button 
               key={index}
-              className={`service-btn ${service.name === 'Назад' ? 'back-btn' : ''}`}
+              className={`service-btn ${service.name === t('phototherapyPage.services.back') ? 'back-btn' : ''}`}
               onClick={() => handleServiceClick(service.name, service.price)}
             >
               <div className="service-info-full">
@@ -68,8 +71,8 @@ const PhototherapyPage = ({ onButtonClick, onBack }) => {
       </main>
 
       <footer className="footer">
-        <p>Омоложение кожи • Устранение пигментации • Улучшение цвета лица</p>
-        <p className="footer-info">Процедуры проводятся сертифицированными косметологами</p>
+        <p>{t('phototherapyPage.footer.main')}</p>
+        <p className="footer-info">{t('phototherapyPage.footer.info')}</p>
       </footer>
     </>
   );

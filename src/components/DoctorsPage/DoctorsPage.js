@@ -1,378 +1,234 @@
-// import React, { useState } from 'react';
-
-// const DoctorsPage = ({ onButtonClick, onBack, onOpenDoctorServices }) => {
-//   const [selectedDoctor, setSelectedDoctor] = useState(null);
-
-//   const doctors = [
-//     {
-//       id: 1,
-//       specialty: "Оториноларинголог",
-//       name: "Магомедов Руслан Валерикович",
-//       photo: "👂",
-//       schedule: [
-//         "с 08:00-13:30 медосмотры",
-//         "с 13:00-14:00 свободно",
-//         "с 14:00-15:00 свободно",
-//         "с 15:00-16:00 свободно",
-//         "с 16:00-17:00 свободно"
-//       ],
-//       description: "Ваш доверенный специалист по здоровью уха, горла и носа. За его плечами более семи лет практики, в течение которых он получил фундаментальное образование по оториноларингологии и продолжил совершенствовать свои навыки. Его квалификация постоянно совершенствуется, о чем свидетельствуют курсы по профпатологии в оториноларингологии, неотложной помощи и сердечно-легочной реанимации, а также специализация по диагностике и лечению коронавирусной инфекции."
-//     },
-//     {
-//       id: 2,
-//       specialty: "Педиатр",
-//       name: "Меньшова Татьяна Александровна",
-//       photo: "👨‍⚕️",
-//       schedule: [
-//         "с 08:00-13:30 медосмотры",
-//         "с 13:00-14:00 свободно",
-//         "с 14:00-15:00 свободно",
-//         "с 15:00-16:00 свободно",
-//         "с 16:00-17:00 свободно"
-//       ],
-//       description: "В 2009 году окончила СибГМУ по специальности «педиатрия», успешно завершив интернатуру и ординатуру по инфекционным болезням. На протяжении 15 лет реализует клиническую практику в качестве врача‑педиатра и инфекциониста в ведущих медицинских учреждениях. Отмечена почётными грамотами и благодарностями за значимый вклад в развитие медицинской науки и эффективные меры профилактики COVID‑19, подтверждающими высокий профессионализм и ответственность."
-//     },
-//     {
-//       id: 3,
-//       specialty: "Психиатр",
-//       name: "Куклина Анна Михайловна",
-//       photo: "🧠",
-//       schedule: [
-//         "с 08:00-13:30 медосмотры",
-//         "с 13:00-14:00 свободно",
-//         "с 14:00-15:00 свободно",
-//         "с 15:00-16:00 свободно",
-//         "с 16:00-17:00 свободно"
-//       ],
-//       description: "Врач‑психиатр, психотерапевт, нарколог высшей категории, кандидат медицинских наук. Стаж работы — более 16 лет. Работаю с подростками в рамках девиантного и аутоагрессивного поведения, а также депрессивных расстройств. Кроме того, консультирую людей старше 18 лет по всему спектру психических расстройств. Отдельно веду работу с пациентами, страдающими различными видами зависимостей."
-//     },
-//     {
-//       id: 4,
-//       specialty: "Дерматолог",
-//       name: "Рауашде Карина Раедовна",
-//       photo: "🌸",
-//       schedule: [
-//         "с 08:00-13:30 медосмотры",
-//         "с 13:00-14:00 свободно",
-//         "с 14:00-15:00 свободно",
-//         "с 15:00-16:00 свободно",
-//         "с 16:00-17:00 свободно"
-//       ],
-//       description: "Квалифицированный гинеколог с опытом работы более 10 лет. Специализируется на ведении беременности, лечении гинекологических заболеваний, планировании семьи."
-//     },
-//     {
-//       id: 5,
-//       specialty: "Офтальмолог",
-//       name: "Юсупова Чаманора Ашуралиевна",
-//       photo: "👁️",
-//       schedule: [
-//         "с 08:00-13:30 медосмотры",
-//         "с 13:00-14:00 свободно",
-//         "с 14:00-15:00 свободно",
-//         "с 15:00-16:00 свободно",
-//         "с 16:00-17:00 свободно"
-//       ],
-//       description: "Врач‑офтальмолог, выпускница кафедры офтальмологии Казанского государственного медицинского университета. Получила специалитет по педиатрии на базе Читинской государственной медицинской академии, затем прошла стажировку на базе Московского филиала МНТК «Микрохирургия глаза имени С. Н. Фёдорова». Систематически повышает квалификацию — посещает как очные, так и онлайн‑курсы, руководствуясь принципом, что лучшее вложение — это вложение в свои два «З»: знания и здоровье. Специализируется на патологии переднего отрезка глаза. В работе делает акцент на информированность пациента: детально разъясняет диагнозы и обоснования назначений. Убеждена, что высокий уровень комплаенса между врачом и пациентом — ключ к максимально эффективному лечению."
-//     },
-//     {
-//       id: 6,
-//       specialty: "Стоматолог",
-//       name: "Суслов Игорь Михайлович",
-//       photo: "🦷",
-//       schedule: [
-//         "с 08:00-13:30 медосмотры",
-//         "с 13:00-14:00 свободно",
-//         "с 14:00-15:00 свободно",
-//         "с 15:00-16:00 свободно",
-//         "с 16:00-17:00 свободно"
-//       ],
-//       description: "Высококвалифицированный специалист с внушительным опытом работы: имеет длительный опыт стажировки за границей, включая Китай и Гонконг; в 2023 году защитил степень PhD в Гонконге. Свободно владеет английским языком, что позволяет вести приём иностранных пациентов. Игорь Михайлович — врач‑стоматолог‑терапевт и врач‑стоматолог общей практики, в том числе для детей."
-//     },
-//     {
-//       id: 7,
-//       specialty: "Невролог",
-//       name: "Сиразов Зуфар Саубанович",
-//       photo: "🧠",
-//       schedule: [
-//         "с 08:00-13:30 медосмотры",
-//         "с 13:00-14:00 свободно",
-//         "с 14:00-15:00 свободно",
-//         "с 15:00-16:00 свободно",
-//         "с 16:00-17:00 свободно"
-//       ],
-//       description: "Ведущий невролог клиники с экспертизой в области заболеваний нервной системы. Специализируется на лечении головных болей, болей в спине, последствий инсультов."
-//     },
-//   ];
-
-//   const handleBookDoctor = (doctor) => {
-//     onOpenDoctorServices(doctor);
-//   };
-
-//   return (
-//     <div className="doctors-page">
-//       {/* Шапка */}
-//       <header className="header">
-//         <div className="clinic-logo">
-//           <div className="logo-icon">👨‍⚕️</div>
-//           <h1>Консультации врачей</h1>
-//         </div>
-        
-//         <div className="user-greeting">
-//           <p>Консультации и осмотры специалистов</p>
-//         </div>
-//       </header>
-
-//       {/* Основной контент */}
-//       <main className="main-content">
-//         <div className="welcome-section">
-//           <h2>Наши специалисты</h2>
-//           <p className="subtitle">Выберите врача для записи на прием</p>
-//         </div>
-
-//         {/* Список врачей */}
-//         <div className="doctors-list-container">
-//           {doctors.map((doctor) => (
-//             <div key={doctor.id} className="doctor-card-detailed">
-//               {/* Фото врача */}
-//               <div className="doctor-photo-large">{doctor.photo}</div>
-              
-//               {/* Информация о враче */}
-//               <div className="doctor-main-info">
-//                 <h3 className="doctor-specialty-large">{doctor.specialty}</h3>
-//                 <p className="doctor-name-large">{doctor.name}</p>
-                
-//                 <button 
-//                   className="book-doctor-btn"
-//                   onClick={() => handleBookDoctor(doctor)}
-//                 >
-//                   <span className="book-icon">📅</span>
-//                   <span className="book-text">Записаться</span>
-//                 </button>
-//               </div>
-
-//               {/* Памятка по расписанию */}
-//               <div className="doctor-schedule">
-//                 <h4 className="schedule-title">Расписание приема:</h4>
-//                 <ul className="schedule-list">
-//                   {doctor.schedule.map((time, index) => (
-//                     <li key={index} className="schedule-item">{time}</li>
-//                   ))}
-//                 </ul>
-//               </div>
-
-//               {/* Описание врача */}
-//               <div className="doctor-description">
-//                 <h4 className="description-title">О враче:</h4>
-//                 <p className="description-text">{doctor.description}</p>
-//               </div>
-//             </div>
-//           ))}
-//         </div>
-
-//         {/* Кнопка назад */}
-//         <div className="doctors-footer">
-//           <button className="service-btn back-btn" onClick={onBack}>
-//             <span className="btn-icon">←</span>
-//             <span className="btn-text">Вернуться в главное меню</span>
-//           </button>
-//         </div>
-//       </main>
-//     </div>
-//   );
-// };
-
-// export default DoctorsPage;
-
-
 import React, { useState } from 'react';
+import { useTranslation } from 'react-i18next';
 
 const DoctorsPage = ({ onButtonClick, onBack, onOpenDoctorServices }) => {
+  const { t } = useTranslation();
   const [selectedDoctor, setSelectedDoctor] = useState(null);
+  const [visibleCount, setVisibleCount] = useState(7);
+
+  const doctorCardBackground = "/backgrounds/background.png";
 
   const doctors = [
     {
       id: 1,
-      specialty: "Оториноларинголог",
-      name: "Магомедов Руслан Валерикович",
-      photo: "/doctors/doctor1.jpg", // Путь к фото
-      schedule: [
-        "с 08:00-13:30 медосмотры",
-        "с 13:00-14:00 свободно",
-        "с 14:00-15:00 свободно",
-        "с 15:00-16:00 свободно",
-        "с 16:00-17:00 свободно"
-      ],
-      description: "Ваш доверенный специалист по здоровью уха, горла и носа. За его плечами более семи лет практики, в течение которых он получил фундаментальное образование по оториноларингологии и продолжил совершенствовать свои навыки. Его квалификация постоянно совершенствуется, о чем свидетельствуют курсы по профпатологии в оториноларингологии, неотложной помощи и сердечно-легочной реанимации, а также специализация по диагностике и лечению коронавирусной инфекции."
+      specialty: t('doctorsPage.doctors.ent.specialty'),
+      name: t('doctorsPage.doctors.ent.name'),
+      photo: "/doctors/doctor1.jpg",
+      schedule: t('doctorsPage.doctors.ent.schedule', { returnObjects: true }),
+      description: t('doctorsPage.doctors.ent.description')
     },
     {
       id: 2,
-      specialty: "Педиатр",
-      name: "Меньшова Татьяна Александровна",
+      specialty: t('doctorsPage.doctors.pediatrician.specialty'),
+      name: t('doctorsPage.doctors.pediatrician.name'),
       photo: "/doctors/doctor2.jpg",
-      schedule: [
-        "с 08:00-13:30 медосмотры",
-        "с 13:00-14:00 свободно",
-        "с 14:00-15:00 свободно",
-        "с 15:00-16:00 свободно",
-        "с 16:00-17:00 свободно"
-      ],
-      description: "В 2009 году окончила СибГМУ по специальности «педиатрия», успешно завершив интернатуру и ординатуру по инфекционным болезням. На протяжении 15 лет реализует клиническую практику в качестве врача‑педиатра и инфекциониста в ведущих медицинских учреждениях. Отмечена почётными грамотами и благодарностями за значимый вклад в развитие медицинской науки и эффективные меры профилактики COVID‑19, подтверждающими высокий профессионализм и ответственность."
+      schedule: t('doctorsPage.doctors.pediatrician.schedule', { returnObjects: true }),
+      description: t('doctorsPage.doctors.pediatrician.description')
     },
     {
       id: 3,
-      specialty: "Психиатр",
-      name: "Куклина Анна Михайловна",
+      specialty: t('doctorsPage.doctors.psychiatrist.specialty'),
+      name: t('doctorsPage.doctors.psychiatrist.name'),
       photo: "/doctors/doctor3.jpg",
-      schedule: [
-        "с 08:00-13:30 медосмотры",
-        "с 13:00-14:00 свободно",
-        "с 14:00-15:00 свободно",
-        "с 15:00-16:00 свободно",
-        "с 16:00-17:00 свободно"
-      ],
-      description: "Врач‑психиатр, психотерапевт, нарколог высшей категории, кандидат медицинских наук. Стаж работы — более 16 лет. Работаю с подростками в рамках девиантного и аутоагрессивного поведения, а также депрессивных расстройств. Кроме того, консультирую людей старше 18 лет по всему спектру психических расстройств. Отдельно веду работу с пациентами, страдающими различными видами зависимостей."
+      schedule: t('doctorsPage.doctors.psychiatrist.schedule', { returnObjects: true }),
+      description: t('doctorsPage.doctors.psychiatrist.description')
     },
     {
       id: 4,
-      specialty: "Дерматолог",
-      name: "Рауашде Карина Раедовна",
+      specialty: t('doctorsPage.doctors.dermatologist.specialty'),
+      name: t('doctorsPage.doctors.dermatologist.name'),
       photo: "/doctors/doctor4.jpg",
-      schedule: [
-        "с 08:00-13:30 медосмотры",
-        "с 13:00-14:00 свободно",
-        "с 14:00-15:00 свободно",
-        "с 15:00-16:00 свободно",
-        "с 16:00-17:00 свободно"
-      ],
-      description: "Квалифицированный дерматолог с опытом работы более 10 лет. Специализируется на лечении кожных заболеваний, аллергических реакций, акне и других дерматологических проблем."
+      schedule: t('doctorsPage.doctors.dermatologist.schedule', { returnObjects: true }),
+      description: t('doctorsPage.doctors.dermatologist.description')
     },
     {
       id: 5,
-      specialty: "Офтальмолог",
-      name: "Юсупова Чаманора Ашуралиевна",
+      specialty: t('doctorsPage.doctors.ophthalmologist.specialty'),
+      name: t('doctorsPage.doctors.ophthalmologist.name'),
       photo: "/doctors/doctor5.jpg",
-      schedule: [
-        "с 08:00-13:30 медосмотры",
-        "с 13:00-14:00 свободно",
-        "с 14:00-15:00 свободно",
-        "с 15:00-16:00 свободно",
-        "с 16:00-17:00 свободно"
-      ],
-      description: "Врач‑офтальмолог, выпускница кафедры офтальмологии Казанского государственного медицинского университета. Получила специалитет по педиатрии на базе Читинской государственной медицинской академии, затем прошла стажировку на базе Московского филиала МНТК «Микрохирургия глаза имени С. Н. Фёдорова». Специализируется на патологии переднего отрезка глаза."
+      schedule: t('doctorsPage.doctors.ophthalmologist.schedule', { returnObjects: true }),
+      description: t('doctorsPage.doctors.ophthalmologist.description')
     },
     {
       id: 6,
-      specialty: "Стоматолог",
-      name: "Суслов Игорь Михайлович",
+      specialty: t('doctorsPage.doctors.dentist.specialty'),
+      name: t('doctorsPage.doctors.dentist.name'),
       photo: "/doctors/doctor6.jpg",
-      schedule: [
-        "с 08:00-13:30 медосмотры",
-        "с 13:00-14:00 свободно",
-        "с 14:00-15:00 свободно",
-        "с 15:00-16:00 свободно",
-        "с 16:00-17:00 свободно"
-      ],
-      description: "Высококвалифицированный специалист с внушительным опытом работы: имеет длительный опыт стажировки за границей, включая Китай и Гонконг; в 2023 году защитил степень PhD в Гонконге. Свободно владеет английским языком, что позволяет вести приём иностранных пациентов."
+      schedule: t('doctorsPage.doctors.dentist.schedule', { returnObjects: true }),
+      description: t('doctorsPage.doctors.dentist.description')
     },
     {
       id: 7,
-      specialty: "Невролог",
-      name: "Сиразов Зуфар Саубанович",
+      specialty: t('doctorsPage.doctors.neurologist.specialty'),
+      name: t('doctorsPage.doctors.neurologist.name'),
       photo: "/doctors/doctor7.jpg",
-      schedule: [
-        "с 08:00-13:30 медосмотры",
-        "с 13:00-14:00 свободно",
-        "с 14:00-15:00 свободно",
-        "с 15:00-16:00 свободно",
-        "с 16:00-17:00 свободно"
-      ],
-      description: "Ведущий невролог клиники с экспертизой в области заболеваний нервной системы. Специализируется на лечении головных болей, болей в спине, последствий инсультов."
+      schedule: t('doctorsPage.doctors.neurologist.schedule', { returnObjects: true }),
+      description: t('doctorsPage.doctors.neurologist.description')
     },
   ];
 
-   const handleBookDoctor = (doctor) => {
+  const handleSelectDoctor = (doctor) => {
+    setSelectedDoctor(doctor);
+    setVisibleCount(2);
+  };
+
+  const handleBackToList = () => {
+    setSelectedDoctor(null);
+    setVisibleCount(7);
+  };
+
+  const handleBookDoctor = (doctor) => {
     onOpenDoctorServices(doctor);
   };
 
+  if (selectedDoctor) {
+    return (
+      <div className="doctors-page">
+        <header className="header">
+          <div className="clinic-logo">
+            <div className="logo-icon">👨‍⚕️</div>
+            <h1>{t('doctorsPage.title')}</h1>
+          </div>
+          
+          <div className="user-greeting">
+            <p>{t('doctorsPage.doctorInfo')}</p>
+          </div>
+        </header>
+
+        <div className="doctors-navigation" style={{ marginBottom: '20px' }}>
+          <button className="service-btn back-btn" onClick={handleBackToList}>
+            <span className="btn-icon">←</span>
+            <span className="btn-text">{t('doctorsPage.backToList')}</span>
+          </button>
+        </div>
+
+        <main className="main-content">
+          <div className="welcome-section">
+            <h2>{selectedDoctor.specialty}</h2>
+            <p className="subtitle">{selectedDoctor.name}</p>
+          </div>
+
+          <div className="doctors-list-container">
+            <div 
+              className="doctor-card-detailed"
+              style={{
+                backgroundImage: `url(${doctorCardBackground})`,
+                backgroundSize: 'cover',
+                backgroundPosition: 'center',
+                backgroundRepeat: 'no-repeat'
+              }}
+            >
+              <div className="doctor-card-content">
+                <div className="doctor-photo-container">
+                  <div className="doctor-photo-frame">
+                    <img 
+                      src={selectedDoctor.photo} 
+                      alt={t('doctorsPage.photoAlt', { name: selectedDoctor.name })}
+                      className="doctor-photo-img"
+                      onError={(e) => {
+                        e.target.style.display = 'none';
+                        e.target.parentElement.innerHTML = 
+                          `<div class="doctor-photo-fallback">${selectedDoctor.specialty.substring(0, 2)}</div>`;
+                      }}
+                    />
+                  </div>
+                </div>
+                
+                <div className="doctor-main-info">
+                  <h3 className="doctor-specialty-large">{selectedDoctor.specialty}</h3>
+                  <p className="doctor-name-large">{selectedDoctor.name}</p>
+                  
+                  <button 
+                    className="book-doctor-btn"
+                    onClick={() => handleBookDoctor(selectedDoctor)}
+                  >
+                    <span className="book-icon">📅</span>
+                    <span className="book-text">{t('doctorsPage.bookAppointment')}</span>
+                  </button>
+                </div>
+
+                <div className="doctor-schedule">
+                  <h4 className="schedule-title">{t('doctorsPage.scheduleTitle')}</h4>
+                  <ul className="schedule-list">
+                    {Array.isArray(selectedDoctor.schedule) ? 
+                      selectedDoctor.schedule.map((time, index) => (
+                        <li key={index} className="schedule-item">{time}</li>
+                      )) : null}
+                  </ul>
+                </div>
+
+                <div className="doctor-description">
+                  <h4 className="description-title">{t('doctorsPage.aboutDoctor')}</h4>
+                  <p className="description-text">{selectedDoctor.description}</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </main>
+
+        <div className="doctors-footer">
+          <button className="service-btn back-btn" onClick={onBack}>
+            <span className="btn-icon">←</span>
+            <span className="btn-text">{t('doctorsPage.backToMain')}</span>
+          </button>
+        </div>
+      </div>
+    );
+  }
+
   return (
     <div className="doctors-page">
-      {/* Шапка */}
       <header className="header">
         <div className="clinic-logo">
           <div className="logo-icon">👨‍⚕️</div>
-          <h1>Консультации врачей</h1>
+          <h1>{t('doctorsPage.title')}</h1>
         </div>
         
         <div className="user-greeting">
-          <p>Консультации и осмотры специалистов</p>
+          <p>{t('doctorsPage.subtitle')}</p>
         </div>
       </header>
 
-      {/* Основной контент */}
       <main className="main-content">
         <div className="welcome-section">
-          <h2>Наши специалисты</h2>
-          <p className="subtitle">Выберите врача для записи на прием</p>
+          <h2>{t('doctorsPage.ourSpecialists')}</h2>
+          <p className="subtitle">{t('doctorsPage.chooseDoctor')}</p>
         </div>
 
-        {/* Список врачей */}
-        <div className="doctors-list-container">
+        <div className="doctors-list-simple">
           {doctors.map((doctor) => (
-            <div key={doctor.id} className="doctor-card-detailed">
-              {/* Фото врача */}
-              <div className="doctor-photo-container">
-                <div className="doctor-photo-frame">
+            <div 
+              key={doctor.id} 
+              className="doctor-card-simple"
+              onClick={() => handleSelectDoctor(doctor)}
+            >
+              <div className="doctor-card-simple-content">
+                <div className="doctor-photo-simple">
                   <img 
                     src={doctor.photo} 
-                    alt={`Фото ${doctor.name}`}
-                    className="doctor-photo-img"
+                    alt={t('doctorsPage.photoAlt', { name: doctor.name })}
+                    className="doctor-photo-img-simple"
                     onError={(e) => {
                       e.target.style.display = 'none';
                       e.target.parentElement.innerHTML = 
-                        `<div class="doctor-photo-fallback">${doctor.specialty.substring(0, 2)}</div>`;
+                        `<div class="doctor-photo-fallback-simple">${doctor.specialty.substring(0, 1)}</div>`;
                     }}
                   />
                 </div>
-              </div>
-              
-              {/* Информация о враче */}
-              <div className="doctor-main-info">
-                <h3 className="doctor-specialty-large">{doctor.specialty}</h3>
-                <p className="doctor-name-large">{doctor.name}</p>
-                
-                <button 
-                  className="book-doctor-btn"
-                  onClick={() => handleBookDoctor(doctor)}
-                >
-                  <span className="book-icon">📅</span>
-                  <span className="book-text">Записаться</span>
-                </button>
-              </div>
-
-              {/* Памятка по расписанию */}
-              <div className="doctor-schedule">
-                <h4 className="schedule-title">Расписание приема:</h4>
-                <ul className="schedule-list">
-                  {doctor.schedule.map((time, index) => (
-                    <li key={index} className="schedule-item">{time}</li>
-                  ))}
-                </ul>
-              </div>
-
-              {/* Описание врача */}
-              <div className="doctor-description">
-                <h4 className="description-title">О враче:</h4>
-                <p className="description-text">{doctor.description}</p>
+                <div className="doctor-info-simple">
+                  <h3 className="doctor-specialty-simple">{doctor.specialty}</h3>
+                  <p className="doctor-name-simple">{doctor.name}</p>
+                </div>
+                <div className="doctor-arrow">→</div>
               </div>
             </div>
           ))}
         </div>
 
-        {/* Кнопка назад */}
         <div className="doctors-footer">
           <button className="service-btn back-btn" onClick={onBack}>
             <span className="btn-icon">←</span>
-            <span className="btn-text">Вернуться в главное меню</span>
+            <span className="btn-text">{t('doctorsPage.backToMain')}</span>
           </button>
         </div>
       </main>
